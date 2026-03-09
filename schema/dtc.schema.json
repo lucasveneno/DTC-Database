@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DTC Record",
+  "type": "object",
+  "required": [
+    "code",
+    "system",
+    "category_letter",
+    "title",
+    "description"
+  ],
+  "properties": {
+    "code": {
+      "type": "string"
+    },
+    "system": {
+      "type": "string"
+    },
+    "category_letter": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  }
+}

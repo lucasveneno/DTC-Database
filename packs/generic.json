@@ -1,0 +1,99 @@
+{
+  "pack": "generic",
+  "version": "2026.03.09",
+  "manufacturer": "GENERIC",
+  "codes": {
+    "P0300": {
+      "code": "P0300",
+      "system": "powertrain",
+      "category_letter": "P",
+      "generic": true,
+      "manufacturer_specific": false,
+      "manufacturer": "GENERIC",
+      "title": "Random/multiple cylinder misfire detected",
+      "description": "The control module detected misfires across multiple cylinders.",
+      "severity": "high",
+      "domain": "engine",
+      "subsystem": "ignition",
+      "standard": "SAE J2012",
+      "aliases": [],
+      "related_codes": [
+        "P0301",
+        "P0302",
+        "P0303",
+        "P0304"
+      ],
+      "search_terms": [
+        "misfire",
+        "ignition"
+      ],
+      "symptoms": [
+        "rough idle",
+        "loss of power"
+      ],
+      "possible_causes": [
+        "spark plug wear",
+        "coil failure"
+      ],
+      "possible_fixes": [
+        "inspect spark plugs",
+        "test ignition coils"
+      ],
+      "localization": {
+        "en": {
+          "title": "Random/multiple cylinder misfire detected",
+          "description": "The control module detected misfires across multiple cylinders."
+        }
+      },
+      "metadata": {
+        "confidence": 0.98,
+        "reviewed": true,
+        "last_updated": "2026-03-09T06:56:04.339395+00:00"
+      }
+    },
+    "P0420": {
+      "code": "P0420",
+      "system": "powertrain",
+      "category_letter": "P",
+      "generic": true,
+      "manufacturer_specific": false,
+      "manufacturer": "GENERIC",
+      "title": "Catalyst efficiency below threshold",
+      "description": "Catalytic converter efficiency is below expected threshold.",
+      "severity": "medium",
+      "domain": "emissions",
+      "subsystem": "catalyst",
+      "standard": "SAE J2012",
+      "aliases": [
+        "Catalyst System Efficiency Below Threshold"
+      ],
+      "related_codes": [
+        "P0430"
+      ],
+      "search_terms": [
+        "catalyst",
+        "emissions"
+      ],
+      "symptoms": [
+        "check engine light"
+      ],
+      "possible_causes": [
+        "catalytic converter failure"
+      ],
+      "possible_fixes": [
+        "inspect catalytic converter"
+      ],
+      "localization": {
+        "en": {
+          "title": "Catalyst efficiency below threshold",
+          "description": "Catalytic converter efficiency is below expected threshold."
+        }
+      },
+      "metadata": {
+        "confidence": 0.95,
+        "reviewed": true,
+        "last_updated": "2026-03-09T06:56:04.339395+00:00"
+      }
+    }
+  }
+}
