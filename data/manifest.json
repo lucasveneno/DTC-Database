@@ -1,0 +1,22 @@
+{
+  "total_unique_codes": 41360,
+  "version": "1.0.0",
+  "last_updated": "2026-03-10",
+  "sources": [
+    "Wal33D",
+    "Mytrile",
+    "Fabiovila",
+    "Peyo",
+    "OpenDBC",
+    "LaunchTech",
+    "SAE J1939",
+    "SAE J2012",
+    "Manual Extraction"
+  ],
+  "structure": {
+    "generic": "data/processed/generic.json",
+    "manufacturer": "data/processed/manufacturer.json",
+    "full": "data/processed/merged_total.json",
+    "indexes": "indexes/"
+  }
+}

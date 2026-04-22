@@ -1,47 +1,90 @@
+# Automotive DTC Platform
 
-# DTC Database
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Python: 3.10+](https://img.shields.io/badge/Python-3.10+-blue.svg)
+![Docker: Ready](https://img.shields.io/badge/Docker-Ready-blue.svg)
+![API: FastAPI](https://img.shields.io/badge/API-FastAPI-emerald.svg)
 
-Tier A — Community Professional Diagnostic Trouble Code database.
+This project provides a professional database and service architecture for managing automotive Diagnostic Trouble Codes (DTCs). It consolidates disparate datasets into a normalized relational schema, offering low-latency search and enriched diagnostic metadata.
 
-This repository provides a structured JSON dataset for automotive diagnostic tools, ECU editors, telemetry systems, and research projects.
+![Dashboard Preview](docs/assets/dashboard_preview.png)
 
-## Features
+The platform is designed for automotive service providers, diagnostic tool developers, and fleet management systems requiring a reliable source for fault code interpretations.
 
-- Normalized DTC dataset
-- No duplicate codes
-- Generic and manufacturer-specific structure
-- Multilingual-ready
-- Cloud-sync friendly
-- Versioned releases
+## Core Features
+
+- **Relational Data Store**: Normalizes data from over 20 global sources into a unified PostgreSQL database.
+- **Intelligent Search**: Native support for trigram similarity and full-text search, providing accurate results even with partial or misspelled queries.
+- **Diagnostic Metadata**: Structured mapping for symptoms, probable causes, and recommended fixes across multiple locales.
+- **Portable Export**: Utility to generate a lightweight SQLite version of the database for mobile or offline environments.
+- **Developer Interface**: REST API with Redis caching and a command-line interface for rapid diagnostic lookups.
 
 ## Project Structure
 
+- `data/`: Raw source files and processed datasets.
+- `docs/`: API specifications and technical documentation.
+- `schema/`: Database migrations and JSON validation schemas.
+- `src/pipeline/`: Extraction, normalization, and export utilities.
+- `src/service/`: API implementation (FastAPI), CLI tools, and monitoring dashboard.
+
+## Installation
+
+The environment is containerized using Docker to ensure consistency.
+
+### Prerequisites
+
+- Docker and Docker Compose
+- Python 3.10 or higher
+
+### Initialization
+
+Run the setup script to provision the infrastructure and ingest the data:
+
+```bash
+./setup.sh
 ```
-dtc-database/
- ├ manifest.json
- ├ manufacturers.json
- ├ packs/
- │   └ generic.json
- ├ indexes/
- │   ├ by_code.json
- │   └ search_terms.json
- └ schema/
-     └ dtc.schema.json
+
+The script initializes the PostgreSQL and Redis instances, applies the database schema, and executes the ingestion pipeline.
+
+## Usage
+
+### Command-Line Interface
+
+The CLI supports direct lookups and fuzzy searches:
+
+```bash
+# Detailed diagnostic lookup
+python src/service/cli.py lookup P0300
+
+# Search by symptom or description
+python src/service/cli.py search "misfire" --locale pt-BR
 ```
 
-## Example Code
+### REST API
 
+The API is accessible at `http://localhost:8000`. Authenticate requests using the `X-API-Key` header.
+
+Interactive documentation is available at:
+- **Swagger UI**: `http://localhost:8000/docs`
+- **ReDoc**: `http://localhost:8000/redoc`
+
+```bash
+curl -H "X-API-Key: dev_key_2026" "http://localhost:8000/search?q=P010"
 ```
-P0300
-Random/multiple cylinder misfire detected
-```
 
-## Future Plans
+## Data Pipeline
 
-- Expand dataset to 40k+ codes
-- Add manufacturer packs
-- Improve metadata
-- Add CI validation
-- Add generation pipeline
+The platform follows a four-stage data lifecycle:
 
-Author: Lucas Veneno
+1. **Extraction**: Automated parsing of manufacturer manuals (PDF) and legacy datasets.
+2. **Normalization**: Standardizing data against the project's JSON schema (standardized enums, UUIDs).
+3. **Ingestion**: Transactional loading into PostgreSQL with optimized search indexing.
+4. **Export**: Generation of portable SQLite databases for edge-computing use cases.
+
+## License
+
+This project is licensed under the MIT License.
+
+## Author
+
+Developed by [Lucas Veneno](https://lucasveneno.com).

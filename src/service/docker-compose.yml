@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: dtc_db
+    environment:
+      POSTGRES_USER: dtc_admin
+      POSTGRES_PASSWORD: password123
+      POSTGRES_DB: dtc_platform
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./schema.sql:/docker-entrypoint-initdb.d/schema.sql
+
+  redis:
+    image: redis:7-alpine
+    container_name: dtc_cache
+    ports:
+      - "6380:6379"
+
+  api:
+    build: .
+    container_name: dtc_api
+    environment:
+      DATABASE_URL: postgresql://dtc_admin:password123@db:5432/dtc_platform
+      REDIS_URL: redis://redis:6379/0
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+      - redis
+    volumes:
+      - .:/app
+
+volumes:
+  postgres_data:

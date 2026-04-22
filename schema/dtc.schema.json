@@ -1,29 +1,117 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "DTC Record",
+  "title": "Canonical Diagnostic Trouble Code",
   "type": "object",
+  "additionalProperties": false,
   "required": [
+    "id",
     "code",
+    "code_type",
     "system",
-    "category_letter",
+    "standard",
+    "locale",
     "title",
-    "description"
+    "description",
+    "severity",
+    "created_at",
+    "metadata"
   ],
   "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
     "code": {
-      "type": "string"
+      "type": "string",
+      "pattern": "^[PBCU][0-9A-F]{4}$|^[0-9]{4,6}$"
+    },
+    "code_type": {
+      "enum": ["generic", "manufacturer"]
+    },
+    "code_family": {
+      "enum": ["P", "B", "C", "U", "numeric"]
+    },
+    "standard": {
+      "enum": ["obd2", "j1939", "uds", "proprietary"],
+      "default": "obd2"
     },
     "system": {
-      "type": "string"
+      "enum": ["powertrain", "body", "chassis", "network", "heavy_duty", "uds"]
     },
-    "category_letter": {
-      "type": "string"
+    "manufacturer": {
+      "type": ["string", "null"],
+      "minLength": 2
+    },
+    "locale": {
+      "type": "string",
+      "pattern": "^[a-z]{2}-[A-Z]{2}$"
     },
     "title": {
-      "type": "string"
+      "type": "string",
+      "minLength": 3
     },
     "description": {
-      "type": "string"
+      "type": "string",
+      "minLength": 5
+    },
+    "severity": {
+      "enum": ["low", "medium", "high", "critical", "unknown"],
+      "default": "unknown"
+    },
+    "symptoms": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true
+    },
+    "possible_causes": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true
+    },
+    "possible_fixes": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["confidence_score", "is_reviewed"],
+      "properties": {
+        "confidence_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "source_attribution": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "is_reviewed": {
+          "type": "boolean",
+          "default": false
+        }
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "dependencies": {
+    "code_type": {
+      "oneOf": [
+        {
+          "properties": { "code_type": { "const": "manufacturer" } },
+          "required": ["manufacturer"]
+        },
+        {
+          "properties": { "code_type": { "const": "generic" } }
+        }
+      ]
     }
   }
 }
