@@ -1,0 +1,2802 @@
+[
+  {
+    "code": "B1600",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "PATS Ignition Key Transponder Signal Is Not Received",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1600"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1601",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "PATS Received Incorrect Key-Code From Ignition Key Transponder",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1601",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1602",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "PATS Received Invalid Format Of Key-Code From Ignition Key Transponder",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1602",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1603",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Lamp Anti-Theft Indicator Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1603"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1604",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Lamp Anti-Theft Indicator Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1604"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1605",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Lamp Anti-Theft Indicator Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1605",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1606",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Lamp Anti-Theft Indicator Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1606"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1607",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Illuminated Entry Input Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1607",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1608",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Illuminated Entry Input Open Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1608",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1609",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Illuminated Entry Input Short Circuit To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1609"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1610",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Illuminated Entry Input Short Circuit To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1610",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1611",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Wiper Rear Mode Select Switch Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1611"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1612",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Wiper Rear Mode Select Switch Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1612",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1613",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Wiper Rear Mode Select Switch Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1613",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1614",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Wiper Rear Mode Select Switch Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1614"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1615",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Wiper Rear Disable Switch Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1615",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1616",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Wiper Rear Disable Switch Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1616"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1617",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Wiper Rear Disable Switch Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1617",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1618",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Wiper Rear Disable Switch Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1618"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1619",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Wiper Rear Low Limit Input Circuit Failure",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1619",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1620",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Wiper Rear Low Limit Input Circuit Open",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1620",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1621",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Wiper Rear Low Limit Input Circuit Short To Battery",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1621",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1622",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Wiper Rear Low Limit Input Circuit Short To Ground",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1622"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1623",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Lamp Keypad Output Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1623"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1624",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Lamp Keypad Output Open Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1624"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1625",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Lamp Keypad Output Short Circuit To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1625",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1626",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Lamp Keypad Output Short Circuit To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1626",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1627",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "PRNDL Reverse Input Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1627"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1628",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "PRNDL Reverse Input Open Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1628",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1629",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "PRNDL Reverse Input Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1629",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1630",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "PRNDL Reverse Input Short Circuit To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1630"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1631",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Driver Left Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1631",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1632",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Driver Left Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1632"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1633",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Driver Left Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1633",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1634",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Driver Left Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1634",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1635",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Driver Right Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1635"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1636",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Driver Right Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1636"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1637",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Driver Right Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1637",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1638",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Driver Right Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1638"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1639",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Passenger Left Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1639"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1640",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Passenger Left Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1640",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1641",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Passenger Left Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1641",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1642",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Passenger Left Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1642",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1643",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Passenger Right Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1643"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1644",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Passenger Right Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1644"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1645",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Passenger Right Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1645",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1646",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Passenger Right Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1646",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1647",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Recline Forward Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1647",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1648",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Recline Forward Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1648",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1649",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Recline Forward Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1649",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1650",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Recline Forward Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1650"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1651",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Recline Backward Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1651"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1652",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Recline Backward Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1652",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1653",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Recline Backward Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1653",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1654",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Recline Backward Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1654",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1655",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Rear Up Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1655",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1656",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Rear Up Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1656",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1657",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Rear Up Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1657",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1658",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Rear Up Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1658",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1659",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Front Up Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1659",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1660",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Front Up Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1660"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1661",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Front Up Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1661",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1662",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Front Up Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1662",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1663",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Front Up/Down Motor Stalled",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1663"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1664",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Rear Up/Down Motor Stalled",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1664",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1665",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Forward/Backward Motor Stalled",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1665"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1666",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Recline Motor Stalled",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1666"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1667",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Driver Up/Down Motor Stalled",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1667"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1668",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Driver Right/Left Motor Stalled",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1668"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1669",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Passenger Up/Down Motor Stalled",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1669"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1670",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Passenger Right/Left Motor Stalled",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1670",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1671",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Battery Module Voltage Out Of Range",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1671",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1672",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Occupied Input Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1672",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1673",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Occupied Input Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1673",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1674",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Occupied Input Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1674",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1675",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Seat Driver Occupied Input Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1675",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1676",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Battery Pack Voltage Out Of Range",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1676",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1677",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Alarm Panic Input Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1677",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1678",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Alarm Panic Input Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1678"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1679",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Alarm Panic Input Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1679"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1680",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Alarm Panic Input Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1680",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1681",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "PATS Transceiver Module Signal Is Not Received",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1681",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1682",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "PATS Is Disabled (Check Link Between PATS And Transponder)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1682"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1683",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Driver/Passenger Switch Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1683"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1684",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Driver/Passenger Switch Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1684"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1685",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Lamp Dome Input Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1685"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1686",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Lamp Dome Input Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1686"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1687",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Lamp Dome Input Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1687"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1688",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Lamp Dome Input Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1688"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1689",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Autolamp Delay Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1689",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1690",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Autolamp Delay Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1690"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1691",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Autolamp Delay Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1691"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1692",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Autolamp Delay Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1692"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1693",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Autolamp On Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1693"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1694",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Autolamp On Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1694"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1695",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Autolamp On Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "B1695"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1696",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Autolamp On Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1696",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1697",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Driver/Passenger Switch Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1697",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1698",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mirror Driver/Passenger Switch Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1698",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "B1699",
+    "system": "body",
+    "category_letter": "B",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Passenger's Seat Occupied Switch Circuit Short to Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "B1699",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

@@ -1,0 +1,2102 @@
+[
+  {
+    "code": "C1800",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Reservoir Solenoid Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1800"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1805",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Mismatched PCM and/or ABS-TC Module",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1805",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1813",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension LR Vent Request Exceeded Max Timing",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1813"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1814",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RR Vent Request Exceeded Max Timing",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1814",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1818",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension LR Air Compress Request Exceeded Max Timing",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1818",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1819",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RR Air Compress Request Exceeded Max Timing",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1819",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1820",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RF Air Compress Request Exceeded Max Timing",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1820",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1830",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Compressor Relay Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1830",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1831",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Compressor Relay Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1831",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1832",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Compressor Relay Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1832"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1833",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Compressor Relay Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1833",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1834",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Gauge Drive Current Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1834",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1835",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Current Sense Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1835",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1836",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Battery Temp out of Range",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1836",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1837",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Battery Heater Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1837",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1838",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Charging System Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1838"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1839",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Leakage Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1839"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1840",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Disable Switch Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1840"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1841",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Disable Switch Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1841",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1842",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Disable Switch Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1842"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1843",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Disable Switch Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1843",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1844",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Secondary Front Inflator Solenoid Output Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1844",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1845",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Front Inflator Solenoid Output Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1845",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1846",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Front Inflator Solenoid Output Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1846"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1847",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Front Inflator Solenoid Output Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1847",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1848",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Front Inflator Solenoid Output Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1848",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1849",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Master Cylinder Pressure Out of Range",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1849",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1850",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Warning Lamp Circuit Failure",
+    "severity": "medium",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1850",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1851",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Warning Lamp Circuit Open",
+    "severity": "medium",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1851",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1852",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Warning Lamp Circuit Short To Battery",
+    "severity": "medium",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1852"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1853",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Warning Lamp Circuit Short To Ground",
+    "severity": "medium",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1853"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1854",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Motor Temperature Out of Range",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1854",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1855",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Acceleration Position Sensor Conflict",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1855",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1856",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Traction Motor Encoder circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1856",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1859",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "PRNDL Input #2 Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1859"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1860",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "PRNDL Input #3 Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1860",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1861",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "PRNDL Input #4 Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1861",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1862",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Contactor Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1862",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1863",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "External Charging Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1863",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1864",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Battery Module Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1864",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1865",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Rear Inflator Solenoid Output Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1865",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1866",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Rear Inflator Solenoid Output Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1866",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1867",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Rear Inflator Solenoid Output Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1867",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1868",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Rear Inflator Solenoid Output Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1868",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1869",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Gate Solenoid Output Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1869"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1870",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Gate Solenoid Output Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1870"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1871",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Gate Solenoid Output Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1871",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1872",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension Gate Solenoid Output Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1872",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1873",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RF Air Spring Solenoid Output Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1873",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1874",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RF Air Spring Solenoid Output Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1874",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1875",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RF Air Spring Solenoid Output Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1875"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1876",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RF Air Spring Solenoid Output Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1876",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1877",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension LF Air Spring Solenoid Output Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1877"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1878",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension LF Air Spring Solenoid Output Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1878"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1879",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension LF Air Spring Solenoid Output Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1879",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1880",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension LF Air Spring Solenoid Output Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1880"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1881",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RF Height Sensor Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1881",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1882",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RF Height Sensor Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1882"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1883",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RF Height Sensor Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1883",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1884",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RF Height Sensor Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1884"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1885",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RR Height Sensor Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1885",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1886",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RR Height Sensor Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1886",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1887",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RR Height Sensor Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1887"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1888",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension RR Height Sensor Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1888",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1889",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension LF Height Sensor Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1889"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1890",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension LF Height Sensor Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1890",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1891",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension LF Height Sensor Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1891",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1892",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension LF Height Sensor Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1892",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1893",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension LR Height Sensor Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1893"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1894",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension LR Height Sensor Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1894"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1895",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension LR Height Sensor Circuit Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1895"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1896",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Air Suspension LR Height Sensor Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1896"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1897",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Steering VAPS II Circuit Loop Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1897"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1898",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Steering VAPS II Circuit Loop Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "C1898"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "C1899",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Steering VAPS II Circuit Loop Short To Battery",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "C1899",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

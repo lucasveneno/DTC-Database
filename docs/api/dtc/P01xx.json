@@ -1,0 +1,7170 @@
+[
+  {
+    "code": "P0100",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow Circuit Malfunction",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0100",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0101",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow Circuit Range/Performance Problem",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0101",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0102",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow Circuit Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0102",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0103",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow Circuit High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0103",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0104",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow Circuit Intermittent",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0104",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0105",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Manifold Absolute Pressure/Barometric Pressure Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0105"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0106",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Manifold Absolute Pressure/Barometric Pressure Circuit Range/Performance Problem",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0106"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0107",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Manifold Absolute Pressure/Barometric Pressure Circuit Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0107"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0108",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Manifold Absolute Pressure/Barometric Pressure Circuit High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0108"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0109",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "generic",
+    "title": "No Title",
+    "description": "Intake Air Temperature Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0109",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0110",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do ar de admissão – circuito defeituoso | Cabos, sensor de temperatura do ar de admissão, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0110",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0111",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Intake Air Temperature Circuit Range/Performance Problem",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0111",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0112",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Intake Air Temperature Circuit Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0112",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0113",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Intake Air Temperature Circuit High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0113"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0114",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Intake Air Temperature Circuit Intermittent",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0114",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0115",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0115"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0116",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature Circuit Range/Performance Problem",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0116"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0117",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature Circuit Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0117",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0118",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature Circuit High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0118"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0119",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature Circuit Intermittent",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0119",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0120",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Throttle/Petal Position Sensor/Switch A Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0120",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0121",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Throttle/Petal Position Sensor/Switch A Circuit Range/Performance Problem",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0121"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0122",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Throttle/Petal Position Sensor/Switch A Circuit Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0122"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0123",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Throttle/Petal Position Sensor/Switch A Circuit High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0123",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0124",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Throttle/Petal Position Sensor/Switch A Circuit Intermittent",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0124",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0125",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Insufficient Coolant Temperature for Closed Loop Fuel Control",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0125"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0126",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Insufficient Coolant Temperature for Stable Operation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0126",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0128",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Termostato do líquido de arrefecimento – temperatura do líquido de arrefecimento abaixo da temperatura  reguladora do termostato | Falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0128",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0130",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Malfunction (Bank I Sensor 1)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0130",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0131",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Low Voltage (Bank I Sensor I)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0131"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0132",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit High Voltage (Bank I Sensor 1)",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0132"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0133",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Slow Response (Bank 1 Sensor 1)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0133"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0134",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit No Activity Detected (Bank I Sensor 1)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0134"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0135",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Heater Circuit Malfunction (Bank 1 Sensor 1)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0135",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0136",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Malfunction (Bank I Sensor 2)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0136",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0137",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Low Voltage (Bank I Sensor 2)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0137",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0138",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit High Voltage (Bank I Sensor 2)",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0138",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0139",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Slow Response (Bank 1 Sensor 2)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0139",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0140",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit No Activity Detected (Bank 1 Sensor 2)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0140"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0141",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Heater Circuit Malfunction (Bank 1 Sensor 2)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0141"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0142",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Malfunction (Bank I Sensor 3)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0142",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0143",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Low Voltage (Bank I Sensor 3)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0143",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0144",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit High Voltage (Bank I Sensor 3)",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0144",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0145",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Slow Response (Bank 1 Sensor 3)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0145"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0146",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit No Activity Detected (Bank I Sensor 3)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0146",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0147",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Heater Circuit Malfunction (Bank I Sensor 3)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0147",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0150",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Malfunction (Bank 2 Sensor I)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0150"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0151",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Low Voltage (Bank 2 Sensor I)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0151"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0152",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit High Voltage (Bank 2 Sensor 1)",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0152"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0153",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Slow Response (Bank 2 Sensor 1)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0153"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0154",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit No Activity Detected (Bank 2 Sensor 1)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0154",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0155",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Heater Circuit Malfunction (Bank 2 Sensor 1)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0155",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0156",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Malfunction (Bank 2 Sensor 2)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0156"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0157",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Low Voltage (Bank 2 Sensor 2)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0157",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0158",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit High Voltage (Bank 2 Sensor 2)",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0158",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0159",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Slow Response (Bank 2 Sensor 2)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0159",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0160",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit No Activity Detected (Bank 2 Sensor 2)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0160"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0161",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Heater Circuit Malfunction (Bank 2 Sensor 2)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0161"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0162",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Malfunction (Bank 2 Sensor 3)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0162"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0163",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Low Voltage (Bank 2 Sensor 3)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0163"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0164",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit High Voltage (Bank 2 Sensor 3)",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0164"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0165",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit Slow Response (Bank 2 Sensor 3)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0165"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0166",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Circuit No Activity Detected (Bank 2 Sensor 3)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0166",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0167",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "02 Sensor Heater Circuit Malfunction (Bank 2 Sensor 3)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0167",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0170",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Trim Malfunction (Bank 1)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0170",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0171",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "System too Lean (Bank 1)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0171"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0172",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "System too Rich (Bank 1)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0172",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0173",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Trim Malfunction (Bank 2)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0173",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0174",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "System too Lean (Bank 2)P0175 System too Rich (Bank 2)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0174"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0175",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema muito rico, bloco 2 | Sistema de admissão obstruido, válvula de controle de emissões por evaporação, pressão de combustível, sistema de recirculação de gases de escape, injetor(es), circuito de aquecimento da sonda lambda",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0175",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0176",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Composition Sensor Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0176",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0177",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Composition Sensor Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0177",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0178",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Composition Sensor Circuit Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0178"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0179",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Composition Sensor Circuit High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0179"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0180",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Temperature Sensor A Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0180",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0181",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Temperature Sensor A Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0181"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0182",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Temperature Sensor A Circuit Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0182",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0183",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Temperature Sensor A Circuit High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0183"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0184",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Temperature Sensor A Circuit Intermittent",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0184"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0185",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Temperature Sensor B Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0185",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0186",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Temperature Sensor B Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0186",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0187",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Temperature Sensor B Circuit Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0187"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0188",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Temperature Sensor B Circuit High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0188",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0189",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Temperature Sensor B Circuit Intermittent",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0189",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0190",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Rail Pressure Sensor Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0190",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0191",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Rail Pressure Sensor Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0191",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0192",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Rail Pressure Sensor Circuit Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0192",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0193",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Rail Pressure Sensor Circuit High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0193",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0194",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Rail Pressure Sensor Circuit Intermittent",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0194",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0195",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Oil Temperature Sensor Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0195",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0196",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Oil Temperature Sensor Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0196",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0197",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Oil Temperature Sensor Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0197",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0198",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Oil Temperature Sensor High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0198"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0199",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Oil Temperature Sensor Intermittent",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0199",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0127",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Temperatura do ar de admissão muito alta | Curto circuito à massa nos cabos, sensor de temperatura do ar de admissão 2, falha mecânica, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0127"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0129",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Pressão barométrica muito baixa | Cabos, sensor de pressão barométrica, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0129"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0148",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Erro de alimentação de combustível | Bomba de combustível/bomba de combustível",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0148",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0149",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Erro de regulagem de combustível | Bomba de combustível/bomba de combustível",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0149",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0168",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Temperatura de combustível muito alta | Cabos, sensor de temperatura de combustível, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0168"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0169",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Composição do combustível incorreta | Cabos, sensor de composição do combustível, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0169",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P010A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow Sensor B Circuit",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P010A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P010B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow Sensor B Circuit Range/Performance",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P010B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P010C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow Sensor B Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P010C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P010D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow Sensor B Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P010D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P010E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow Sensor B Circuit Intermittent/Erratic",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P010E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P010F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow Sensor A/B Correlation",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P010F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P011A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature Sensor 1/2 Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P011A"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P011B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature/Intake Air Temperature Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P011B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P011C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Temperature/Intake Air Temperature Correlation Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P011C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P011D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Temperature/Intake Air Temperature Correlation Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P011D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P011E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature 1 / Ambient Air Temperature Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P011E"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P011F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature 2 / Ambient Air Temperature Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P011F"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P012A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Inlet Pressure Sensor A Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P012A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P012B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Inlet Pressure Sensor A Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P012B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P012C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Inlet Pressure Sensor A Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P012C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P012D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Inlet Pressure Sensor A Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P012D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P012E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Inlet Pressure Sensor A Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P012E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P012F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature / Engine Oil Temperature Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P012F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P013A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Slow Response - Rich to Lean Bank 1 Sensor 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P013A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P013B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Slow Response - Lean to Rich Bank 1 Sensor 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P013B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P013C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Slow Response - Rich to Lean Bank 2 Sensor 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P013C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P013D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Slow Response - Lean to Rich Bank 2 Sensor 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P013D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P013E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Delayed Response - Rich to Lean Bank 1 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P013E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P013F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Delayed Response - Lean to Rich Bank 1 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P013F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P014A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Delayed Response - Rich to Lean Bank 2 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P014A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P014B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Delayed Response - Lean to Rich Bank 2 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P014B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P014C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Slow Response - Rich to Lean Bank 1 Sensor 1",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P014C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P014D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Slow Response - Lean to Rich Bank 1 Sensor 1",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P014D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P014E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Slow Response - Rich to Lean Bank 2 Sensor 1",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P014E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P014F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Slow Response - Lean to Rich Bank 2 Sensor 1",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P014F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P015A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Delayed Response - Rich to Lean Bank 1 Sensor 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P015A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P015B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Delayed Response - Lean to Rich Bank 1 Sensor 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P015B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P015C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Delayed Response - Rich to Lean Bank 2 Sensor 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P015C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P015D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Delayed Response - Lean to Rich Bank 2 Sensor 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P015D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P015E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Excessive Time to Enter Closed Loop Fuel Timing Control",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P015E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P015F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Excessive Time to Enter Closed Loop Cylinder Balance Control",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P015F"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P016A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Excessive Time To Enter Closed Loop Air/Fuel Ratio Control",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P016A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P016B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Closed Loop Air/Fuel Ratio Control At Limit - System Too Rich",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P016B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P016C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Closed Loop Air/Fuel Ratio Control At Limit - System Too Lean",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P016C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P016D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Excessive Time To Enter Closed Loop Fuel Pressure Control",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P016D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P016E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Closed Loop Fuel Pressure Control At Limit - Pressure Too High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P016E"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P016F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Closed Loop Fuel Pressure Control At Limit - Pressure Too Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P016F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P017A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder Head Temperature Sensor A Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P017A"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P017B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder Head Temperature Sensor A Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P017B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P017C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder Head Temperature Sensor A Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P017C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P017D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder Head Temperature Sensor A Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P017D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P017E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder Head Temperature Sensor A Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P017E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P017F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Leak Detection Pump Module Air Filter Restricted",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P017F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P018A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Sensor B Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P018A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P018B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Sensor B Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P018B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P018C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Sensor B Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P018C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P018D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Sensor B Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P018D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P018E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Sensor B Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P018E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P018F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel System Over Pressure Relief Valve Frequent Activation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P018F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P019A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Delayed Response - Rich to Lean Bank 1 Sensor 3",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P019A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P019B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Delayed Response - Lean to Rich Bank 1 Sensor 3",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P019B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P019C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Delayed Response - Rich to Lean Bank 2 Sensor 3",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P019C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P019D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Delayed Response - Lean to Rich Bank 2 Sensor 3",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P019D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P019E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank A Pressure Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P019E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P019F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank A Pressure Sensor Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P019F"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01A0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank A Pressure Sensor Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01A0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01A1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank A Pressure Sensor Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01A1"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01A2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank A Pressure Sensor Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01A2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01A3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Rail Pressure Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01A3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01A4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Rail Pressure Sensor Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01A4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01A5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Rail Pressure Sensor Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01A5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01A6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Rail Pressure Sensor Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01A6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01A7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Rail Pressure Sensor Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01A7"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01A8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Rail/System Pressure - Too Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01A8"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01A9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Rail/System Pressure - Too High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01A9"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01AA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank Temperature Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01AA"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01AB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank Temperature Sensor Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01AB",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01AC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank Temperature Sensor Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01AC",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01AD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank Temperature Sensor Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01AD"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01AE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank Temperature Sensor Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01AE",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01AF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank A Level Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01AF"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01B0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank A Level Sensor Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01B0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01B1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank A Level Sensor Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01B1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01B2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank A Level Sensor Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01B2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01B3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Tank A Level Sensor Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01B3"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01B4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Rail Temperature Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01B4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01B5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Rail Temperature Sensor Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01B5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01B6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Rail Temperature Sensor Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01B6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01B7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Rail Temperature Sensor Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01B7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01B8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Alternative Fuel Rail Temperature Sensor Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01B8"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01B9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Oil Temperature Sensor B Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01B9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01BA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Oil Temperature Sensor B Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01BA",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01BB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Oil Temperature Sensor B Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01BB",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01BC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Oil Temperature Sensor B Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01BC"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01BD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Oil Temperature Sensor B Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01BD",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01BE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Rail Pressure Sensor Circuit Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01BE"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01BF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Rail Pressure Sensor Circuit Range/Performance Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01BF",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01C0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Rail Pressure Sensor Circuit Low Bank 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01C0"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01C1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Rail Pressure Sensor Circuit High Bank 2",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01C1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01C2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Rail Pressure Sensor Circuit Intermittent/Erratic Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01C2",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01C3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Sensor A Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01C3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01C4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Sensor A Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01C4"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01C5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Sensor A Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01C5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01C6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Sensor A Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01C6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01C7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Sensor A Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01C7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01C8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Rail/System Pressure - Too Low Bank 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01C8"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01C9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Rail/System Pressure - Too High Bank 2",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01C9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01CA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Rail Pressure Too Low - Engine Cranking Bank 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01CA",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01CB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 1 Injection Timing Performance - Over Retarded",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01CB",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01CC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 1 Injection Timing Performance - Over Advanced",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01CC"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01CD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 2 Injection Timing Performance - Over Retarded",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01CD"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01CE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 2 Injection Timing Performance - Over Advanced",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01CE",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01CF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 3 Injection Timing Performance - Over Retarded",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01CF",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01D0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 3 Injection Timing Performance - Over Advanced",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01D0"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01D1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 4 Injection Timing Performance - Over Retarded",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01D1"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01D2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 4 Injection Timing Performance - Over Advanced",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01D2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01D3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 5 Injection Timing Performance - Over Retarded",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01D3"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01D4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 5 Injection Timing Performance - Over Advanced",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01D4"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01D5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 6 Injection Timing Performance - Over Retarded",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01D5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01D6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 6 Injection Timing Performance - Over Advanced",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01D6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01D7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 7 Injection Timing Performance - Over Retarded",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01D7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01D8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 7 Injection Timing Performance - Over Advanced",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01D8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01D9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 8 Injection Timing Performance - Over Retarded",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01D9"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01DA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 8 Injection Timing Performance - Over Advanced",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01DA"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01DB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 9 Injection Timing Performance - Over Retarded",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01DB",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01DC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 9 Injection Timing Performance - Over Advanced",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01DC"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01DD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 10 Injection Timing Performance - Over Retarded",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01DD"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01DE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 10 Injection Timing Performance - Over Advanced",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01DE"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01DF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 11 Injection Timing Performance - Over Retarded",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01DF",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01E0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 11 Injection Timing Performance - Over Advanced",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01E0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01E1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 12 Injection Timing Performance - Over Retarded",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01E1"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01E2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cylinder 12 Injection Timing Performance - Over Advanced",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01E2",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01E3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature Sensor 3 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01E3"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01E4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature Sensor 3 Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01E4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01E5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature Sensor 3 Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01E5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01E6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature Sensor 3 Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01E6"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01E7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature Sensor 3 Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01E7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01E8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Heater A Control Circuit/Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01E8"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01E9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Heater A Control Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01E9"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01EA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Heater A Control Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01EA",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01EB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Heater A Control Circuit Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01EB"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01EC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Heater B Control Circuit/Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01EC",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01ED",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Heater B Control Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01ED",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01EE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Heater B Control Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01EE"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01EF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Heater B Control Circuit Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01EF",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01F0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Coolant Temperature Relapsed Below Diagnostic Monitoring Temperature",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01F0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01F1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Circuit Bank 1 Sensor 4",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01F1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01F2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Circuit Low Voltage Bank 1 Sensor 4",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01F2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01F3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Circuit High Voltage Bank 1 Sensor 4",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01F3"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01F4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Circuit Slow Response Bank 1 Sensor 4",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01F4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01F5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Circuit No Activity Detected Bank 1 Sensor 4",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01F5"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01F6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Signal Biased/Stuck Lean Bank 1 Sensor 4",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01F6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01F7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "O2 Sensor Signal Biased/Stuck Rich Bank 1 Sensor 4",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01F7"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01F8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Heater A Control Circuit Driver Current/Temperature Too High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01F8"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01F9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Heater B Control Circuit Driver Current/Temperature Too High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01F9"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01FA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger Outlet Pressure Sensor B Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01FA",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01FB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger Outlet Pressure Sensor B Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01FB"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01FC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger Outlet Pressure Sensor B Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01FC",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01FD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger Outlet Pressure Sensor B Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P01FD",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01FE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger Outlet Pressure Sensor B Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01FE"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P01FF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger Outlet Pressure Sensor A/B Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P01FF"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

@@ -1,0 +1,3278 @@
+[
+  {
+    "code": "U0001",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Speed CAN Communication Bus",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0001",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0073",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Communication Bus A Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0073"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0002",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Speed CAN Communication Bus Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0002",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0003",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Speed CAN Communication Bus (+) Open",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0003",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0004",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Speed CAN Communication Bus (+) Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0004",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0005",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Speed CAN Communication Bus (+) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0005"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0006",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Speed CAN Communication Bus (-) Open",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0006",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0007",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Speed CAN Communication Bus (-) Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0007",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0008",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Speed CAN Communication Bus (-) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0008",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0009",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Speed CAN Communication Bus (-) shorted to Bus (+)",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0009"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0010",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Medium Speed CAN Communication Bus",
+    "severity": "medium",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0010",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0011",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Medium Speed CAN Communication Bus Performance",
+    "severity": "medium",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0011",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0012",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Medium Speed CAN Communication Bus (+) Open",
+    "severity": "medium",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0012"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0013",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Medium Speed CAN Communication Bus (+) Low",
+    "severity": "medium",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0013",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0014",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Medium Speed CAN Communication Bus (+) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0014",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0015",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Medium Speed CAN Communication Bus (-) Open",
+    "severity": "medium",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0015",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0016",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Medium Speed CAN Communication Bus (-) Low",
+    "severity": "medium",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0016",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0017",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Medium Speed CAN Communication Bus (-) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0017"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0018",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Medium Speed CAN Communication Bus (-) shorted to Bus (+)",
+    "severity": "medium",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0018",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0019",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Low Speed CAN Communication Bus",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0019",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0020",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Low Speed CAN Communication Bus Performance",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0020",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0021",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Low Speed CAN Communication Bus (+) Open",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0021"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0022",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Low Speed CAN Communication Bus (+) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0022"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0023",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Low Speed CAN Communication Bus (+) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0023"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0024",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Low Speed CAN Communication Bus (-) Open",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0024"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0025",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Low Speed CAN Communication Bus (-) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0025",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0026",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Low Speed CAN Communication Bus (-) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0026"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0027",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Low Speed CAN Communication Bus (-) shorted to Bus (+)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0027",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0028",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0028",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0029",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus A Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0029"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0030",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus A (+) Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0030",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0031",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus A (+) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0031",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0032",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus A (+) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0032",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0033",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus A (-) Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0033",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0034",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus A (-) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0034"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0035",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus A (-) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0035"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0036",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus A (-) shorted to Bus A (+)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0036"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0037",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0037",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0038",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus B Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0038",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0039",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus B (+) Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0039",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0040",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus B (+) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0040",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0041",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus B (+) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0041",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0042",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus B (-) Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0042"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0043",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus B (-) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0043",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0044",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus B (-) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0044"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0045",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus B (-) shorted to Bus B (+)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0045"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0046",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0046",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0047",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus C Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0047"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0048",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus C (+) Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0048"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0049",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus C (+) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0049"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0050",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus C (+) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0050",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0051",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus C (-) Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0051",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0052",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus C (-) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0052",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0053",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus C (-) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0053",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0054",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus C (-) shorted to Bus C (+)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0054"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0055",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus D",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0055"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0056",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus D Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0056"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0057",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus D (+) Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0057",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0058",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus D (+) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0058"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0059",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus D (+) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0059",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0060",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus D (-) Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0060",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0061",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus D (-) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0061"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0062",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus D (-) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0062",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0063",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus D (-) shorted to Bus D (+)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0063",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0064",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus E",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0064",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0065",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus E Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0065"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0066",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus E (+) Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0066",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0067",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus E (+) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0067",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0068",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus E (+) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0068"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0069",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus E (-) Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0069",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0070",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus E (-) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0070",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0071",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus E (-) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0071",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0072",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus E (-) shorted to Bus E (+)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0072"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0074",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Communication Bus B Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0074",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0075",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Communication Bus C Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0075",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0076",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Communication Bus D Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0076"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0077",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Communication Bus E Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0077"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0078",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Communication Bus F Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0078",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0079",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Communication Bus G Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0079",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U007A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Communication Bus H Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U007A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U007B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Communication Bus I Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U007B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U007C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Communication Bus J Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U007C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U007D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Communication Bus K Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U007D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U007E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Communication Bus L Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U007E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U007F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Communication Bus M Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U007F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0080",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus F",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0080",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0081",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus F Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0081",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0082",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus F + Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0082",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0083",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus F + Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0083",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0084",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus F + High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0084",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0085",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus F - Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0085"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0086",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus F - Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0086"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0087",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus F - High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0087"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0088",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus F - Shorted to Bus F +",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0088"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0089",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus G",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0089"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U008A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus G Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U008A"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U008B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus G (+) Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U008B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U008C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus G (+) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U008C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U008D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus G (+) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U008D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U008E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus G (-) Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U008E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U008F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus G (-) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U008F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0090",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus G (-) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0090"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0091",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus G (-) shorted to Bus G (+)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0091",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0092",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus H",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0092",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0093",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus H Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0093",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0094",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus H (+) Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0094",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0095",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus H (+) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0095",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0096",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus H (+) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0096"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0097",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus H (-) Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0097",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0098",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus H (-) Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0098",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0099",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus H (-) High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0099"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U009A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus H (-) shorted to Bus H (+)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U009A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U009B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus I",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U009B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U009C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus I Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U009C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U009D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus J",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U009D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U009E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Vehicle Communication Bus J Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U009E"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0000",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Não se encontrou falhas | U2100",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0000",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

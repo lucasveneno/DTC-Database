@@ -1,0 +1,30 @@
+[
+  {
+    "code": "SPDVAL1",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Numbers 0-199 is displayed, 200-254 displays circle without number and 255 is for no limit.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPDVAL1"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

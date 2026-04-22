@@ -1,0 +1,30 @@
+[
+  {
+    "code": "TEMP_ACC_FAULTED",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "1 when the UI is displaying or playing fault-related alerts or sounds. Also 1 when pressing main on.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TEMP_ACC_FAULTED",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

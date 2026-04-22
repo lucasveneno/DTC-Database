@@ -1,0 +1,4482 @@
+[
+  {
+    "code": "U0600",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Engine Oil Pressure Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0600"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0601",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Particulate Filter Pressure Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0601"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0602",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Particulate Filter Pressure Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0602",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0603",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Fuel Pressure Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0603"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0604",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Fuel Pressure Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0604",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0605",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost communication With A/C Refrigerant Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0605",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0606",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Throttle/Pedal Position Sensor/Switch A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0606"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0607",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Throttle/Pedal Position Sensor/Switch B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0607"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0608",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Throttle/Pedal Position Sensor/Switch C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0608"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0609",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Manifold Absolute Pressure/Barometric Pressure Sensor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0609",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U060A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Manifold Absolute Pressure Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U060A"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U060B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Turbocharger/Supercharger Boost Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U060B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U060C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Turbocharger/Supercharger Boost Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U060C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U060D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Turbocharger/Supercharger Boost Sensor C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U060D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U060E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Crankcase Pressure Sensor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U060E"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U060F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Mass or Volume Air Flow Sensor A",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U060F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0610",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Mass or Volume Air Flow Sensor B",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0610"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0611",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Intake Air Temperature Sensor 1 Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0611",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0612",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Intake Air Temperature Sensor 1 Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0612"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0613",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Intake Air Temperature Sensor 2 Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0613",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0614",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Intake Air Temperature Sensor 2 Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0614"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0615",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Engine Coolant Bypass Valve A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0615"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0616",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Engine Coolant Bypass Valve B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0616"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0617",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Engine Coolant Bypass Valve C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0617",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0618",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Engine Coolant Bypass Valve D",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0618"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0619",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Reductant Level Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0619",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U061A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Reductant Level Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U061A"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U061B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Reductant Level Sensor C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U061B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U061C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Reductant Temperature Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U061C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U061D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Reductant Temperature Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U061D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U061E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication with Battery Isolation/Voltage Stabilization Control Module",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U061E"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U061F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Gas Temperature Sensor Bank 1 Sensor 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U061F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0620",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Gas Temperature Sensor Bank 1 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0620",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0621",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Gas Temperature Sensor Bank 2 Sensor 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0621",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0622",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Gas Temperature Sensor Bank 2 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0622",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0623",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Coolant Pump “A”",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0623",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0624",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Coolant Pump “B”",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0624",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0625",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Fuel Rail Pressure Sensor Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0625",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0626",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With A/C Refrigerant Pressure Sensor “A”",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0626"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0627",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With A/C Refrigerant Temperature Sensor “A”",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0627",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0628",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With A/C Refrigerant Pressure Sensor “B”",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0628",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0629",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With A/C Refrigerant Temperature Sensor “B”",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0629"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U062A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With A/C Refrigerant Distribution Valve Actuator “A”",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U062A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U062B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With A/C Refrigerant Distribution Valve Actuator “B”",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U062B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U062C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With A/C Refrigerant Distribution Valve Actuator “C”",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U062C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U062D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With A/C Refrigerant Distribution Valve Actuator “D”",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U062D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U062E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With A/C Refrigerant Expansion Valve Actuator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U062E"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U062F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Coolant Pump C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U062F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0630",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Engine Coolant Temperature Sensor 4",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0630",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0631",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Engine Coolant Temperature Sensor 5",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0631"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0632",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Fan 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0632",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0633",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Fan 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0633",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0634",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Hybrid/EV Battery Pack Coolant Temperature Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0634",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0635",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Hybrid/EV Battery Pack Coolant Temperature Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0635",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0636",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Hybrid/EV Battery Pack Coolant Control Valve A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0636"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0637",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Hybrid/EV Battery Pack Coolant Control Valve B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0637"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0638",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Hybrid/EV Electronics Coolant Temperature Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0638"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0639",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Hybrid/EV Electronics Coolant Temperature Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0639",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U063A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Hybrid/EV Electronics Coolant Temperature Sensor C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U063A"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U063B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Coolant Bypass Valve Actuator A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U063B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U063C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Coolant Bypass Valve Actuator B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U063C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U063D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Hybrid/EV Electronics Coolant Pump A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U063D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U063E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Heat Exchanger Bypass Valve Actuator A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U063E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U063F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Engine Coolant Flow Control Valve Position Sensor",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U063F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0640",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With EVAP Fuel Vapor Temperature Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0640",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0641",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With EVAP System Pressure Sensor/Switch Circuit A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0641",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0642",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With EVAP System Pressure Sensor/Switch Circuit B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0642",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0643",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Turbocharger/Supercharger A Temperature Sensor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0643",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0644",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Wastegate Position Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0644"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0645",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Active Air Dam Module",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0645",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0646",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Motor Electronics Coolant Pump A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0646",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0647",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Motor Electronics Coolant Pump B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0647"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0648",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Motor Electronics Coolant Pump C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0648"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0649",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Coolant Pump D",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0649",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U064A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Hybrid/EV Battery Pack Current Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U064A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U064B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Hybrid/EV Battery Pack Current Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U064B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U064C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Hybrid/EV Battery Pack Current Sensor C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U064C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U064D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Trailer Brake Control Switch",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U064D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U064E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With EGR Cooler Bypass Position Sensor Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U064E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U064F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Intake Manifold Runner Position Sensor Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U064F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0650",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Pressure Control Valve A Sensor/Switch",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0650",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0651",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With EGR Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0651"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0652",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With EGR Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0652",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0653",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With EGR Sensor C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0653",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0654",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Diesel Intake Air Flow A Position Sensor",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0654",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0655",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Diesel Intake Air Flow B Position Sensor",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0655",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0656",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Turbocharger/Supercharger Boost Control A Position Sensor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0656"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0657",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Turbocharger/Supercharger Bypass Valve A Position Sensor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0657",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0658",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Windshield Temperature Sensor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0658",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0659",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Left Front Temperature Actuator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0659"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U065A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Right Front Temperature Actuator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U065A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U065B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Left Front Mode Actuator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U065B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U065C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Right Front Mode Actuator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U065C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U065D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Air Intake Actuator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U065D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U065E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Ram Air Actuator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U065E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U065F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Left Rear Temperature Actuator A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U065F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0660",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Left Rear Temperature Actuator B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0660",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0661",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Right Rear Temperature Actuator A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0661",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0662",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Right Rear Temperature Actuator B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0662"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0663",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Rear Mode Actuator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0663",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0664",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Rear HVAC Air Cutoff Actuator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0664",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0665",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Fuel Rail Pressure Sensor Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0665"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0666",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Reductant Pressure Sensor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0666"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0667",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Engine Oil Temperature Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0667",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0668",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Engine Oil Level Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0668"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0669",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With EGR Sensor D",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0669"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U066A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With EGR Sensor E",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U066A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U066B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Turbocharger/Supercharger Bypass Valve B Position Sensor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U066B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U066C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Heat Exchanger Bypass Valve Actuator B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U066C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U066D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Charge Air Cooler Temperature Sensor Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U066D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U066E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Charge Air Cooler Temperature Sensor Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U066E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U066F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Low Pressure Fuel System Sensor",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U066F"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0670",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Fuel Temperature Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0670",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0671",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Fuel Temperature Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0671"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0672",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Engine Coolant Pump",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0672",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0673",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Ion Sense Module",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0673",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0674",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Wastegate Position Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0674"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0675",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Turbocharger/Supercharger Speed Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0675"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0676",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Fuel Level Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0676",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0677",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Fuel Level Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0677"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0678",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Fuel Level Sensor C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0678",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0679",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Transmission Fluid Pressure Sensor/Switch A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0679",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U067A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Transmission Fluid Pressure Sensor/Switch B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U067A"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U067B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Engine Disconnect Clutch Pressure Sensor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U067B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U067C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Fan 3",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U067C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U067D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Fan 4",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U067D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U067E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Pressure Control Valve B Sensor/Switch",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U067E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U067F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Barometric Pressure Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U067F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0680",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Barometric Pressure Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0680"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0681",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Throttle/Pedal Position Sensor/Switch D",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0681"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0682",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Throttle/Pedal Position Sensor/Switch E",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0682",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0683",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Throttle/Pedal Position Sensor/Switch F",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0683",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0684",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Catalyst Temperature Bank 1 Sensor 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0684"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0685",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Catalyst Temperature Bank 1 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0685",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0686",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Catalyst Temperature Bank 2 Sensor 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0686",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0687",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Catalyst Temperature Bank 2 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0687",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0688",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Throttle Position Sensor/Switch G",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0688"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0689",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Turbocharger/Supercharger B Temperature Sensor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0689",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U068A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Barometric Pressure Sensor C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U068A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U068B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Turbocharger/Supercharger Inlet Pressure Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U068B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U068C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Turbocharger/Supercharger Inlet Pressure Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U068C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U068D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With EGR Temperature Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U068D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U068E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With EGR Temperature Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U068E"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U068F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With EGR Temperature Sensor C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U068F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0690",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With EGR Temperature Sensor D",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0690"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0691",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Pressure Sensor A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0691"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0692",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Pressure Sensor B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0692"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0693",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Humidity Sensor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0693",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0694",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Hybrid/EV Battery Pack Coolant Pump A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0694",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0695",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Hybrid/EV Battery Pack Coolant Pump B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0695",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0696",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Particulate Filter Pressure Sensor C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0696",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0697",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Particulate Filter Pressure Sensor D",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0697",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0698",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication with Coolant Pump “E”",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U0698"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U0699",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication with Coolant Pump “F”",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U0699",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U069A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Gas Temperature Sensor Bank 1 Sensor 3",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U069A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U069B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Gas Temperature Sensor Bank 1 Sensor 4",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U069B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U069C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Gas Temperature Sensor Bank 2 Sensor 3",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U069C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U069D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Gas Temperature Sensor Bank 2 Sensor 4",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U069D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U069E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication with Coolant Heater A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U069E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U069F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Lost Communication With Exhaust Pressure Sensor C",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U069F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "code": "REARDIFFLCK_TQ_ACTL (VAL 4095)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault\" 4094 \"Unknown",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "REARDIFFLCK_TQ_ACTL (VAL 4095)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "REARDIFFFALT_D_STAT (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Diff_Failed_Closed\" 2 \"Diff_Failed_Open\" 1 \"Fault_Non_Specific\" 0 \"No_Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "REARDIFFFALT_D_STAT (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "REARDIFFLCK_TQ2_RQMX (VAL 4095)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "REARDIFFLCK_TQ2_RQMX (VAL 4095)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "REARDIFFOIL_TE_ACTL (VAL 511)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "REARDIFFOIL_TE_ACTL (VAL 511)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "REARDIFFLCK_D_RQDRV (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 2 \"NoRequest\" 1 \"On\" 0 \"Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "REARDIFFLCK_D_RQDRV (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

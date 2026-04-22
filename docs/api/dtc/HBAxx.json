@@ -1,0 +1,114 @@
+[
+  {
+    "code": "HBA_SYSOPTSTA (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "None HBA Option (Default)\" 1 \"HBA Option\" 2 \"Reserved\" 3 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "HBA_SYSOPTSTA (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "HBA_SYSSTA (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "HBA Disable\" 1 \"HBA Enable & High Beam Off\" 2 \"HBA Enable & High Beam On\" 3 \"Reserved\" 4 \"Reserved\" 5 \"Reserved\" 6 \"Reserved\" 7 \"System Fail",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "HBA_SYSSTA (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "HBA_INDLMPREQ (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "HBA Indicator Lamp Off\" 1 \"HBA Indicator Lamp On\" 2 \"Reserved\" 3 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "HBA_INDLMPREQ (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "HBA_OPTUSMSTA (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "None HBA Option (Default)\" 1 \"HBA Function Off\" 2 \"HBA Function On\" 3 \"Invalid (Fail)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "HBA_OPTUSMSTA (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

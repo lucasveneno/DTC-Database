@@ -1,0 +1,7170 @@
+[
+  {
+    "code": "P0400",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Gas Recirculation Flow Malfunction",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0400",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0401",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Gas Recirculation Flow Insufficient Detected",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0401"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0402",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Gas Recirculation Flow Excessive Detected",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0402",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0403",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Gas Recirculation Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0403"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0404",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Gas Recirculation Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0404",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0405",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Gas Recirculation Sensor A Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0405",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0406",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Gas Recirculation Sensor A Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0406"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0407",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Gas Recirculation Sensor B Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0407",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0408",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Gas Recirculation Sensor B Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0408"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0410",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Secondary Air Injection System Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0410"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0411",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Secondary Air Injection System Incorrect Flow Detected",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0411",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0412",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Secondary Air Injection System Switching Valve A Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0412"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0413",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Secondary Air Injection System Switching Valve A Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0413"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0414",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Secondary Air Injection System Switching Valve A Circuit Shorted",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0414",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0415",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Secondary Air Injection System Switching Valve B Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0415",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0416",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Secondary Air Injection System Switching Valve B Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0416",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0417",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Secondary Air Injection System Switching Valve B Circuit Shorted",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0417"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0418",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Secondary Air Injection System Relay ‘A\" Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0418",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0419",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Secondary Air Injection System Relay \"B’ Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0419",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0420",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Catalyst System Efficiency Below Threshold (Bank 1)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0420"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0421",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Warm Up Catalyst Efficiency Below Threshold (Bank 1)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0421"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0422",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Main Catalyst Efficiency Below Threshold (Bank 1)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0422"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0423",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Heated Catalyst Efficiency Below Threshold (Bank 1)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0423",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0424",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Heated Catalyst Temperature Below Threshold (Bank 1)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0424",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0426",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do catalisador , bloco 1 – faixa/funcionamento | Cabos, má conexão, sensor de temperatura do Catalisador",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0426"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0427",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do catalisador , bloco 1 – sinal de entrada baixo | Curto circuito à massa nos cabos, sensor de temperatura do catalisador , módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0427",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0428",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do catalisador , bloco 1 – sinal de entrada alto | Curto circuito ao positivo nos cabos, sensor de temperatura do catalisador , módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0428",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0430",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Catalyst System Efficiency Below Threshold (Bank 2)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0430",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0431",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Warm Up Catalyst Efficiency Below Threshold (Bank 2)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0431",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0432",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Main Catalyst Efficiency Below Threshold (Bank 2)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0432"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0433",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Heated Catalyst Efficiency Below Threshold (Bank 2)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0433",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0434",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Heated Catalyst Temperature Below Threshold (Bank 2)",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0434",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0436",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do catalisador , bloco 2 – faixa/funcionamento | Cabos, má conexão, sensor de temperatura do Catalisador",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0436",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0437",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do catalisador , bloco 2 – sinal de entrada baixo | Curto circuito à massa nos cabos, sensor de temperatura do catalisador , módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0437",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0438",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do catalisador , bloco 2 – sinal de entrada alto | Curto circuito ao positivo nos cabos, sensor de temperatura do catalisador , módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0438"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0440",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0440",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0441",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Incorrect Purge Flow",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0441",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0442",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Leak Detected (small leak)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0442"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0443",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Purge Control Valve Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0443",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0444",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Purge Control Valve Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0444",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0445",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Purge Control Valve Circuit Shorted",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0445",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0446",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Vent Control Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0446"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0447",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Vent Control Circuit Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0447",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0448",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Vent Control Circuit Shorted",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0448"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0449",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Vent Valve/Solenoid Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0449",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0450",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Pressure Sensor Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0450"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0451",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Pressure Sensor Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0451"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0452",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Pressure Sensor Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0452",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0453",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Pressure Sensor High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0453",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0454",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Pressure Sensor Intermittent",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0454",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0455",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission Control System Leak Detected (gross leak)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0455"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0460",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Level Sensor Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0460"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0461",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Level Sensor Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0461"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0462",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Level Sensor Circuit Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0462",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0463",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Level Sensor Circuit High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0463",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0464",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel Level Sensor Circuit Intermittent",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0464",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0465",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Purge Flow Sensor Circuit Malfunction",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0465",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0466",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Purge Flow Sensor Circuit Range/Performance",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0466",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0467",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Purge Flow Sensor Circuit Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0467",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0468",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Purge Flow Sensor Circuit High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0468",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0469",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Purge Flow Sensor Circuit Intermittent",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0469"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0470",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Pressure Sensor Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0470",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0471",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Pressure Sensor Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0471"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0472",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Pressure Sensor Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0472",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0473",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Pressure Sensor High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0473",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0474",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Pressure Sensor Intermittent",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0474"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0475",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0475",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0476",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0476"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0477",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0477"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0478",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0478"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0479",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve Intermittent",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0479"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0480",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Cooling Fan I Control Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0480"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0481",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Cooling Fan 2 Control Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0481",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0482",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Cooling Fan 3 Control Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0482",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0483",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Cooling Fan Rationality Check Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0483",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0484",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Cooling Fan Circuit Over Current",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0484",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0485",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Cooling Fan Power/Ground Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0485"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0409",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de recirculação de gases de escape A – circuito defeituoso | Cabos, má conexão, sensor de recirculação de gases de escape, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0409",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0425",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do catalisador , bloco 1 | Cabos, má conexão, sensor de temperatura do catalisador , módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0425"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0429",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Aquecedor do catalisador , bloco 1 – circuito de controle defeituoso | Cabos, relé, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0429"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0435",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do catalisador , bloco 2 | Cabos, má conexão, sensor de temperatura do catalisador , módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0435",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0439",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Aquecedor do catalisador , bloco 2 – circuito de controle defeituoso | Cabos, relé, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0439"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0456",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de emissões por evaporação – detectada fuga muito  pequena | Falha mecânica, conexão(es) de tubo(s) flexível(is)sensor de pressão de emissões por evaporação",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0456"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0457",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de emissões por evaporação – fuga detectada (tampa do tanque solta/retirada) | Falha mecânica, conexão(es) de tubo(s) flexível(is)sensor de pressão de emissões por evaporação",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0457"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0458",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de emissões por evaporação, Válvula de controle de emissões por evaporação – sinal baixo | Curto circuito à massa nos cabos, válvula de controle de emissões por evaporação",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0458"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0459",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de emissões por evaporação, Válvula de controle de emissões por evaporação – sinal alto | Curto circuito ao positivo nos cabos, válvula de controle de emissões por evaporação",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0459",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0486",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de posição da Válvula de recirculação de gases de escape B – circuito defeituoso | Cabos, má conexão, sensor de posição da válvula de recirculação de gases de escape, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0486"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0487",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de recirculação de gases de escape, controle de posição da borboleta – circuito defeituoso | Cabos, má conexão, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0487"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0488",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de recirculação de gases de escape, controle de posição da borboleta – faixa/funcionamento | Cabos, má conexão, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0488"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0489",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de recirculação de gases de escape – sinal baixo | Curto circuito à massa nos cabos, válvula de recirculação de gases de escape",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0489"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0490",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de recirculação de gases de escape – sinal alto | Curto circuito ao positivo nos cabos, válvula de recirculação de gases de escape",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0490",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0491",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de injeção de ar secundário, bloco 1 – funcionamento incorreto | Cabos, solenóide de injeção de ar secundário, conexões de tubos flexíveis, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0491",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0492",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de injeção de ar secundário, bloco 2 – funcionamento incorreto | Cabos, solenóide de injeção de ar secundário, conexões de tubos flexíveis, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0492",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0493",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sobrevelocidade do motor do ventilador de líquido de arrefecimento do motor (conexão bloqueada) | Conexão do motor do ventilador, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0493",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0494",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Velocidade do motor do ventilador de líquido de arrefecimento do motor – baixa | Cabos, relé, motor do ventilador, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0494"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0495",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Velocidade do motor do ventilador de líquido de arrefecimento do motor – alta | Cabos, relé, motor do ventilador, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0495",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0496",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de emissões por evaporação – fluxo de purga alto | Cabos, válvula de controle de emissões por evaporação, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0496",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0497",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de emissões por evaporação – fluxo de purga baixo | Cabos, válvula de controle de emissões por evaporação, tubos flexíveis obstruidos, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0497",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0498",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de emissões por evaporação, controle de ventilação – sinal baixo | Curto circuito à massa nos cabos, válvula de controle de emissões por evaporação",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0498",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0499",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de emissões por evaporação, controle de ventilação – sinal alto | Curto circuito ao positivo nos cabos, válvula de controle de emissões por evaporação",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0499"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P040A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor A Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P040A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P040B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor A Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P040B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P040C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor A Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P040C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P040D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor A Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P040D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P040E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor A Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P040E"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P040F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor A/B Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P040F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P041A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor B Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P041A"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P041B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor B Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P041B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P041C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor B Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P041C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P041D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor B Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P041D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P041E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor B Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P041E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P041F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "AIR System Switching Valve A Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P041F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P042A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Temperature Sensor Circuit Bank 1 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P042A"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P042B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Temperature Sensor Circuit Range/Performance Bank 1 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P042B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P042C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Temperature Sensor Circuit Low Bank 1 Sensor 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P042C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P042D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Temperature Sensor Circuit High Bank 1 Sensor 2",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P042D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P042E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR A Control Stuck Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P042E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P042F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR A Control Stuck Closed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P042F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P043A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Temperature Sensor Circuit Bank 2 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P043A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P043B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Temperature Sensor Circuit Range/Performance Bank 2 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P043B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P043C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Temperature Sensor Circuit Low Bank 2 Sensor 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P043C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P043D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Temperature Sensor Circuit High Bank 2 Sensor 2",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P043D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P043E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Leak Detection Reference Orifice Low Flow",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P043E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P043F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Leak Detection Reference Orifice High Flow",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P043F"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P044A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Sensor C Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P044A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P044B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Sensor C Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P044B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P044C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Sensor C Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P044C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P044D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Sensor C Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P044D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P044E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Sensor C Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P044E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P044F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "AIR System Switching Valve A Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P044F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P045A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR B Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P045A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P045B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR B Control Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P045B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P045C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR B Control Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P045C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P045D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR B Control Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P045D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P045E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR B Control Stuck Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P045E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P045F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR B Control Stuck Closed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P045F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P046A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Temperature Sensor 1/2 Correlation Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P046A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P046B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Temperature Sensor 1/2 Correlation Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P046B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P046C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Sensor A Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P046C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P046D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Sensor A Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P046D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P046E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Sensor B Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P046E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P046F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Sensor B Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P046F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P047A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Sensor B Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P047A"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P047B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Sensor B Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P047B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P047C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Sensor B Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P047C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P047D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Sensor B Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P047D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P047E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Sensor B Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P047E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P047F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve A Stuck Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P047F"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P048A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve A Stuck Closed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P048A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P048B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve A Position Sensor/Switch Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P048B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P048C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve A Position Sensor/Switch Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P048C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P048D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve A Position Sensor/Switch Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P048D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P048E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve A Position Sensor/Switch Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P048E"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P048F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve A Position Sensor/Switch Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P048F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P049A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR B Flow",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P049A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P049B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR B Flow Insufficient Detected",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P049B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P049C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR B Flow Excessive Detected",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P049C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P049D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR A Control Position Exceeded Learning Limit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P049D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P049E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR B Control Position Exceeded Learning Limit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P049E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P049F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P049F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04A0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve B Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04A0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04A1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve B Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04A1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04A2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve B High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04A2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04A3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve B Intermittent",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04A3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04A4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve B Stuck Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04A4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04A5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve B Stuck Closed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04A5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04A6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve B Position Sensor/Switch Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04A6"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04A7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve B Position Sensor/Switch Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04A7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04A8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve B Position Sensor/Switch Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04A8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04A9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve B Position Sensor/Switch Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04A9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04AA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Pressure Control Valve B Position Sensor/Switch Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04AA",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04AB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Purge Control Valve B Circuit/Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04AB",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04AC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Purge Control Valve B Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04AC"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04AD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Purge Control Valve B Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04AD",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04AE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Purge Control Valve B Performance/Stuck Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04AE"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04AF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Purge Control Valve B Stuck Closed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04AF",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04B0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Refueling Vapor Control Valve Circuit/Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04B0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04B1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Refueling Vapor Control Valve Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04B1"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04B2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Refueling Vapor Control Valve Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04B2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04B3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Refueling Vapor Control Valve Stuck Performance/Stuck Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04B3"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04B4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Refueling Vapor Control Valve Stuck Closed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04B4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04B5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Stuck Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04B5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04B6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Stuck Closed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04B6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04B7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Position Sensor/Switch Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04B7"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04B8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Position Sensor/Switch Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04B8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04B9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Position Sensor/Switch Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04B9"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04BA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Position Sensor/Switch Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04BA",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04BB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Lock Control Circuit/Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04BB",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04BC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Lock Control Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04BC",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04BD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Lock Control Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04BD",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04BE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Lock Control Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04BE"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04BF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Unlock Control Circuit/Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04BF",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04C0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Unlock Control Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04C0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04C1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Unlock Control Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04C1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04C2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Unlock Control Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04C2",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04C3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Lock Position Sensor/Switch Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04C3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04C4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Lock Position Sensor/Switch Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04C4"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04C5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Lock Position Sensor/Switch Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04C5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04C6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Lock Position Sensor/Switch Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04C6"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04C7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Lock Position Sensor/Switch Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04C7"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04C8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Open Request Sensor/Switch Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04C8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04C9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Open Request Sensor/Switch Performance/Stuck Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04C9"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04CA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Open Request Sensor/Switch Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04CA",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04CB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Open Request Sensor/Switch Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04CB",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04CC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Open Request Sensor/Switch Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04CC",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04CD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Open Request Sensor/Switch Stuck On",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04CD",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04CE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor C Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04CE"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04CF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor C Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04CF",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04D0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor C Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04D0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04D1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor C Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04D1"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04D2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor C Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04D2",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04D3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Brake Input Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04D3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04D4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Brake Input Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04D4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04D5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Brake Input Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04D5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04D6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Brake Input Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04D6"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04D7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Brake Input Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04D7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04D8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Excessive Time To Enter Closed Loop EGR Control",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04D8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04D9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Closed Loop EGR Control At Limit - Flow Too Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04D9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04DA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Closed Loop EGR Control At Limit - Flow Too High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04DA"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04DB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Crankcase Ventilation System Disconnected",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04DB",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04DC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Fill Door Position Sensor/Switch Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04DC"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04DD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cold Start EGR A Flow Insufficient Detected",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04DD",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04DE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cold Start EGR A Flow Excessive Detected",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04DE"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04DF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Purge Control Valve A Performance/Stuck Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04DF"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04E0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Purge Control Valve A Stuck Closed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04E0"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04E1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Crankcase Ventilation Hose Connection Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04E1"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04E2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Crankcase Ventilation Hose Connection Sensor Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04E2",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04E3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Crankcase Ventilation Hose Connection Sensor Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04E3"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04E4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Crankcase Ventilation Hose Connection Sensor Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04E4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04E5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor D Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04E5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04E6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor D Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04E6"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04E7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor D Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04E7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04E8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor D Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04E8"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04E9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Temperature Sensor D Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04E9"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04EA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Small Leak Detected - Fuel Tank Side",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04EA",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04EB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Small Leak Detected - Fresh Air Side",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04EB",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04EC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Large Leak Detected - Fuel Tank Side",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04EC",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04ED",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Large Leak Detected - Fresh Air Side",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04ED"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04EE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Very Small Leak Detected - Fuel Tank Side",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04EE"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04EF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Very Small Leak Detected - Fresh Air Side",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04EF",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04F0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System High Load Purge Line A Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04F0"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04F1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Purge Line Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04F1"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04F2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Heater Supply Voltage Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04F2",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04F3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Heater Supply Voltage Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04F3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04F4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Heater Circuit Low Bank 1",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04F4"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04F5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Heater Circuit Low Bank 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04F5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04F6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Heater Circuit High Bank 1",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04F6"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04F7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Heater Circuit High Bank 2",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04F7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04F8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Heater Circuit Intermittent Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04F8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04F9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Heater Circuit Intermittent Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04F9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04FA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR A Control Temperature Too High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04FA",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04FB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Crankcase Ventilation Hose Connection Sensor Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04FB",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04FC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Crankcase Ventilation System Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04FC",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04FD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EGR Actuator A Control Processor Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04FD",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04FE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Heater Circuit Performance Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P04FE"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P04FF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Catalyst Heater Circuit Performance Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P04FF",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

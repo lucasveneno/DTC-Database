@@ -1,0 +1,2830 @@
+[
+  {
+    "code": "P1600",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "ECM BATT Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1600",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1601",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Serial Comm. Problem With Device 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1601",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1602",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Knock Sensor (KS) Module Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1602"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1603",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Loss of SDM Serial Data",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1603"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1604",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Loss of IPC Serial Data",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1604"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1605",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Knock Control CPU.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1605"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1606",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Serial Communication Problem With Device 6",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1606",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1607",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "ECM/PCM Internal Circuit Failure A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1607",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1608",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Serial Communication Problem With Device 8",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1608",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1609",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Loss Of TCS Serial Data",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1609",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1610",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Loss of PZM Serial Data",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1610",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1611",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Loss of CVRTD Serial Data",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1611",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1612",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Loss of IPM Serial Data",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1612",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1613",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Loss of DIM Serial Data",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1613",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1614",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Loss of RIM Serial Data",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1614",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1615",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Loss of VTD Serial Data",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1615"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1616",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Dados inválidos do módulo de controle da carroceria | Dados inválidos do módulo de controle da carroceria",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1616"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1617",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Oil Level Switch Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1617",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1618",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Glow Plug Heater Relay Circuit Short To B+",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1618",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1619",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Oil Life Monitor Reset Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1619",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1620",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Low Coolant Circuit",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1620",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1621",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Control Module Long Term Memory Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1621"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1622",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Cylinder Select",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1622"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1623",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Transmission Temp Pull-Up Resistor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1623"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1624",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Customer Snapshot Requested - Data Available",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1624"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1625",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "TCM System Reset",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1625",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1626",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Theft Deterrent Fuel Enable Signal Not Received",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1626",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1627",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "A/D Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1627",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1628",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "ECT Pull-Up Resistor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1628"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1629",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Theft Deterrent System - Cranking Signal",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1629",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1630",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Traction Control System.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1630",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1631",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Theft Deterrent Start Enable Signal Not Correct",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1631"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1632",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Theft Deterrent Fuel Disable Signal Received",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1632",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1633",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "ECM.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1633"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1634",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Ignition 1 Switch Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1634"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1635",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "5 Volt Reference Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1635",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1636",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "PCM Stack Overrun",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1636",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1637",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Generator L-Terminal Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1637",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1638",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Generator F-Terminal Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1638",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1639",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "5 Volt Reference 2 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1639"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1640",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Driver-1-Input High Voltage",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1640",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1641",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Malfunction Indicator Lamp (MIL) Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1641",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1642",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Vehicle Speed Output Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1642",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1643",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Speed Output Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1643"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1644",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Traction Control Delivered Torque Output Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1644",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1645",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission (EVAP) Vent Solenoid Contorl Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1645",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1650",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Control Module Output B Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1650"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1651",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fan 1 Relay Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1651",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1652",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Idle Air Control Valve Control Circuit.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1652",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1653",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Oil Level Lamp Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1653",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1654",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Cruise Control Inhibit Output Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1654",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1655",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "SEAF/SEFA/TMA/TMB Signal Line Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1655"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1660",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle FI Signal A Circuit Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1660",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1661",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "EGR Circuit.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1661"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1662",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "EGR by-pass Valve Control Circuit.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1662",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1663",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Oil Life Lamp Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1663"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1667",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Reverse Inhibit Solenoid Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1667",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1668",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "PCM - IDM Communications Error",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1668"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1670",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Driver 4",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1670"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1680",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Driver 5",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1680"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1681",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle FI Signal A Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1681"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1682",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle FI Signal A High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1682"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1683",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Driver 5 Line 3",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1683"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1684",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Driver 5 Line 4",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1684",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1685",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Driver 5 Line 5",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1685",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1686",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle FI Signal B Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1686"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1687",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle FI Signal B High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1687"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1688",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "PONTIAC",
+    "title": "No Title",
+    "description": "Internal Fuel Injection Pump Controller Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1688"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1689",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Delivered Torque Circuit Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1689",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1690",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "ECM Loop Overrun",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1690"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1691",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Coolant Gage Circuit Low Voltage",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1691",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1692",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Coolant Gage Circuit High Voltage",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1692"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1693",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Tachometer Circuit Low Voltage",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1693",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1694",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Tachometer Circuit High Voltage",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1694",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1696",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Remote Keyless Entry Voltage High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1696",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1697",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Lâmpada de diagnóstico | Lâmpada de diagnóstico",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1697"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1698",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Link de comunicação | Link de comunicação",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1698",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1656",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "OCV Circuit.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1656",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1671",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Driver 4 Line 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1671",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1672",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Low Engine Oil Level Lamp Control Circuit",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1672",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1676",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "FPTDR Signal Line Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1676",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1677",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Driver 4 Line 7",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1677"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1678",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "FPTDR Signal Line Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1678"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1646",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Evaporative Emission (EVAP) Vent Solenoid Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1646"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1647",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Driver 1 Line 7",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1647",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1657",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "1-4 Upshift Solenoid Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1657",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1658",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Wastegate Valve Control Circuit.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1658"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1664",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "1-4 Upshift Lamp Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1664",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1665",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Driver 3 Line 5",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1665",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1666",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Driver 3 Line 6",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1666",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1669",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "ABS Unit Expected",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1669"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1673",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Hot Lamp Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1673"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1674",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Tachometer Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1674"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1675",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "EVAP Vent Solenoid Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1675"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1695",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Remote Keyless Entry Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1695",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1699",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "SUBARU",
+    "title": "No Title",
+    "description": "Engine Torque Control Cut Signal Circuit High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1699",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1648",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Data Bus Powertrain Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1648",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1649",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Data Bus Powertrain Missing Message From Brake Controller",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1649",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1679",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Drive By Wire MIL Circuit Open Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1679"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1659",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle do ventilador 1 curto com positivo",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1659",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P166_COM_NENGTSC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "P055 torque limitation for gearbox",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P166_COM_NENGTSC"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

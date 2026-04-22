@@ -1,0 +1,28 @@
+{
+  "code": "EPASS_ECU2STATE (VAL 0)",
+  "system": "uds",
+  "category_letter": "UDS",
+  "generic": false,
+  "manufacturer_specific": true,
+  "manufacturer": null,
+  "title": "No Title",
+  "description": "EPASS_Ecu2State_Initialisation_Arbitration\" 1 \"EPASS_Ecu2State_Reserved\" 2 \"EPASS_Ecu2State_Reserved1\" 3 \"EPASS_Ecu2State_Initialisation_Complete\" 4 \"EPASS_Ecu2State_Passive\" 5 \"EPASS_Ecu2State_Passive_Faulted\" 6 \"EPASS_Ecu2State_Assist_Active\" 7 \"EPASS_Ecu2State_Assist_Standby\" 8 \"EPASS_Ecu2State_Eac_Active\" 9 \"EPASS_Ecu2State_Eac_Standby\" 15 \"EPASS_Ecu2State_Invalid",
+  "severity": "unknown",
+  "domain": "unknown",
+  "subsystem": null,
+  "standard": "Unknown",
+  "aliases": [],
+  "related_codes": [],
+  "search_terms": [
+    "EPASS_ECU2STATE (VAL 0)",
+    "No Title"
+  ],
+  "symptoms": [],
+  "possible_causes": [],
+  "possible_fixes": [],
+  "metadata": {
+    "confidence": 0.5,
+    "reviewed": false,
+    "sources": []
+  }
+}

@@ -1,0 +1,394 @@
+[
+  {
+    "code": "TRLRYAWWACTL_D_QF (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "OK\" 2 \"Not_Within_Specifications\" 1 \"No_Data_Exists\" 0 \"Faulty",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRLRYAWWACTL_D_QF (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRLRYAW_W_ACTL (VAL 65535)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 65534 \"NoDataExists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRLRYAW_W_ACTL (VAL 65535)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRLRHITYAW_ANRATE_ACTL (VAL 4095)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault\" 4094 \"NoDataExists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRLRHITYAW_ANRATE_ACTL (VAL 4095)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRLRHITCHYAW_D_STAT (VAL 15)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 14 \"NotUsed_4\" 13 \"NotUsed_3\" 12 \"NotUsed_2\" 11 \"NotUsed_1\" 10 \"FaultyYrsuConnection\" 9 \"FaultyYrsu\" 8 \"HiConfdLrndAngle\" 7 \"LowConfdLrndAngle\" 6 \"HiConfdAngleMem\" 5 \"LowConfdAngleMem\" 4 \"InitNoTadAngle\" 3 \"InitInputs\" 2 \"TadTrlrDataOutOfRange\" 1 \"TadNotWithinSpecification\" 0 \"NoConnectionWithYrsu",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRLRHITCHYAW_D_STAT (VAL 15)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRLRHITCHYAW_AN_ACTL (VAL 4095)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 4094 \"NoDataExists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRLRHITCHYAW_AN_ACTL (VAL 4095)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRLRAIDSWTCH_D_RQDRV (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 2 \"NotUsed\" 1 \"Pressed\" 0 \"Not_Pressed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "TRLRAIDSWTCH_D_RQDRV (VAL 3)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRLRAIDCTL_U_RQDRV (VAL 4095)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 4094 \"NoDataExists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRLRAIDCTL_U_RQDRV (VAL 4095)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRLRTRGTACQUIRE_D_STAT (VAL 7)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 6 \"NotUsed_2\" 5 \"NotUsed_1\" 4 \"RVCforTBA_Activated\" 3 \"Processing\" 2 \"TargetNotAcquired\" 1 \"TargetAcquired\" 0 \"Null",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRLRTRGTACQUIRE_D_STAT (VAL 7)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRLRRVRSE_D_STAT (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 2 \"TrailerReverseGuidanceLite\" 1 \"On\" 0 \"Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRLRRVRSE_D_STAT (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRLRAID_D2_STAT (VAL 15)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 14 \"NotUsed_4\" 13 \"NotUsed_3\" 12 \"NotUsed_2\" 11 \"NotUsed_1\" 10 \"DirtyCamera\" 9 \"IncorrectLighting\" 8 \"TrackingLost\" 7 \"TrackingUnknownConfidence\" 6 \"TrackingHighConfidence\" 5 \"TrackingMediumConfidence\" 4 \"TrackingLowConfidence\" 3 \"TurnRequested\" 2 \"DriveStraighRequested\" 1 \"Initializing\" 0 \"NotTracking",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "TRLRAID_D2_STAT (VAL 15)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRLRAID_AN3_ACTL (VAL 2047)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRLRAID_AN3_ACTL (VAL 2047)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRLRAID_ANRATE2_ACTL (VAL 1023)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "TRLRAID_ANRATE2_ACTL (VAL 1023)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRLRAIDSETUP_D_STAT (VAL 7)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 6 \"NotUsed_3\" 5 \"NotUsed_2\" 4 \"NotUsed_1\" 3 \"EnterParameters\" 2 \"EndSetup\" 1 \"BeginSetup\" 0 \"Null",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "TRLRAIDSETUP_D_STAT (VAL 7)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRLRLAMPCTL_D_STAT (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "NotUsed\" 2 \"TrlrLampCnnctDrvFailure\" 1 \"TrlrLampNotCnnctDrvFailure\" 0 \"Null",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "TRLRLAMPCTL_D_STAT (VAL 3)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

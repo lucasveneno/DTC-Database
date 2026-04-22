@@ -1,0 +1,7170 @@
+[
+  {
+    "code": "P0001",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Volume Regulator A Control Circuit/Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0001"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0002",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Controle do regulador de volume de combustível – faixa ou funcionamento do circuito | Cabos, solenóide de controle do regulador",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0002",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0003",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Controle do regulador de volume de combustível – sinal baixo | Curto circuito à massa nos cabos, solenóide de controle do regulador",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0003"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0004",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Controle do regulador de volume de combustível – sinal alto | Circuito aberto do cabos/Curto circuito ao positivo, solenóide de controle do regulador",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0004"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0005",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Válvula de corte de combustível (interruptor inercial) – circuito aberto | Circuito aberto do cabos, válvula de corte de combustível",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0005",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0006",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Válvula de corte de combustível (interruptor inercial) – sinal baixo | Curto circuito à massa nos cabos, válvula de corte de combustível",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0006"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0007",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Válvula de corte de combustível (interruptor inercial) – sinal alto | Curto circuito ao positivo nos cabos, válvula de corte de combustível",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0007",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0008",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de posição do motor, bloco 1 – rendimento do motor | Falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0008"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0009",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sistema de posição do motor, bloco 2 – rendimento do motor | Falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0009"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0010",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Atuador de posição do comando de válvulas, admissão/esquerda/parte dianteira, bloco 1 – circuito defeituoso | Cabos, atuador de posição do comando de válvulas, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0010",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0011",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Posição do comando de válvulas, admissão/esquerda/parte dianteira, bloco 1 – ignição avançada/funcionamento do sistema | Regulagem de válvulas, falha mecânica do motor, atuador de posição do comando de válvulas",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0011",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0012",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Posição do comando de válvulas, admissão/esquerda/parte dianteira, bloco 1 – ignição atrasada | Regulagem de válvulas, falha mecânica do motor, atuador de posição do comando de válvulas",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0012"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0013",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Atuador de posição do comando de válvulas, admissão/esquerda/parte dianteira, bloco 1 – circuito defeituoso | Cabos, atuador de posição do comando de válvulas, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0013"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0014",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Atuador de posição do comando de válvulas, escape/direita/parte traseira, bloco 1 – ignição avançada/funcionamento do sistema | Regulagem de válvulas, falha mecânica do motor, atuador de posição do comando de válvulas",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0014"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0015",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Atuador de posição do comando de válvulas, escape/direita/parte traseira, bloco 1 – ignição atrasada | Regulagem de válvulas, falha mecânica do motor, atuador de posição do comando de válvulas",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0015"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0016",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Posição do virabrequim/posição do comando de válvulas, bloco 1 sensor A – correlação - Sincronismo do virabrequim com o comando de válvulas | Cabos, sensor de posição do virabrequim, sensor de posição do comando de válvulas, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0016"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0017",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Posição do virabrequim/posição do comando de válvulas, bloco 1 sensor B – correlação - Sincronismo do virabrequim com o comando de válvulas | Cabos, sensor de posição do virabrequim, sensor de posição do comando de válvulas, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0017",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0018",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Posição do virabrequim/posição do comando de válvulas, bloco 2 sensor A – correlação - Sincronismo do virabrequim com o comando de válvulas | Cabos, sensor de posição do virabrequim, sensor de posição do comando de válvulas, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0018",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0019",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Posição do virabrequim/posição do comando de válvulas, bloco 2 sensor B – correlação - Sincronismo do virabrequim com o comando de válvulas | Cabos, sensor de posição do virabrequim, sensor de posição do comando de válvulas, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0019",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0020",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Atuador de posição do comando de válvulas, admissão/esquerda/parte dianteira, bloco 2 – circuito defeituoso | Cabos, atuador de posição do comando de válvulas, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0020",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0021",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Posição do comando de válvulas, admissão/esquerda/parte dianteira, bloco 2 – ignição avançada/funcionamento do sistema | Regulagem de válvulas, falha mecânica do motor, atuador de posição do comando de válvulas",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0021",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0022",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Posição do comando de válvulas, admissão/esquerda/parte dianteira, bloco 2 – ignição atrasada | Regulagem de válvulas, falha mecânica do motor, atuador de posição do comando de válvulas",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0022",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0023",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Atuador de posição do comando de válvulas, escape/direita/parte traseira, bloco 2 – circuito defeituoso | Cabos, atuador de posição do comando de válvulas, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0023"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0024",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Posição do comando de válvulas, escape/direita/parte traseira, bloco 2 – ignição avançada/funcionamento do sistema | Regulagem de válvulas, falha mecânica do motor, atuador de posição do comando de válvulas",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0024",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0025",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Posição do comando de válvulas, escape/direita/parte traseira, bloco 2 – ignição atrasada | Regulagem de válvulas, falha mecânica do motor, atuador de posição do comando de válvulas",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0025"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0026",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito do solenóide de controle da válvula de admissão, bloco 1 – faixa/funcionamento - Circuito da válvula de entrada | Cabos, solenóide de controle da válvula de admissão",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0026",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0027",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito do solenóide de controle da válvula de escape, bloco 1 – faixa/funcionamento - Circuito da válvula de saída | Cabos, solenóide de controle da válvula de escape",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0027",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0028",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito do solenóide de controle da válvula de admissão, bloco 2 – faixa/funcionamento - Circuito da válvula de entrada | Cabos, solenóide de controle da válvula de admissão",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0028",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0029",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito do solenóide de controle da válvula de escape, bloco 2 – faixa/funcionamento - Circuito da válvula de saída | Cabos, solenóide de controle da válvula de escape",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0029"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0030",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 1, bloco 1, controle do aquecedor – circuito defeituoso | Cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0030",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0031",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 1, bloco 1, controle do aquecedor – sinal baixo | Curto circuito à massa nos cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0031",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0032",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 1, bloco 1, controle do aquecedor – sinal alto | Curto circuito ao positivo nos cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0032",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0033",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Válvula de descarga do turbo compressor – circuito defeituoso - Válvula de pressão do turbo | Cabos, válvula de descarga do turbo compressor, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0033",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0034",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Válvula de descarga do turbo compressor – sinal baixo - Válvula de pressão do turbo | Curto circuito à massa nos cabos, válvula de descarga do turbo compressor, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0034"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0035",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Válvula de descarga do turbo compressor – sinal alto - Válvula de pressão do turbo | Curto circuito ao positivo nos cabos, válvula de descarga do turbo compressor, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0035",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0036",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 2, bloco 1, controle do aquecedor – circuito defeituoso | Cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0036"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0037",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 2, bloco 1, controle do aquecedor – sinal baixo | Curto circuito à massa nos cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0037"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0038",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 2, bloco 1, controle do aquecedor – sinal alto | Curto circuito ao positivo nos cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0038",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0039",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Válvula de derivação do turbo compressor/compressor de sobre alimentação, circuito de controle – faixa/funcionamento | Cabos, válvula de derivação",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0039",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0040",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sinais do sensor de oxigênio trocados, bloco 1 sensor 1/bloco 2 sensor 1 | Cabos",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0040"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0041",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sinais do sensor de oxigênio trocados, bloco 1 sensor 2/bloco 2 sensor 2 | Cabos",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0041",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0042",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 3, bloco 1, controle do aquecedor – circuito defeituoso | Cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0042",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0043",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 3, bloco 1, controle do aquecedor – sinal baixo | Curto circuito à massa nos cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0043",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0044",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 3, bloco 1, controle do aquecedor – sinal alto | Curto circuito ao positivo nos cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0044",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0045",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle de sobre alimentação do turbo compressor/compressor de sobre alimentação – circuito aberto | Cabos, solenóide de controle de sobre alimentação",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0045",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0046",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle de sobre alimentação do turbo compressor/compressor de sobre alimentação – faixa/funcionamento do circuito | Cabos, solenóide de controle de sobre alimentação, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0046",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0047",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle de sobre alimentação do turbo compressor/compressor de sobre alimentação – sinal baixo | Curto circuito à massa nos cabos, solenóide de controle de sobre alimentação",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0047",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0048",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle de sobre alimentação do turbo compressor/compressor de sobre alimentação – sinal alto | Curto circuito ao positivo nos cabos, solenóide de controle de sobre alimentação",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0048"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0049",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Turbina do turbo compressor/compressor de sobre alimentação – sobre velocidade | Falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0049",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0050",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 1, bloco 2, controle do aquecedor – circuito defeituoso | Cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0050",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0051",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 1, bloco 2, controle do aquecedor – sinal baixo | Curto circuito à massa nos cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0051"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0052",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 1, bloco 2, controle do aquecedor – sinal alto | Curto circuito ao positivo nos cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0052",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0053",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda, bloco 1, sensor 1 – resistência do aquecedor | Cabos, circuito de aquecimento da sonda lambda",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0053",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0054",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda, bloco 1, sensor 2 – resistência do aquecedor | Cabos, circuito de aquecimento da sonda lambda",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0054"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0055",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda, bloco 1, sensor 3 – resistência do aquecedor | Cabos, circuito de aquecimento da sonda lambda",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0055"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0056",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 2, bloco 2, controle do aquecedor – circuito defeituoso | Cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0056"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0057",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 2, bloco 2, controle do aquecedor – sinal baixo | Curto circuito à massa nos cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0057",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0058",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 2, bloco 2, controle do aquecedor – sinal alto | Curto circuito ao positivo nos cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0058"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0059",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda, bloco 2, sensor 1 – resistência do aquecedor | Cabos, circuito de aquecimento da sonda lambda",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0059"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0060",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda, bloco 2, sensor 2 – resistência do aquecedor | Cabos, circuito de aquecimento da sonda lambda",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0060"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0061",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda, bloco 2, sensor 3 – resistência do aquecedor | Cabos, circuito de aquecimento da sonda lambda",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0061"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0062",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 3, bloco 2, controle do aquecedor – circuito defeituoso | Cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0062",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0063",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 3, bloco 2, controle do aquecedor – sinal baixo | Curto circuito à massa nos cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0063",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0064",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Circuito de aquecimento da sonda lambda 3, bloco 2, controle do aquecedor – sinal alto | Curto circuito ao positivo nos cabos, circuito de aquecimento da sonda lambda, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0064",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0065",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Performance do solenóide de controle de entrada de ar- problema de faixa/funcionamento | Solenóide de controle de entrada de ar",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0065"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0066",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Performance do solenóide de controle de entrada de ar- circuito defeituoso/sinal baixo | Curto circuito à massa nos cabos, solenóide de controle de entrada de ar, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0066"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0067",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Performance do solenóide de controle de entrada de ar- sinal alto | Curto circuito ao positivo nos cabos, solenóide de controle de entrada de ar, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0067"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0068",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Correlação do sensor de pressão absoluta do coletor/sensor de fluxo de massa de ar/posição de borboleta | Cabos, sensor de pressão absoluta do coletor, sensor de fluxo da massa de ar, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0068",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0069",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Correlação do sensor de pressão absoluta do coletor/sensor de pressão barométrica | Sensor de pressão absoluta do coletor, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0069",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0070",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura exterior – circuito defeituoso | Cabos, sensor de temperatura exterior, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0070",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0071",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura exterior – problema de faixa/funcionamento | Sensor de temperatura exterior",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0071"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0072",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura exterior – sinal de entrada baixo | Curto circuito à massa nos cabos, sensor de temperatura exterior, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0072"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0073",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura exterior – sinal de entrada alto | Curto circuito ao positivo nos cabos, sensor de temperatura exterior, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0073",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0074",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura exterior – interrupção intermitente de circuito | Cabos, má conexão, sensor de temperatura exterior, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0074",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0075",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle da válvula de admissão, bloco 1 – circuito defeituoso | Cabos, solenóide de controle da válvula de admissão, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0075"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0076",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle da válvula de admissão, bloco 1 – sinal baixo | Curto circuito à massa nos cabos, solenóide de controle da válvula de admissão, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0076",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0077",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle da válvula de admissão, bloco 1 – sinal alto | Curto circuito ao positivo nos cabos, solenóide de controle da válvula de admissão, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0077"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0078",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle da válvula de escape, bloco 1 – circuito defeituoso | Cabos, solenóide de controle da válvula de escape, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0078"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0079",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle da válvula de escape, bloco 1 – sinal baixo | Curto circuito à massa nos cabos, solenóide de controle da válvula de escape, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0079",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0080",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle da válvula de escape, bloco 1 – sinal alto | Curto circuito ao positivo nos cabos, solenóide de controle da válvula de escape, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0080",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0081",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle da válvula de admissão, bloco 2 – circuito defeituoso | Cabos, solenóide de controle da válvula de admissão, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0081",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0082",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle da válvula de admissão, bloco 2 – sinal baixo | Curto circuito à massa nos cabos, solenóide de controle da válvula de admissão, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0082",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0083",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle da válvula de admissão, bloco 2 – sinal alto | Curto circuito ao positivo nos cabos, solenóide de controle da válvula de admissão, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0083",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0084",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle da válvula de escape, bloco 2 – circuito defeituoso | Cabos, solenóide de controle da válvula de escape, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0084",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0085",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle da válvula de escape, bloco 2 – sinal baixo | Curto circuito à massa nos cabos, solenóide de controle da válvula de escape, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0085"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0086",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de controle da válvula de escape, bloco 2 – sinal alto | Curto circuito ao positivo nos cabos, solenóide de controle da válvula de escape, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0086",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0087",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Entrada de combustível/pressão do sistema muito baixa | Bomba de combustível, regulador de pressão de combustível, obstrução do tubo de alimentação de combustível, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0087"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0088",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Entrada de combustível/pressão do sistema muito alta | Bomba de combustível, regulador de pressão de combustível, obstrução do tubo de retorno de combustível, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0088",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0089",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Regulador de pressão de combustível – problema de funcionamento | Regulador de pressão de combustível, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0089"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0090",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide dosadora de combustível – circuito aberto | Circuito aberto do cabos, solenóide dosadora de combustível, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0090"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0091",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide dosadora de combustível – Curto circuito à massa | Curto circuito à massa nos cabos, solenóide dosadora de combustível, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0091",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0092",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide dosadora de combustível – Curto circuito ao positivo | Curto circuito ao positivo nos cabos, solenóide dosadora de combustível, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0092",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0093",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Fuga não sistema de combustível – detectada fuga grande | Cabos, sensor de pressão de combustível, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0093",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0094",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Fuga não sistema de combustível – detectada fuga pequena | Cabos, sensor de pressão de combustível, falha mecânica",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0094",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0095",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do ar de admissão 2 – circuito defeituoso | Cabos, má conexão, sensor de temperatura do ar de admissão, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0095",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0096",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do ar de admissão 2 – faixa/funcionamento do circuito | Cabos, má conexão, sensor de temperatura do ar de admissão, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0096"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0097",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do ar de admissão 2 – sinal de entrada baixo em circuito | Curto circuito à massa nos cabos, sensor de temperatura do ar de admissão, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0097",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0098",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do ar de admissão 2 – sinal de entrada alto em circuito | Curto circuito ao positivo nos cabos, sensor de temperatura do ar de admissão, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0098",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0099",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do ar de admissão 2 – circuito intermitente/errático | Cabos, má conexão, sensor de temperatura do ar de admissão, módulo de controle do motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P0099"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P000A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "A Camshaft Position Slow Response Bank 1",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P000A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P000B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "B Camshaft Position Slow Response Bank 1",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P000B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P000C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "A Camshaft Position Slow Response Bank 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P000C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P000D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "B Camshaft Position Slow Response Bank 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P000D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P000E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Volume Regulator Control Exceeded Learning Limit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P000E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P000F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel System Over Pressure Relief Valve Activated",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P000F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P001A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "A Camshaft Profile Actuator A Control Circuit/Open Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P001A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P001B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "A Camshaft Profile Actuator A Control Circuit Low Bank 1",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P001B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P001C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "A Camshaft Profile Actuator A Control Circuit High Bank 1",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P001C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P001D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "A Camshaft Profile Actuator A Control Circuit/Open Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P001D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P001E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "A Camshaft Profile Actuator A Control Circuit Low Bank 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P001E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P001F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "A Camshaft Profile Actuator A Control Circuit High Bank 2",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P001F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P002A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "B Camshaft Profile Actuator A Control Circuit/Open Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P002A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P002B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "B Camshaft Profile Actuator A Control Circuit Low Bank 1",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P002B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P002C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "B Camshaft Profile Actuator A Control Circuit High Bank 1",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P002C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P002D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "B Camshaft Profile Actuator A Control Circuit/Open Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P002D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P002E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "B Camshaft Profile Actuator A Control Circuit Low Bank 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P002E"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P002F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "B Camshaft Profile Actuator A Control Circuit High Bank 2",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P002F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P003A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Boost Control A Position Exceeded Learning Limit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P003A"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P003B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Boost Control B Position Exceeded Learning Limit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P003B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P003C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "A Camshaft Profile Actuator A Control Performance/Stuck Off Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P003C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P003D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "A Camshaft Profile Actuator A Control Stuck On Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P003D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P003E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "A Camshaft Profile Actuator A Control Performance/Stuck Off Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P003E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P003F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "A Camshaft Profile Actuator A Control Stuck On Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P003F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P004A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Boost Control B Circuit/Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P004A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P004B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Boost Control B Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P004B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P004C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Boost Control B Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P004C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P004D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Boost Control B Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P004D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P004E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Boost Control A Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P004E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P004F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Boost Control B Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P004F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P005A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "B Camshaft Profile Actuator A Control Performance/Stuck Off Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P005A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P005B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "B Camshaft Profile Actuator A Control Stuck On Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P005B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P005C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "B Camshaft Profile Actuator A Control Performance/Stuck Off Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P005C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P005D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "B Camshaft Profile Actuator A Control Stuck On Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P005D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P005E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Boost Control B Supply Voltage Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P005E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P005F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Boost Control B Supply Voltage Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P005F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P006A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "MAP - Mass or Volume Air Flow Correlation Bank 1",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P006A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P006B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "MAP - Exhaust Pressure Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P006B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P006C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "MAP - Turbocharger/Supercharger Inlet Pressure Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P006C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P006D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Barometric Pressure - Turbocharger/Supercharger Inlet Pressure Correlation Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P006D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P006E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Boost Control A Supply Voltage Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P006E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P006F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Boost Control A Supply Voltage Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P006F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P007A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Temperature Sensor Circuit Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P007A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P007B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Temperature Sensor Circuit Range/Performance Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P007B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P007C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Temperature Sensor Circuit Low Bank 1",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P007C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P007D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Temperature Sensor Circuit High Bank 1",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P007D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P007E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Temperature Sensor Circuit Intermittent/Erratic Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P007E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P007F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Temperature Sensor Bank1/Bank2 Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P007F"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P008A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Low Pressure Fuel System Pressure - Too Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P008A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P008B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Low Pressure Fuel System Pressure - Too High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P008B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P008C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Cooler Pump Control Circuit/Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P008C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P008D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Cooler Pump Control Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P008D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P008E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Cooler Pump Control Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P008E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P008F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature/Fuel Temperature Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P008F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P009A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature/Ambient Air Temperature Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P009A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P009B",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Relief Control Circuit/Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P009B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P009C",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Relief Control Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P009C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P009D",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Relief Control Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P009D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P009E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Relief Control Performance/Stuck Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P009E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P009F",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Relief Control Stuck On",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P009F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00A0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Temperature Sensor Circuit Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00A0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00A1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Temperature Sensor Circuit Range/Performance Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00A1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00A2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Temperature Sensor Circuit Low Bank 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00A2",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00A3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Temperature Sensor Circuit High Bank 2",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00A3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00A4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Temperature Sensor Circuit Intermittent/Erratic Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00A4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00A5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 2 Circuit Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00A5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00A6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 2 Circuit Range/Performance Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00A6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00A7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 2 Circuit Low Bank 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00A7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00A8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 2 Circuit High Bank 2",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00A8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00A9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 2 Circuit Intermittent/Erratic Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00A9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00AA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 1 Circuit Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00AA",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00AB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 1 Circuit Range/Performance Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00AB",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00AC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 1 Circuit Low Bank 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00AC"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00AD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 1 Circuit High Bank 2",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00AD"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00AE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 1 Circuit Intermittent Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00AE"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00AF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Boost Control A Module Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00AF",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00B0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Boost Control B Module Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00B0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00B1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Radiator Coolant Temperature Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00B1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00B2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Radiator Coolant Temperature Sensor Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00B2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00B3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Radiator Coolant Temperature Sensor Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00B3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00B4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Radiator Coolant Temperature Sensor Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00B4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00B5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Radiator Coolant Temperature Sensor Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00B5"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00B6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Radiator Coolant Temperature/Engine Coolant Temperature Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00B6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00B7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Engine Coolant Flow Low/Performance",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00B7"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00B8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "MAP - Mass or Volume Air Flow Correlation Bank 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00B8"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00B9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Low Pressure Fuel System Pressure - Too Low. Low Ambient Temperature",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00B9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00BA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Low Fuel Pressure - Forced Limited Power",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00BA",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00BB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Injector Insufficient Flow - Forced Limited Power",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00BB",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00BC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow A Circuit Range/Performance - Air Flow Too Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00BC",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00BD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow A Circuit Range/Performance - Air Flow Too High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00BD",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00BE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow B Circuit Range/Performance - Air Flow Too Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00BE",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00BF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Mass or Volume Air Flow B Circuit Range/Performance - Air Flow Too High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00BF",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00C0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Bypass Valve B Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00C0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00C1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Bypass Valve B Control Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00C1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00C2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Bypass Valve B Control Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00C2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00C3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Bypass Valve B Control Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00C3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00C4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Bypass Valve B - Mechanical",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00C4"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00C5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger B Turbine Overspeed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00C5"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00C6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Rail Pressure Too Low - Engine Cranking Bank 1",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00C6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00C7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Pressure Measurement System - Multiple Sensor Correlation Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00C7"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00C8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Regulator A Solenoid Supply Voltage Control Circuit/Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00C8"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00C9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Regulator A Solenoid Supply Voltage Control Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00C9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00CA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Pressure Regulator A Solenoid Supply Voltage Control Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00CA"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00CB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Volume Regulator Solenoid Supply Voltage Control Circuit/Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00CB"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00CC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Volume Regulator Solenoid Supply Voltage Control Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00CC"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00CD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Fuel Volume Regulator Solenoid Supply Voltage Control Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00CD",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00CE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Measurement System - Multiple Sensor Correlation Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00CE",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00CF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Barometric Pressure - Turbocharger/Supercharger Boost Sensor A Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00CF"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00D0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Barometric Pressure - Turbocharger/Supercharger Boost Sensor B Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00D0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00D1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "HO2S Heater Control Circuit Range/Performance Bank 1 Sensor 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00D1"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00D2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "HO2S Heater Control Circuit Range/Performance Bank 1 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00D2",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00D3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "HO2S Heater Control Circuit Range/Performance Bank 2 Sensor 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00D3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00D4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "HO2S Heater Control Circuit Range/Performance Bank 2 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00D4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00D5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "HO2S Sensor Correlation Bank 1 Sensor 1/Bank 1 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00D5"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00D6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "HO2S Sensor Correlation Bank 2 Sensor 1/Bank 2 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00D6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00D7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Bypass Valve A Temperature Too High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00D7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00D8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger/Supercharger Bypass Valve B Temperature Too High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00D8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00D9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Ambient Air Temperature Sensor Circuit B",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00D9"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00DA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Ambient Air Temperature Sensor Circuit B Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00DA"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00DB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Ambient Air Temperature Sensor Circuit B Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00DB"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00DC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Ambient Air Temperature Sensor Circuit B High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00DC",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00DD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Ambient Air Temperature Sensor Circuit B Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00DD",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00DE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Coolant Temperature Sensor A Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00DE",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00DF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Coolant Temperature Sensor A Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00DF"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00E0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Coolant Temperature Sensor A Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00E0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00E1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Coolant Temperature Sensor A Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00E1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00E2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Coolant Temperature Sensor A Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00E2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00E3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Heat Exchanger Exhaust Bypass Valve A Stuck Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00E3"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00E4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Exhaust Heat Exchanger Exhaust Bypass Valve A Stuck Closed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00E4"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00E5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature/Fuel Temperature Correlation",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00E5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00E6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Pressure Measurement System - Multiple Sensor Correlation Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00E6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00E7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Measurement System - Multiple Sensor Correlation Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00E7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00E8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 3 Circuit Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00E8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00E9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 3 Circuit Range/Performance Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00E9"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00EA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 3 Circuit Low Bank 1",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00EA"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00EB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 3 Circuit High Bank 1",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00EB",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00EC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 3 Circuit Intermittent/Erratic Bank 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00EC",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00ED",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 3 Circuit Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00ED"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00EE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 3 Circuit Range/Performance Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00EE"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00EF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 3 Circuit Low Bank 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00EF"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00F0",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 3 Circuit High Bank 2",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00F0"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00F1",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Intake Air Temperature Sensor 3 Circuit Intermittent/Erratic Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00F1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00F2",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Humidity Sensor Circuit/Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00F2",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00F3",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Humidity Sensor Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00F3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00F4",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Humidity Sensor Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00F4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00F5",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Humidity Sensor Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00F5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00F6",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Humidity Sensor Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00F6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00F7",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Barometric Pressure - Turbocharger/Supercharger Inlet Pressure Correlation Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00F7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00F8",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger Outlet Pressure Sensor A Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00F8"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00F9",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger Outlet Pressure Sensor A Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00F9"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00FA",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger Outlet Pressure Sensor A Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00FA",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00FB",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger Outlet Pressure Sensor A Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00FB"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00FC",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Turbocharger Outlet Pressure Sensor A Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00FC",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00FD",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Battery B State of Charge Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00FD",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00FE",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "EVAP System Tank Vapor Line Restricted/Blocked",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P00FE"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P00FF",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Body Control Module Requested MIL Illumination",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P00FF",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P0000",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": true,
+    "manufacturer_specific": false,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Não se encontrou falhas | P0001",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P0000",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

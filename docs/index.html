@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DTC Database | Static API</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Fira+Code&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --secondary: #a855f7;
+            --bg: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --text: #f1f5f9;
+            --text-muted: #94a3b8;
+            --accent: #22d3ee;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg);
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(253,16%,7%,1) 0, transparent 50%), 
+                radial-gradient(at 50% 0%, hsla(225,39%,30%,1) 0, transparent 50%), 
+                radial-gradient(at 100% 0%, hsla(339,49%,30%,1) 0, transparent 50%);
+            color: var(--text);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 90%;
+            padding: 3rem;
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            text-align: center;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, var(--accent), var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+            letter-spacing: -0.025em;
+        }
+
+        p {
+            color: var(--text-muted);
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+
+        .endpoint-card {
+            background: rgba(15, 23, 42, 0.5);
+            padding: 1.5rem;
+            border-radius: 16px;
+            text-align: left;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .endpoint-card:hover {
+            transform: scale(1.02);
+            border-color: var(--primary);
+        }
+
+        code {
+            background: rgba(99, 102, 241, 0.2);
+            color: var(--accent);
+            padding: 0.2rem 0.5rem;
+            border-radius: 6px;
+            font-family: 'Fira Code', monospace;
+            font-size: 0.9rem;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            background: var(--primary);
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer {
+            margin-top: 3rem;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+
+        a:hover {
+            color: var(--primary);
+        }
+
+        /* Search Section */
+        .search-container {
+            margin-top: 2rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 1.25rem 1.5rem;
+            background: rgba(15, 23, 42, 0.8);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            color: white;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+            outline: none;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .search-input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
+            background: rgba(15, 23, 42, 1);
+        }
+
+        .result-card {
+            margin-top: 1.5rem;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(168, 85, 247, 0.1));
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: left;
+            display: none;
+            animation: slideUp 0.4s ease-out;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .result-code {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .result-desc {
+            font-size: 1.1rem;
+            line-height: 1.5;
+            color: var(--text);
+        }
+
+        .error-msg {
+            color: #ef4444;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>DTC Static API</h1>
+        <p>A lightning-fast, zero-cost diagnostic trouble code database served directly via GitHub Pages.</p>
+        
+        <div class="search-container">
+            <input type="text" class="search-input" id="dtcSearch" placeholder="Type a DTC code (e.g. P0301)..." autocomplete="off">
+            <div id="errorMsg" class="error-msg">Code not found or API error.</div>
+            <div id="resultCard" class="result-card">
+                <div id="resCode" class="result-code"></div>
+                <div id="resDesc" class="result-desc"></div>
+                <div id="resMeta" style="margin-top: 1rem; font-size: 0.8rem; color: var(--text-muted);"></div>
+            </div>
+        </div>
+
+        <div class="endpoint-card">
+            <span class="badge">Individual Lookup</span>
+            <div style="margin-top: 0.5rem;">
+                <code>GET /api/dtc/{CODE}.json</code>
+            </div>
+            <div style="margin-top: 0.5rem; color: var(--text-muted); font-size: 0.9rem;">
+                Example: <a href="api/dtc/P0301.json">api/dtc/P0301.json</a>
+            </div>
+        </div>
+
+        <div class="endpoint-card">
+            <span class="badge">Prefix Grouping</span>
+            <div style="margin-top: 0.5rem;">
+                <code>GET /api/dtc/{PREFIX}xx.json</code>
+            </div>
+            <div style="margin-top: 0.5rem; color: var(--text-muted); font-size: 0.9rem;">
+                Example: <a href="api/dtc/P03xx.json">api/dtc/P03xx.json</a>
+            </div>
+        </div>
+
+        <div class="endpoint-card">
+            <span class="badge">Full Index</span>
+            <div style="margin-top: 0.5rem;">
+                <code>GET /api/dtc/index.json</code>
+            </div>
+            <div style="margin-top: 0.5rem; color: var(--text-muted); font-size: 0.9rem;">
+                Lists all available codes in the database.
+            </div>
+        </div>
+
+        <div class="footer">
+            Built with ❤️ for the automotive community. 
+            <br>
+            <a href="https://github.com/lucasveneno/dtc">View on GitHub</a>
+        </div>
+    </div>
+
+    <script>
+        const searchInput = document.getElementById('dtcSearch');
+        const resultCard = document.getElementById('resultCard');
+        const errorMsg = document.getElementById('errorMsg');
+        const resCode = document.getElementById('resCode');
+        const resDesc = document.getElementById('resDesc');
+        const resMeta = document.getElementById('resMeta');
+
+        let timeout = null;
+
+        searchInput.addEventListener('input', (e) => {
+            clearTimeout(timeout);
+            const code = e.target.value.trim().toUpperCase();
+            
+            if (!code) {
+                resultCard.style.display = 'none';
+                errorMsg.style.display = 'none';
+                return;
+            }
+
+            timeout = setTimeout(() => {
+                fetch(`api/dtc/${code}.json`)
+                    .then(response => {
+                        if (!response.ok) throw new Error('Not found');
+                        return response.json();
+                    })
+                    .then(data => {
+                        resCode.textContent = data.code;
+                        resDesc.textContent = data.description || data.title || 'No description available.';
+                        resMeta.textContent = `System: ${data.system || 'Unknown'} | Severity: ${data.severity || 'Unknown'}`;
+                        
+                        resultCard.style.display = 'block';
+                        errorMsg.style.display = 'none';
+                    })
+                    .catch(err => {
+                        resultCard.style.display = 'none';
+                        errorMsg.style.display = 'block';
+                    });
+            }, 300);
+        });
+    </script>
+</body>
+</html>

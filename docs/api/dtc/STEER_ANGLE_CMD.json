@@ -1,0 +1,28 @@
+{
+  "code": "STEER_ANGLE_CMD",
+  "system": "uds",
+  "category_letter": "UDS",
+  "generic": false,
+  "manufacturer_specific": true,
+  "manufacturer": null,
+  "title": "No Title",
+  "description": "desired angle, OEM steers up to 95 degrees, no angle limit but torque will bottom out",
+  "severity": "unknown",
+  "domain": "unknown",
+  "subsystem": null,
+  "standard": "Unknown",
+  "aliases": [],
+  "related_codes": [],
+  "search_terms": [
+    "STEER_ANGLE_CMD",
+    "No Title"
+  ],
+  "symptoms": [],
+  "possible_causes": [],
+  "possible_fixes": [],
+  "metadata": {
+    "confidence": 0.5,
+    "reviewed": false,
+    "sources": []
+  }
+}

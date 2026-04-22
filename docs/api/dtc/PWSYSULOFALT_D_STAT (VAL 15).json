@@ -1,0 +1,28 @@
+{
+  "code": "PWSYSULOFALT_D_STAT (VAL 15)",
+  "system": "powertrain",
+  "category_letter": "P",
+  "generic": false,
+  "manufacturer_specific": true,
+  "manufacturer": null,
+  "title": "No Title",
+  "description": "Not_Used_6\" 14 \"LowBatterySOC\" 13 \"PSS_Shed2_Contin\" 12 \"Not_Used_4\" 11 \"Not_Used_3\" 10 \"Not_Used_2\" 9 \"BattMonitoringSensorFault\" 8 \"LowBattVoltDuringPwSrcOn\" 7 \"LowBatt2_PowerSaveMode\" 6 \"LowBatt1_Warning\" 5 \"Overvoltage\" 4 \"Fault_NoOutput\" 3 \"Fault_ReducedOutput\" 2 \"Fault_Nonspecific\" 1 \"Cluster_Proveout\" 0 \"No_Fault",
+  "severity": "medium",
+  "domain": "unknown",
+  "subsystem": null,
+  "standard": "Unknown",
+  "aliases": [],
+  "related_codes": [],
+  "search_terms": [
+    "No Title",
+    "PWSYSULOFALT_D_STAT (VAL 15)"
+  ],
+  "symptoms": [],
+  "possible_causes": [],
+  "possible_fixes": [],
+  "metadata": {
+    "confidence": 0.5,
+    "reviewed": false,
+    "sources": []
+  }
+}

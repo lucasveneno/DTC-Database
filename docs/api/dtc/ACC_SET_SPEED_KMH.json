@@ -1,0 +1,28 @@
+{
+  "code": "ACC_SET_SPEED_KMH",
+  "system": "uds",
+  "category_letter": "UDS",
+  "generic": false,
+  "manufacturer_specific": true,
+  "manufacturer": null,
+  "title": "No Title",
+  "description": "min set appears to be 68 km/h, errors below 59 km/h",
+  "severity": "low",
+  "domain": "unknown",
+  "subsystem": null,
+  "standard": "Unknown",
+  "aliases": [],
+  "related_codes": [],
+  "search_terms": [
+    "ACC_SET_SPEED_KMH",
+    "No Title"
+  ],
+  "symptoms": [],
+  "possible_causes": [],
+  "possible_fixes": [],
+  "metadata": {
+    "confidence": 0.5,
+    "reviewed": false,
+    "sources": []
+  }
+}

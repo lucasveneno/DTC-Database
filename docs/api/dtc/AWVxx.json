@@ -1,0 +1,86 @@
+[
+  {
+    "code": "AWV1_HBA_PARAM (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Defaultparametersatz\" 1 \"Parametersatz_mit_leicht_erhoehter_Empfindlichkeit\" 2 \"Parametersatz_mit_erhoehter_Empfindlichkeit\" 3 \"Parametersatz_mit_hoechster_Empfindlichkeit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "AWV1_HBA_PARAM (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "AWV_TEXT (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "kein_Text\" 1 \"FrontAssist_aus\" 2 \"FrontAssist_startet\" 3 \"FrontAssist_Warnung\" 4 \"FrontAssist_Sens_reinig\" 5 \"FrontAssist_Failure\" 6 \"FrontAssist_Demo\" 7 \"Vorhalt\" 8 \"Bremsung_wird_gerade_durchgefuehrt\" 9 \"Sensor_not_verfuegbar\" 10 \"Sensor_reinigen\" 11 \"Service_notwendig_Failure\" 12 \"Funktion_vom_Fahrer_deactivated\" 13 \"Funktion_vom_Fahrer_activated\" 14 \"FrontAssist_zur_Zeit_not_verfuegbar__rev_Failure",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "AWV_TEXT (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "AWV_1_PARAMETER (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Defaultparametersatz\" 1 \"Par_leicht_erh_Empf\" 2 \"Par_erh_Empf\" 3 \"Par_hoechster_Empf",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "AWV_1_PARAMETER (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

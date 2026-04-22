@@ -1,0 +1,58 @@
+[
+  {
+    "code": "MO_HVK_EMISTZUSTAND (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "HvOff\" 1 \"HvStbyReq\" 2 \"HvStbyOk\" 3 \"HvBattOnReq\" 4 \"HvBattOnOk\" 10 \"HvOnIdle\" 18 \"HvOnDrvReq\" 19 \"HvOnDrvOk\" 20 \"HvOnDrvRdy\" 28 \"HvStepUpReq\" 29 \"HvStepUpOk\" 30 \"HvStepUp\" 38 \"HvStepDownReq\" 39 \"HvStepDownOk\" 40 \"HvStepDown\" 46 \"HvAcChPreReq\" 47 \"HvAcChPreOk\" 48 \"HvAcChReq\" 49 \"HvAcChOk\" 50 \"HvAcCh\" 56 \"HvDcChPreReq\" 57 \"HvDcChPreOk\" 58 \"HvDcChReq\" 59 \"HvDcChOk\" 60 \"HvDcCh\" 67 \"HvChOffReq\" 68 \"HvChOffOk\" 69 \"HvOnIdleReq\" 70 \"HvOnIdleOk\" 96 \"HvCpntOffReq\" 97 \"HvCpntOffOk\" 98 \"HvBattOffReq\" 99 \"HvBattOffOk\" 109 \"HvDcDcFailOffReq\" 110 \"HvDcDcFail\" 119 \"HvElmOffReq\" 120 \"HvElmOff\" 126 \"HvFailCpntOffReq\" 127 \"HvFailCpntOffOk\" 128 \"HvFailBattOffReq\" 129 \"HvFailBattOffOk\" 130 \"HvFailBattOff\" 138 \"HvFailUCtlReq\" 139 \"HvFailUCtlOk\" 140 \"HvFailUCtl\" 150 \"HvEmgcyOff\" 255 \"Init",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "MO_HVK_EMISTZUSTAND (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "MO_MVK_EMISTZUSTAND (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "MvOff\" 1 \"MvStbyReq\" 2 \"MvStbyOk\" 3 \"MvBattOnReq\" 4 \"MvBattOnOk\" 10 \"MvOnIdle\" 18 \"MvOnDrvReq\" 19 \"MvOnDrvOk\" 20 \"MvOnDrv\" 28 \"MvStepUpReq\" 29 \"MvStepUpOk\" 30 \"MvStepUp\" 38 \"MvStepDownReq\" 39 \"MvStepDownOk\" 40 \"MvStepDown\" 96 \"MvCpntOffReq\" 97 \"MvCpntOffOk\" 98 \"MvBattOffReq\" 99 \"MvBattOffOk\" 109 \"MvDcDcFailOffReq\" 110 \"MvDcDcFail\" 119 \"MvElmFailOffReq\" 120 \"MvElmFail\" 126 \"MvFailCpntOffReq\" 127 \"MvFailCpntOffOk\" 128 \"MvFailBattOffReq\" 129 \"MvFailBattOffOk\" 130 \"MvFailBattOff\" 138 \"MvFailUCtlReq\" 139 \"MvFailUCtlOk\" 140 \"MvFailUCtl\" 150 \"MvEmgcyOff\" 255 \"Init",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "MO_MVK_EMISTZUSTAND (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

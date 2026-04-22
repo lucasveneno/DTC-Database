@@ -1,0 +1,2802 @@
+[
+  {
+    "code": "U1000",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Manufacturer Controlled DTC",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1000",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1001",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1001",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1002",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1002",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1003",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1003"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1004",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for EEC Programming",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1004"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1005",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for EEC Programming",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1005"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1006",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1006",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1007",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1007",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1008",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Engine Torque",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1008",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1009",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Engine Torque",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1009",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1010",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Engine Air Intake",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1010",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1011",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Engine Air Intake",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1011",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1012",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1012",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1013",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1013",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1014",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1014",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1015",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1015"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1016",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1016",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1017",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1017"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1018",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Throttle",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1018",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1019",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Throttle",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1019"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1020",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Air Conditioning Clutch",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1020"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1021",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Air Conditioning Clutch",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1021",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1022",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1022"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1023",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1023",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1024",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1024"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1025",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1025"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1026",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Engine RPM",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1026"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1027",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Engine RPM",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1027",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1028",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1028",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1029",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1029"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1030",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Experimental #1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1030",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1031",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Experimental #1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1031",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1032",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1032"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1033",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1033",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1034",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1034",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1035",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1035",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1036",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Wheels",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1036",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1037",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Wheels",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1037"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1038",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1038",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1039",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id / Vehicle Speed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1039"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1040",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Vehicle Speed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1040"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1041",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Vehicle Speed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1041"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1042",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Traction Control",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1042"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1043",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Traction Control",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1043",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1044",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Traction Motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1044",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1045",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Traction Motor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1045",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1046",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1046",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1047",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1047"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1048",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1048"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1049",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1049",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1050",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Brakes",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1050"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1051",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Brakes",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1051",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1052",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Steering / Steering Wheel",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1052"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1053",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Steering / Steering Wheel",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1053"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1054",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1054"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1055",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1055",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1056",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Vehicle Configuration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1056"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1057",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Vehicle Configuration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1057",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1058",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Transmission / Transaxle / PRNDL",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1058",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1059",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Transmission / Transaxle / PRNDL",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1059",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1060",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1060"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1061",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1061",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1062",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1062"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1063",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1063",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1064",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1064",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1065",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1065"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1066",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1066"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1067",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1067",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1068",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1068"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1069",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1069"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1070",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Engine Sensors",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1070"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1071",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Engine Sensors",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1071",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1072",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Engine Coolant",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1072"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1073",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Engine Coolant",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1073"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1074",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Engine Oil",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1074",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1075",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Engine Oil Temp",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1075",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1076",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1076",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1077",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1077"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1078",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1078",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1079",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1079"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1080",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1080",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1081",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1081",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1082",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Engine Systems Other",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1082",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1083",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Engine Systems Other",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1083",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1084",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Powertrain Status Request",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1084",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1085",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Powertrain Status Request",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1085",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1086",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1086"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1087",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1087"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1088",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Suspension",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1088",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1089",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Suspension",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1089"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1090",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Non-Legislated Diagnostics",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1090"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1091",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Non-Legislated Diagnostics",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1091",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1092",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1092",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1093",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1093"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1094",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Experimental #2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1094",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1095",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Experimental #2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1095",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1096",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1096",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1097",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Primary Id",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1097"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1098",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Vehicle Speed Control",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U1098",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U1099",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SCP (J1850) Invalid or Missing Data for Vehicle Speed Control",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U1099"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

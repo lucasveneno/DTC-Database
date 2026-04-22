@@ -1,0 +1,394 @@
+[
+  {
+    "code": "TRNAOUT_W_ACTLUNFILT (VAL 32767)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault\" 32766 \"Unknown",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRNAOUT_W_ACTLUNFILT (VAL 32767)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRNRNG_D_RQ (VAL 15)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault\" 14 \"Unknown_Position\" 13 \"NotUsed_2\" 12 \"NotUsed_1\" 11 \"Range6\" 10 \"Range5\" 9 \"Range4\" 8 \"Range3_M3_L3\" 7 \"Range2_M2_L2\" 6 \"Range1_M1_L1\" 5 \"Low\" 4 \"Sport_DriveSport_Mposition\" 3 \"Drive\" 2 \"Neutral\" 1 \"Reverse\" 0 \"Park",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRNRNG_D_RQ (VAL 15)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRNPRKSYS_D_ACTL (VAL 15)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 14 \"NotUsed_5\" 13 \"NotUsed_4\" 12 \"NotUsed_3\" 11 \"NotUsed_2\" 10 \"NotUsed_1\" 9 \"FrequencyError\" 8 \"OutOfRangeHigh\" 7 \"OutOfRangeLow\" 6 \"Override\" 5 \"OutOfPark\" 4 \"TransitionCloseToOutOfPark\" 3 \"AtNoSpring\" 2 \"TransitionCloseToPark\" 1 \"Park\" 0 \"NotKnown",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "TRNPRKSYS_D_ACTL (VAL 15)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRNSBWSYSHLTH_D_ACTL (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "OK\" 2 \"Degraded\" 1 \"No_Data_Exists\" 0 \"Faulty",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRNSBWSYSHLTH_D_ACTL (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRNGEARCMD_PC_ACTLPT (VAL 1023)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRNGEARCMD_PC_ACTLPT (VAL 1023)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRNGEAR_D_RQPT (VAL 7)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault\" 6 \"NotUsed\" 5 \"Manual\" 4 \"Drive\" 3 \"Neutral\" 2 \"Reverse\" 1 \"Park\" 0 \"No_Gear",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRNGEAR_D_RQPT (VAL 7)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRNTOTTQ_RT_EST (VAL 65535)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault\" 65534 \"Unknown",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "TRNTOTTQ_RT_EST (VAL 65535)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRNTOTLSS_TQ_EST (VAL 255)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault\" 254 \"Unknown",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "TRNTOTLSS_TQ_EST (VAL 255)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRNAINTQ_D_QF (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "OK\" 2 \"Not_Within_Specifications\" 1 \"No_Data_Exists\" 0 \"Faulty",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRNAINTQ_D_QF (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRNGSMNTMSTATE_D_ACTL (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 2 \"Neutral_Tow_Mode\" 1 \"Car_Wash_Mode\" 0 \"None",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRNGSMNTMSTATE_D_ACTL (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRNRNG_D_RQGSM (VAL 15)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault\" 14 \"UnknownPosition\" 13 \"Undefined_2\" 12 \"Undefined_1\" 11 \"_6\" 10 \"_5\" 9 \"_4\" 8 \"_3\" 7 \"_2\" 6 \"_1\" 5 \"Low\" 4 \"Sport_DriveSport\" 3 \"Drive\" 2 \"Neutral\" 1 \"Reverse\" 0 \"Park",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRNRNG_D_RQGSM (VAL 15)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRNVALIDGEARRQ_D_STAT (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Valid_Request\" 2 \"Valid_Degraded_Request\" 1 \"Invalid_Request\" 0 \"No_Request",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "TRNVALIDGEARRQ_D_STAT (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRNGEARBUTTN_U_ACTL (VAL 255)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "TRNGEARBUTTN_U_ACTL (VAL 255)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "TRNGEAR_D_RQDRV (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault\" 30 \"NotUsed_25\" 29 \"NotUsed_24\" 28 \"NotUsed_23\" 27 \"NotUsed_22\" 26 \"Return_to_Park\" 25 \"NotUsed_20\" 24 \"NotUsed_19\" 23 \"NotUsed_18\" 22 \"NotUsed_17\" 21 \"Return_To_Park\" 20 \"NotUsed_15\" 19 \"NotUsed_14\" 18 \"NotUsed_13\" 17 \"NotUsed_12\" 16 \"Manual\" 15 \"Not_Used11\" 14 \"Not_Used10\" 13 \"NotUsed_9\" 12 \"NotUsed_8\" 11 \"NotUsed_7\" 10 \"NotUsed_6\" 9 \"NotUsed_5\" 8 \"Drive\" 7 \"NotUsed_4\" 6 \"NotUsed_3\" 5 \"NotUsed_2\" 4 \"Neutral\" 3 \"NotUsed_1\" 2 \"Reverse\" 1 \"Park\" 0 \"No_Gear",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "TRNGEAR_D_RQDRV (VAL 31)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

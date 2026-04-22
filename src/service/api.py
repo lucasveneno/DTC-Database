@@ -226,6 +226,18 @@ def search(q: str = Query(..., min_length=2), background_tasks: BackgroundTasks 
     cur.execute(HYBRID_SEARCH_QUERY, (q, q, q, q, locale, locale, limit, offset))
     results = cur.fetchall()
     
+    # Get total count for pagination
+    COUNT_QUERY = """
+    SELECT count(*) 
+    FROM dtc_definitions d
+    JOIN dtc_codes c ON d.code_id = c.id
+    WHERE 
+        (d.search_vector @@ plainto_tsquery('english', %s) OR d.description % %s)
+        AND (%s IS NULL OR d.locale = %s)
+    """
+    cur.execute(COUNT_QUERY, (q, q, locale, locale))
+    total = cur.fetchone()['count']
+
     suggestion = None
     if not results or (results and results[0].get('sim', 0) < 0.3):
         # Try to find a suggestion
@@ -236,7 +248,10 @@ def search(q: str = Query(..., min_length=2), background_tasks: BackgroundTasks 
 
     response = {
         "results": results,
-        "suggestion": suggestion
+        "suggestion": suggestion,
+        "total": total,
+        "limit": limit,
+        "offset": offset
     }
     
     cache.setex(cache_key, 3600, json.dumps(response))
@@ -267,6 +282,12 @@ def get_stats():
     cur.execute("SELECT count(DISTINCT code_id) FROM dtc_definitions WHERE locale = 'pt-BR'")
     pt_coverage = cur.fetchone()['count']
     
+    cur.execute("SELECT count(*) FROM search_analytics")
+    total_searches = cur.fetchone()['count']
+
+    cur.execute("SELECT count(*) FROM search_analytics WHERE created_at > NOW() - INTERVAL '24 hours'")
+    searches_24h = cur.fetchone()['count']
+    
     cur.execute("SELECT name, count(*) as count FROM systems s JOIN dtc_codes c ON s.id = c.system_id GROUP BY name")
     system_distribution = cur.fetchall()
     
@@ -278,6 +299,8 @@ def get_stats():
         "total_definitions": total_definitions,
         "enriched_causes": total_causes,
         "portuguese_coverage": pt_coverage,
+        "total_searches": total_searches,
+        "searches_24h": searches_24h,
         "system_distribution": system_distribution
     }
     

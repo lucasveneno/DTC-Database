@@ -1,0 +1,2802 @@
+[
+  {
+    "code": "P1700",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Transmission Control Module (TCM) Requested MILIllumination",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1700"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1701",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Trans. MIL Request Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1701",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1702",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "SUBARU",
+    "title": "No Title",
+    "description": "Auto Trans Diagnosis Input Signal Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1702",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1703",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Interruptor do freio | Interruptor do freio",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1703",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1704",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Kick Down Switch Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1704"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1705",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1705",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1706",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1706",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1707",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Ajuste da embreagem | Ajuste da embreagem",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1707",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1708",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Clutch Switch Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1708",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1709",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Interruptor P/N | Interruptor P/N",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1709",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1711",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de temperatura do óleo da transmissão | Sensor de temperatura do óleo da transmissão",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1711"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1712",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de velocidade da roda dianteira direita | Sensor de velocidade da roda dianteira direita",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1712",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1713",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "TFT Sensor In Range Failure Low Value",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1713"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1714",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "SSA Inductive Signature Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1714",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1715",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "SUZUKI",
+    "title": "No Title",
+    "description": "PNP Switch Circuit Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1715",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1716",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Wheel Speed Signal 2 Range Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1716"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1717",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "SUZUKI",
+    "title": "No Title",
+    "description": "AT Drive Range Signal Circuit Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1717"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1718",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "TFT Sensor In Range Failure High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1718",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1720",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Vehicle Speed (Meter) Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1720",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1721",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Wheel Speed Signal 3 Range Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1721",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1722",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Atuador Seleção | Atuador Seleção",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1722",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1723",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Atuador Seleção | Atuador Seleção",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1723"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1724",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Starter Interlock Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1724"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1725",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Motor de mudança | Motor de mudança",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1725",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1726",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Motor de mudança | Motor de mudança",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1726",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1727",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Motor de mudança | Motor de mudança",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1727"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1728",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Motor de mudança | Motor de mudança",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1728"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1729",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Motor de mudança | Motor de mudança",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1729",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1730",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Motor de mudança | Motor de mudança",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1730",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1731",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Temperatura da transmissão | Temperatura da transmissão",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1731",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1732",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Caixa de transmissão | Caixa de transmissão",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1732",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1733",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Erro de configuração | Erro de configuração",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1733",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1734",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Ajuste da embreagem | Ajuste da embreagem",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1734"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1735",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Aprendizado da transmissão | Aprendizado da transmissão",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1735",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1736",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Second Gear Switch Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1736",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1737",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Lockup Solenoid System",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1737"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1738",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1738",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1739",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1739"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1740",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Torque Reduction Signal Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1740",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1741",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Clutch Pressure Adaptation At Limit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1741"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1742",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Clutch Torque Adaptation At Limit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1742",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1743",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "TP Signal from ECM",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1743",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1744",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Tiptronic Switch Recognition Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1744",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1745",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Transmission Control Unit Relay Short To B+",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1745",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1746",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Controle de torque da transmissão | Controle de torque da transmissão",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1746"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1747",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Controle de torque da transmissão | Controle de torque da transmissão",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1747",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1748",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Transmission Control Unit Self-Check",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1748",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1749",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Transmission Control Unit Incorrect Coding",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1749"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1751",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Power Supply Voltage High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1751",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1754",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Coast Clutch Solenoid Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1754"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1755",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Intermediate Speed Sensor (ISS) Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1755"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1756",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "PONTIAC",
+    "title": "No Title",
+    "description": "Governor Pressure Not Equal To Target At 15-20 PSI",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1756",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1760",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "TCM Supply Voltage Interrupted",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1760",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1761",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Shift Lock Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1761"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1762",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Shift Lock Short To B+",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1762",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1765",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Hydraulic Pressure Sensor 2 Adaptation At Limit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1765",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1767",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Throttle Angle Signal Stuck On",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1767"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1768",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1768"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1769",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Hydraulic Pressure Sensor 2 Too Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1769",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1770",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Load Signal Range Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1770"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1775",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Hydraulic Pressure Sensor 1 Adaptation At Limit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1775"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1776",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Ignition Retard Request Duration Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1776"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1777",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Ignition Retard Request Circuit Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1777",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1778",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Solenoid EV7 Electrical Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1778"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1779",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Torque Delivered to TCM Signal",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1779",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1780",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Park/Neutral Position Switch Malfunction (Only For A/T)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1780",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1781",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Torque Signal Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1781"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1782",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Engine Torque Reduction Short To B+",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1782"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1783",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Transmission Overtemperature Condition",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1783"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1784",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Shift Up Down Wire Open Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1784"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1785",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1785"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1786",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1786",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1787",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Reversing Light Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1787",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1788",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Reversing Light Circuit Short To B+",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1788",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1789",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Solenóide de mudança A | Solenóide de mudança A",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1789",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1790",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1790",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1791",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1791"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1792",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1792",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1793",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1793",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1794",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1794",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1795",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "CAN Bus - Throttle Body Position",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1795"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1796",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Vehicle Speed Signal Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1796",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1797",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Vehicle Speed Signal Short To B+",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1797",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1798",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Output Speed Sensor 2 Circuit Range Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1798",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1799",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Output Speed Sensor 2 Circuit RPM Too High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1799"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1710",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Generic/PT",
+    "title": "No Title",
+    "description": "Sensor de velocidade da roda | Sensor de velocidade da roda",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1710",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1753",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1753"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1758",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1758"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1773",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Automatic Transaxle Concerns",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1773"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1750",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Power Supply Voltage Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1750",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1719",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "PONTIAC",
+    "title": "No Title",
+    "description": "Skip Shift Solenoid Circuit Open Or Shorted",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1719"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1757",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "PONTIAC",
+    "title": "No Title",
+    "description": "Governor Pressure Above 3 PSI When Request Is 0 PSI",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1757",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1763",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Shift Lock Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1763",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1764",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "PONTIAC",
+    "title": "No Title",
+    "description": "Governor Pressure Sensor Voltage Too Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1764",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1766",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Throttle Angle Signal Stuck Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1766",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1752",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Power Supply Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1752",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1759",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "MAZDA",
+    "title": "No Title",
+    "description": "2-4 Brake Failsafe Valve Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1759",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1771",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Load Signal Stuck Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1771",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1772",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Load Signal Stuck On",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1772",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1774",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Hydraulic Pressure Sensor 1 Too Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1774"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

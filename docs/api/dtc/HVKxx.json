@@ -1,0 +1,30 @@
+[
+  {
+    "code": "HVK_MO_EMSOLLZUSTAND (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "HvOff\" 1 \"HvStbyReq\" 2 \"HvStbyWait\" 3 \"HvBattOnReq\" 4 \"HvBattOnWait\" 10 \"HvOnIdle\" 18 \"HvOnDrvReq\" 19 \"HvOnDrvWait\" 20 \"HvOnDrvRdy\" 28 \"HvStepUpReq\" 29 \"HvStepUpWait\" 30 \"HvStepUp\" 38 \"HvStepDownReq\" 39 \"HvStepDownWait\" 40 \"HvStepDown\" 46 \"HvAcChPreReq\" 47 \"HvAcChPreWait\" 48 \"HvAcChReq\" 49 \"HvAcChWait\" 50 \"HvAcCh\" 56 \"HvDcChPreReq\" 57 \"HvDcChPreWait\" 58 \"HvDcChReq\" 59 \"HvDcChWait\" 60 \"HvDcCh\" 67 \"HvChOffReq\" 68 \"HvChOffWait\" 69 \"HvOnIdleReq\" 70 \"HvOnIdleWait\" 96 \"HvCpntOffReq\" 97 \"HvCpntOffWait\" 98 \"HvBattOffReq\" 99 \"HvBattOffWait\" 109 \"HvDcDcFailOffReq\" 110 \"HvDcDcFail\" 119 \"HvElmOffReq\" 120 \"HvElmOff\" 126 \"HvFailCpntOffReq\" 127 \"HvFailCpntOffWait\" 128 \"HvFailBattOffReq\" 129 \"HvFailBattOffWait\" 130 \"HvFailBattOff\" 138 \"HvFailUCtlReq\" 139 \"HvFailUCtlWait\" 140 \"HvFailUCtl\" 150 \"HvEmgcyOff\" 255 \"Init",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "HVK_MO_EMSOLLZUSTAND (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

@@ -1,0 +1,2802 @@
+[
+  {
+    "code": "P1900",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "OSS Circuit Intermittent Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1900",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1901",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "TSS Circuit Intermittent Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1901"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1902",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Pressure Control Solenoid \"B\" Intermittent Short",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1902",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1903",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Pressure Control Solenoid \"C\" Short Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1903",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1904",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Pressure Control Solenoid \"C\" Open Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1904"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1905",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Pressure Control Solenoid \"C\" Intermittent Short",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1905",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1906",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Kickdown Pull Relay Open or Short Circuit to Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1906",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1907",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Kickdown Hold Relay Open or Short Circuit to Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1907"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1908",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Transmission Pressure Circuit Solenoid Open or Short to Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1908",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1909",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Trans Temp Sensor Circuit Open or Shorted to Pwr or Gnd",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1909",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1910",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "VFS A Pressure Output Failed Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1910",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1911",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "VFS B Pressure Output Failed Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1911"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1912",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "VFS C Pressure Output Failed Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1912"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1913",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Pressure Switch A Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1913",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1914",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Manually Shifted Automatic (MSA) Sw Circuit Malf",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1914"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1915",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Reverse Switch Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1915",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1916",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "High Clutch Drum Speed Sensor Malfunction",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1916"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1917",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "High Clutch Drum Speed Sensor Intermittent",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1917",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1918",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "OTHER",
+    "title": "No Title",
+    "description": "Transmission Range Display Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1918",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1919",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Carga do alternador curto com massa",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1919",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1920",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Válvula do suporte do motor circuito aberto ou curto com massa",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1920",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1921",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Sensor 2 de temperatura ambiente curto com massa",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1921",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1922",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Sensor 2 de temperatura ambiente circuito aberto ou curto com positivo",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1922",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1923",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "ECU auxiliar verifique códigos de defeitos",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1923",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1924",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Programação da ECU incoerente",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1924",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1925",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Bomba de água auxiliar curto com positivo",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1925",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1926",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Bomba de água auxiliar curto com massa",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1926"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1927",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Bomba de água auxiliar circuito aberto",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1927",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1928",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Adaptação da ECU do motor ao imobilizador",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1928"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1929",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle do ventilador 1 circuito aberto",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1929",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1930",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle do ventilador 2 circuito aberto",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1930"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1931",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Ventilador mau funcionamento",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1931",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1932",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Link de comunicação do módulo do imobilizador incoerente",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1932",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1933",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Atuador da borboleta 2 mau funcionamento",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1933"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1934",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Sensor de temperatura da água sinal baixo",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1934",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1935",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Sensor de temperatura da água sinal alto",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1935"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1936",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Desligamento do gerador curto com massa",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1936"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1937",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Desligamento do gerador curto com positivo",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1937",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1938",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Bomba de água auxiliar circuito aberto ou curto com massa",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1938"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1939",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Link de comunicação do módulo do imobilizador sem sinal",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1939",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1940",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Link de comunicação do módulo de controle de energia da bateria sem sinal",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1940",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1941",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Link de comunicação do módulo de controle de energia da bateria incoerente",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1941",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1942",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Link de comunicação do módulo de controle do nível de direção sem sinal",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1942"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1943",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Link de comunicação do módulo de controle do nível de direção incoerente",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1943"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1944",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle do ventilador 1 temperatura alta",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1944",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1945",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle do ventilador 1 curto circuito",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1945"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1946",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle do ventilador 1 falha",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1946",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1947",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle do ventilador 2 temperatura alta",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1947",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1948",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle do ventilador 2 curto circuito",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1948"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1949",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle do ventilador 2 falha",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1949",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1950",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Ventilador travado",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1950",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1951",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Ventilador travado",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1951"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1952",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle de pressão do turbo falha",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1952",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1953",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle de pressão do turbo falha",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1953",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1954",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "ECU 2 de controle das velas mau funcionamento",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1954"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1955",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "ECU 2 de controle das velas incoerente",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1955"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1956",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Sensor 2 de temperatura do gás de escape banco 1 mau funcionamento",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1956"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1957",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Sensor 2 de temperatura do gás de escape banco 1 curto com massa",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1957",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1958",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Sensor 2 de temperatura do gás de escape banco 1 curto com positivo",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1958"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1959",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Sensor 2 de temperatura do gás de escape banco 1 incoerente",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1959",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1960",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle de temperatura do gás de escape banco 3 limite excedido",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1960",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1961",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Sensor 2 de temperatura do gás de escape banco 2 mau funcionamento",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1961"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1962",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Sensor 2 de temperatura do gás de escape banco 2 curto com massa",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1962"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1963",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Sensor 2 de temperatura do gás de escape banco 2 curto com positivo",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1963",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1964",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Sensor 2 de temperatura do gás de escape banco 2 incoerente",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1964",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1965",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle de temperatura do gás de escape banco 4 limite excedido",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1965",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1966",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Relé da bomba 3 do ar secundário circuito aberto",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1966",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1967",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Relé da bomba 3 do ar secundário curto com positivo",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1967",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1968",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Relé da bomba 3 do ar secundário curto com massa",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1968",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1969",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Relé da bomba 3 do ar secundário mau funcionamento",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1969",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1970",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Relé da bomba 4 do ar secundário circuito aberto",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1970",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1971",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Relé da bomba 4 do ar secundário curto com positivo",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1971"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1972",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Relé da bomba 4 do ar secundário curto com massa",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1972",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1973",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Relé da bomba 4 do ar secundário mau funcionamento",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1973"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1974",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Válvula 3 do ar secundário mau funcionamento",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1974"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1975",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Válvula 3 do ar secundário curto com massa",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1975",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1976",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Válvula 3 do ar secundário curto com positivo",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1976",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1977",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Válvula 3 do ar secundário circuito aberto",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1977"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1978",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Válvula 4 do ar secundário mau funcionamento",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1978",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1979",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Válvula 4 do ar secundário curto com massa",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1979"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1980",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Válvula 4 do ar secundário curto com positivo",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1980",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1981",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Válvula 4 do ar secundário circuito aberto",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1981"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1982",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle de temperatura do gás de escape banco 3 incoerente",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1982",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1983",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle de temperatura do gás de escape banco 4 incoerente",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1983",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1984",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Ventilador travado",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1984",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1985",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle do ventilador 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1985",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1986",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Controle do ventilador 3 curto circuito",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1986",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1987",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Temperatura do freio",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1987",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1988",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Relé do ventilador circuito aberto",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1988",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1989",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Relé do ventilador curto com positivo",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1989",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1990",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Relé do ventilador curto com massa",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1990",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1991",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Falha na ECU",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1991",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1992",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Potenciômetro 2 do EGR erro de adaptação",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1992",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1993",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Potenciômetro 2 do EGR sinal alto",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1993",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1994",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Potenciômetro 2 do EGR sinal baixo",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1994",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1995",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Indicador de porta aberta",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1995"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1996",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Comando de válvulas variável de admissão banco 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1996",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1997",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Comando de válvulas variável de escape banco 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1997",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1998",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Comando de válvulas variável de admissão banco 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1998",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1999",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Volkswagen",
+    "title": "No Title",
+    "description": "Comando de válvulas variável de escape banco 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1999",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

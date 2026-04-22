@@ -1,0 +1,2858 @@
+[
+  {
+    "code": "P1100",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "BARO Sensor Circuit.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1100"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1101",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Mass Air Flow Sensor Out of Self-Test Range",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1101",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1102",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Mass Air Flow Sensor In Range But Lower Than Expected",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1102"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1103",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Oxygen Sensor Heating Circuit Bank 1 Sensor 1 Short To B+",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1103"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1104",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Oxygen Sensor Bank 1 Sensor 2 Voltage Too Low/Air Leak",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1104",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1105",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Secondary Vacuum Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1105",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1106",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Barometric Pressure Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1106",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1107",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Barometric Pressure Circuit Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1107",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1108",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Barometric Pressure Circuit High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1108",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1109",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Secondary Port Throttle System",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1109"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1110",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Oxygen Sensor Heating Circuit Bank 2 Sensor 2 Short To B+",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1110",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1111",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Intake Air Temperature (IAT) Sensor Circuit Intermittent High Voltage",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1111"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1112",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Intake Air Temperature (IAT) Sensor Circuit IntermittentLow Voltage",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1112",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1113",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Intake Resonance Switchover Solenoid Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1113",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1114",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature (ECT) Sensor CircuitIntermittent Low Voltage",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1114",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1115",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Coolant Temperature (ECT) Sensor CircuitIntermittent High Voltage",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1115",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1116",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "ECT Signal Unstable or Intermittent",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1116"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1117",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Coolant Temp. Signal Out-Of-Range Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1117",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1118",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Coolant Temp. Signal Out-Of-Range High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1118",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1119",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "ECT Signal Out-Of-Range With TFT Sensor",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1119",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1120",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Accelerator Pedal Position Sensor Circuit.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1120"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1121",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Accelerator Pedal Position Sensor Range/Performance Problem.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1121",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1122",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Throttle Position Higher Than Expected",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1122",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1123",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Throttle Position Sensor Circuit Intermittent High Voltage",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1123"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1124",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Throttle Position Sensor Out of Self-Test Range",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1124",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1125",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Throttle Control Motor Circuit.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1125",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1126",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Magnetic Clutch Circuit.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1126",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1127",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "ETCS Actuator Power Source Circuit.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1127",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1128",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Throttle Control Motor Lock.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1128",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1129",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Electric Throttle Control System.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1129",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1130",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Air/Fuel Sensor Circuit Range/Performance. (Bank 1 Sensor 1)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1130",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1131",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Circuit Low Variance Bank 1 Sensor 2",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1131",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1132",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Circuit Low Variance Bank 2 Sensor 1",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1132",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1133",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Air/Fuel Sensor Circuit Response. (Bank 1 Sensor 1)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1133"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1134",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Transition Time Ratio Bank 1 Sensor 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1134"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1135",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Air/Fuel Sensor Heater Circuit Response. (Bank 1 Sensor 1)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1135"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1136",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Rich Mean Bank 1 Sensor 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1136",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1137",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Bank 1 Sensor 2 Lean System or Low Voltage",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1137"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1138",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Bank 1 Sensor 2 Rich or High Voltage",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1138",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1139",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Insuff. Switching Bank 1 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1139",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1140",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Transition Time Ratio Bank 1 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1140",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1141",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Heater Control Circuit Bank 1 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1141"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1142",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Fuel Restriction Condition",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1142",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1143",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Bank 1 Sensor 3 Lean System or Low Voltage",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1143",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1144",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Bank 1 Sensor 3 Rich or High Voltage",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1144",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1150",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Air/Fuel Sensor Circuit Range/Performance. (Bank 1 Sensor 2)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1150",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1151",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Lack of Upstream Heated Oxygen Sensor Switch Sensor Indicates Lean Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1151"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1152",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Lack of Upstream Heated Oxygen Sensor Switch Sensor Indicates Rich Bank 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1152",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1153",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Air/Fuel Sensor Circuit Response. (Bank 1 Sensor 2)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1153",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1154",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Transition Time Ratio Bank 2 Sensor 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1154",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1155",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Air/Fuel Sensor Heater Circuit. (Bank 1 Sensor 2)",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1155"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1156",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Rich Mean Bank 2 Sensor 1",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1156",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1157",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Bank 2 Sensor 2 Lean System or Low Voltage",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1157",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1158",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Bank 2 Sensor 2 Rich or High Voltage",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1158"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1159",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Cross Counts Bank 2 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1159",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1167",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Primary HO2S (No. 1) Heater System",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1167"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1168",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Primary HO2S (No. 1) LABEL Low Input",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1168",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1169",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Primary HO2S (No. 1) LABEL High Input",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1169"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1170",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Bank to Bank Fuel TrimOffset",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1170",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1171",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Fuel System Lean During Acceleration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1171"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1172",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Rotor Control Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1172"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1173",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Rotor Calibration Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1173"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1174",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Cam Sensor Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1174",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1175",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Cam Control Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1175"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1176",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Cam Calibration Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1176",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1177",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Synchronization Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1177",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1178",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Linear Oxygen Sensor Pump Current Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1178",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1180",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Fuel Delivery System Malfunction Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1180"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1181",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Fuel Delivery System Malfunction High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1181",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1182",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Linear Oxygen Sensor Reference Voltage Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1182"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1183",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Engine Oil Temperature Sensor Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1183"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1184",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Engine Oil Temperature Out Of Self Test Range",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1184"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1185",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Oil Temperature Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1185"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1186",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "EOT Circuit Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1186",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1187",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "EOT Sensor Ckt. Low Voltage",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1187",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1188",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "EOT Sensor Ckt. High Voltage",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1188",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1189",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Oil Pressure (EOP) Switch Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1189",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1190",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Engine Vacuum Leak",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1190"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1191",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Intake Air Duct Air Leak",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1191",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1192",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Voltage External",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1192",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1193",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford EGR Drive Overcurrent",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1193",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1194",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Engine Control Unit A/D Converter",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1194",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1195",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford SCP HBCC Failed To Initialize",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1195",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1196",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Key Off Voltage High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1196"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1197",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Key Off Voltage Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1197",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1198",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Pump Rotor Control Underfueling",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1198",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1199",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Oxygen Sensor Heater Circuit Bank 2 Sensor 2 Electrical Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1199"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1162",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Primary HO2S (No. 1) Circuit Malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1162",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1163",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Primary HO2S (No. 1) Circuit Slow Response",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1163",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1164",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Primary HO2S (No. 1) Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1164",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1165",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Primary HO2S (No. 1) Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1165",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1166",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Primary HO2S (No. 1) Heater System Electrical",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1166",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1145",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Cross Counts Bank 1 Sensor 3",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1145"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1160",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Manifold Temperature Sensor Circuit Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1160",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1161",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "HO2S Heater Control Circuit Bank 2 Sensor 2",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1161",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1179",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Linear Oxygen Sensor Pump Current Short To Ground",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1179"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1148",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Alternator 2 -circuit malfunction",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1148",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1146",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Mass Or Volume Air Flow Circuit Power Supply Malfunction",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1146"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1147",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "VOLKSWAGEN",
+    "title": "No Title",
+    "description": "Oxygen Sensor Control Bank 2 System Too Lean",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P1147",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P1149",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "dtcp",
+    "title": "No Title",
+    "description": "Primary HO2S (Sensor 1) Circuit Range/Performance Problem",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "P1149"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P115E",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Engine control module (ECM) -data transmission fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P115E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "P117A",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "Ford",
+    "title": "No Title",
+    "description": "Ford Engine control module (ECM) -engine oil temperature",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "P117A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

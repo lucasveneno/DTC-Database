@@ -1,0 +1,58 @@
+[
+  {
+    "code": "MC_VEHTIMEFRMTUSRSEL_ST (VAL 2)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "24h_mode\" 1 \"12h_mode\" 0 \"Invalid",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "MC_VEHTIMEFRMTUSRSEL_ST (VAL 2)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "MC_VEHLANGUSRSEL_ST (VAL 30)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Slovak\" 29 \"Arabic\" 28 \"Cantonese\" 27 \"Mandarin_Chinese\" 26 \"Korean\" 25 \"Japanese_Kanji\" 24 \"Japanese_Katakana\" 23 \"Braz_Portuguese\" 22 \"EU_Portuguese\" 21 \"Finish\" 20 \"Norwegian\" 19 \"Danish\" 18 \"Swedish\" 17 \"Hungarian\" 16 \"Greek\" 15 \"Czech\" 14 \"Polish\" 13 \"Flemish\" 12 \"Dutch\" 11 \"Russian\" 10 \"Turkish\" 9 \"Mex_Spanish\" 8 \"EU_Spanish\" 7 \"Cana_French\" 6 \"EU_French\" 5 \"Italian\" 4 \"German\" 3 \"NA_English\" 2 \"UK_English\" 1 \"Unknown\" 0 \"Invalid",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "MC_VEHLANGUSRSEL_ST (VAL 30)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

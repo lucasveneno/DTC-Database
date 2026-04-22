@@ -1,0 +1,170 @@
+[
+  {
+    "code": "PWSRCULOFALT_D_STAT (VAL 3)",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault_No_Output\" 2 \"Fault_Reduced_Output\" 1 \"Fault_NonSpecific\" 0 \"No_Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "PWSRCULOFALT_D_STAT (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "PWSRCULO_PC_MX (VAL 255)",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "PWSRCULO_PC_MX (VAL 255)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "PWSRCULOCOMM_B_FALT (VAL 1)",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault\" 0 \"No_Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "PWSRCULOCOMM_B_FALT (VAL 1)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "PWSRCULO_I_MX (VAL 255)",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "PWSRCULO_I_MX (VAL 255)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "PWSRCULO_I_ACTL (VAL 255)",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "PWSRCULO_I_ACTL (VAL 255)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "PWSYSULOFALT_D_STAT (VAL 15)",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not_Used_6\" 14 \"LowBatterySOC\" 13 \"PSS_Shed2_Contin\" 12 \"Not_Used_4\" 11 \"Not_Used_3\" 10 \"Not_Used_2\" 9 \"BattMonitoringSensorFault\" 8 \"LowBattVoltDuringPwSrcOn\" 7 \"LowBatt2_PowerSaveMode\" 6 \"LowBatt1_Warning\" 5 \"Overvoltage\" 4 \"Fault_NoOutput\" 3 \"Fault_ReducedOutput\" 2 \"Fault_Nonspecific\" 1 \"Cluster_Proveout\" 0 \"No_Fault",
+    "severity": "medium",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "PWSYSULOFALT_D_STAT (VAL 15)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

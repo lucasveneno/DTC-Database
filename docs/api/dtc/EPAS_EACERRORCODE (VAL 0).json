@@ -1,0 +1,28 @@
+{
+  "code": "EPAS_EACERRORCODE (VAL 0)",
+  "system": "uds",
+  "category_letter": "UDS",
+  "generic": false,
+  "manufacturer_specific": true,
+  "manufacturer": null,
+  "title": "No Title",
+  "description": "EPAS_No_Err\" 1 \"EPAS_High_Angle_Cmd_Err\" 2 \"EPAS_High_Actual_Angle_Err\" 3 \"EPAS_High_Actual_Angle_Rate_Err\" 4 \"EPAS_Feature_Fault_Err\" 5 \"EPAS_Feature_Status_Invalid_Err\" 6 \"EPAS_Feature_Angle_Thd_Err\" 7 \"EPAS_Angle_Control_Cntr_Err\" 8 \"EPAS_Angle_Control_Mia_Err\" 9 \"EPAS_Angle_Control_Crc_Err\" 10 \"EPAS_Vehspd_Corrln_Failr_Err\" 11 \"EPAS_Vehspd_Max_Thd_Err\" 12 \"EPAS_Hands_On_Detn_Err\" 13 \"EPAS_Ext_Angle_Plausibility_Err\" 14 \"EPAS_High_Delta_Angle_Err\" 15 \"EPAS_Max_Steady_State_Err",
+  "severity": "high",
+  "domain": "unknown",
+  "subsystem": null,
+  "standard": "Unknown",
+  "aliases": [],
+  "related_codes": [],
+  "search_terms": [
+    "EPAS_EACERRORCODE (VAL 0)",
+    "No Title"
+  ],
+  "symptoms": [],
+  "possible_causes": [],
+  "possible_fixes": [],
+  "metadata": {
+    "confidence": 0.5,
+    "reviewed": false,
+    "sources": []
+  }
+}

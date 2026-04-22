@@ -1,0 +1,170 @@
+[
+  {
+    "code": "VCRIGHT_TRUNKLATCHSTATUS (VAL 8)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "LATCH_FAULT\" 2 \"LATCH_CLOSED\" 1 \"LATCH_OPENED\" 3 \"LATCH_CLOSING\" 7 \"LATCH_DEFAULT\" 4 \"LATCH_OPENING\" 5 \"LATCH_AJAR\" 6 \"LATCH_TIMEOUT\" 0 \"LATCH_SNA",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "VCRIGHT_TRUNKLATCHSTATUS (VAL 8)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "VCRIGHT_REARLATCHSTATUS (VAL 8)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "LATCH_FAULT\" 2 \"LATCH_CLOSED\" 1 \"LATCH_OPENED\" 3 \"LATCH_CLOSING\" 7 \"LATCH_DEFAULT\" 4 \"LATCH_OPENING\" 5 \"LATCH_AJAR\" 6 \"LATCH_TIMEOUT\" 0 \"LATCH_SNA",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "VCRIGHT_REARLATCHSTATUS (VAL 8)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "VCRIGHT_MIRRORRECALLSTATE (VAL 5)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "MIRROR_RECALL_STATE_RECALLING_STOPPED\" 2 \"MIRROR_RECALL_STATE_RECALLING_AXIS_2\" 0 \"MIRROR_RECALL_STATE_INIT\" 3 \"MIRROR_RECALL_STATE_RECALLING_COMPLETE\" 4 \"MIRROR_RECALL_STATE_RECALLING_FAILED\" 1 \"MIRROR_RECALL_STATE_RECALLING_AXIS_1",
+    "severity": "critical",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "VCRIGHT_MIRRORRECALLSTATE (VAL 5)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "VCRIGHT_FRONTLATCHSTATUS (VAL 8)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "LATCH_FAULT\" 2 \"LATCH_CLOSED\" 1 \"LATCH_OPENED\" 3 \"LATCH_CLOSING\" 7 \"LATCH_DEFAULT\" 4 \"LATCH_OPENING\" 5 \"LATCH_AJAR\" 6 \"LATCH_TIMEOUT\" 0 \"LATCH_SNA",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "VCRIGHT_FRONTLATCHSTATUS (VAL 8)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "VCRIGHT_REARDEFROSTSTATE (VAL 2)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "HEATER_STATE_OFF\" 4 \"HEATER_STATE_FAULT\" 1 \"HEATER_STATE_ON\" 0 \"HEATER_STATE_SNA\" 3 \"HEATER_STATE_OFF_UNAVAILABLE",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "VCRIGHT_REARDEFROSTSTATE (VAL 2)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "VCRIGHT_MIRRORHEATSTATE (VAL 2)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "HEATER_STATE_OFF\" 4 \"HEATER_STATE_FAULT\" 1 \"HEATER_STATE_ON\" 0 \"HEATER_STATE_SNA\" 3 \"HEATER_STATE_OFF_UNAVAILABLE",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "VCRIGHT_MIRRORHEATSTATE (VAL 2)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

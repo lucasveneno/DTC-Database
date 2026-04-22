@@ -1,0 +1,3334 @@
+[
+  {
+    "code": "U3500",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Input Power A Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3500",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3501",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Input Power A Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3501"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3502",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Input Power A Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3502",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3503",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Input Power A Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3503",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3504",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Input Power B Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3504",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3505",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Input Power B Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3505",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3506",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Input Power B Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3506",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3507",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Input Power B Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3507"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3508",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Input Power C Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3508",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3509",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Input Power C Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3509",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U350A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Input Power C Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U350A"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U350B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Input Power C Circuit Intermittent/Erratic",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U350B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U350C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Cooling Fan Circuit/Open",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U350C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U350D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Cooling Fan Circuit Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U350D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U350E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Cooling Fan Circuit High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U350E"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U350F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Cooling Fan Circuit Range/Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U350F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3510",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Control Module Missing Calibration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3510",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3511",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit B",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3511",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3512",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit B Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3512",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3513",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit B Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3513",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3514",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit B High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3514",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3515",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit C",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3515",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3516",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit C Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3516"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3517",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit C Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3517",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3518",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit C High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3518",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3519",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit D",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3519"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U351A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit D Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U351A"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U351B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit D Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U351B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U351C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit D High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U351C"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U351D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit E",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U351D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U351E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit E Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U351E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U351F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit E Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U351F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3520",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit E High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3520",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3521",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit F",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3521",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3522",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit F Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3522"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3523",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit F Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3523",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3524",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit F High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3524"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3525",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit G",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3525",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3526",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit G Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3526",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3527",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit G Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3527"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3528",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit G High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3528"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3529",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit H",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3529",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U352A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit H Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U352A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U352B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit H Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U352B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U352C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit H High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U352C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U352D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit J",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U352D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U352E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit J Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U352E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U352F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit J Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U352F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3530",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit J High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3530"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3531",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit K",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3531",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3532",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit K Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3532"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3533",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit K Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3533"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3534",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit K High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3534"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3535",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit L",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3535",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3536",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit L Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3536"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3537",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit L Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3537",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3538",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit L High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3538"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3539",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit M",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3539",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U353A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit M Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U353A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U353B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit M Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U353B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U353C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit M High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U353C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U353D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit N",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U353D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U353E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit N Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U353E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U353F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit N Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U353F"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3540",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit N High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3540",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3541",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit O",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3541",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3542",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit O Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3542"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3543",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit O Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3543",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3544",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit O High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3544"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3545",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit P",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3545",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3546",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit P Performance",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3546",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3547",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit P Low",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3547",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3548",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "High Voltage System Interlock Circuit P High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3548"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3549",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank High Pressure Sensor 1 Circuit",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3549"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U354A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank A Temperature Sensor 1 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U354A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U354B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank A Temperature Sensor 2 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U354B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U354C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank B Temperature Sensor 1 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U354C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U354D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank B Temperature Sensor 2 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U354D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U354E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank C Temperature Sensor 1 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U354E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U354F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank C Temperature Sensor 2 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U354F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3550",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank A Valve Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3550",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3551",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank A Valve Enable Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3551",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3552",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank A Valve Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3552",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3553",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank B Valve Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3553",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3554",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank B Valve Enable Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3554"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3555",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank B Valve Performance",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3555",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3556",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank C Valve Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3556",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3557",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank C Valve Enable Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3557",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3558",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Tank C Valve",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3558"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3559",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Air Inlet Pressure Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3559",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U355A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Outlet Pressure Sensor 1 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U355A",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U355B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Outlet Pressure Sensor 2 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U355B",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U355C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Charge Air Cooler Outlet Temperature Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U355C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U355D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Expander Inlet Pressure Sensor 1 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U355D",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U355E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Expander Inlet Pressure Sensor 2 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U355E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U355F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cathode Backpressure Valve Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U355F"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3560",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cathode Backpressure Valve Position Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3560",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3561",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cathode Bypass Valve Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3561"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3562",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cathode Bypass Valve",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3562",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3563",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Cathode Bypass Valve Position Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3563"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3564",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Supply Line A Pressure Sensor 1 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3564"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3565",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Hydrogen Supply Line A Pressure Sensor 2 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3565"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3566",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Anode Inlet Pressure Sensor 1 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3566"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3567",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Anode Inlet Pressure Sensor 2 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3567",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3568",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Anode Multifunction Valve Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3568"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3569",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Anode Multifunction Valve",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3569",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U356A",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Anode Drain Valve Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U356A"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U356B",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Anode Drain Valve",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U356B"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U356C",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Anode Header Drain Valve Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U356C",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U356D",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Anode Header Drain Valve",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U356D"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U356E",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Anode Drain Valve Heater Relay Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U356E",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U356F",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Anode Header Drain Valve Heater Relay Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U356F",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3570",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Stack Inlet Coolant Temperature Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3570",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3571",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Stack Outlet Coolant Temperature Sensor 1 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3571"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3572",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Stack Outlet Coolant Temperature Sensor 2 Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3572",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3573",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Coolant Mixing Valve Control Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3573",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3574",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Coolant Mixing Valve",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "U3574"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3575",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Coolant Mixing Valve Position Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3575",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "U3576",
+    "system": "network",
+    "category_letter": "U",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": "GENERIC",
+    "title": "No Title",
+    "description": "Stack Differential Pressure Sensor Circuit",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "U3576",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

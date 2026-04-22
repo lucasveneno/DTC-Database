@@ -89,8 +89,11 @@
                 </div>
             </div>
             <div class="glass p-8 rounded-3xl transition-all duration-300 card-hover">
-                <p class="text-slate-500 text-xs mb-3 uppercase font-bold tracking-widest">Engine Latency</p>
-                <h2 class="text-4xl font-bold text-violet-400">&lt; 3ms</h2>
+                <p class="text-slate-500 text-xs mb-3 uppercase font-bold tracking-widest">Global Searches</p>
+                <div class="flex items-baseline gap-2">
+                    <h2 id="total-searches" class="text-4xl font-bold text-violet-400">-</h2>
+                    <span id="searches-24h" class="text-violet-500 text-[10px] font-bold"></span>
+                </div>
             </div>
         </div>
 
@@ -112,6 +115,26 @@
             <div id="suggestionBox" class="hidden absolute top-full left-0 right-0 mt-4 glass p-4 rounded-2xl z-50">
                 <span class="text-slate-500 text-sm">Did you mean:</span>
                 <button id="suggestionLink" class="ml-2 text-sky-400 font-bold hover:underline"></button>
+            </div>
+        </div>
+
+        <!-- Search Results (Hidden by default) -->
+        <div id="resultsWrapper" class="hidden mb-16">
+            <div class="flex justify-between items-center mb-8">
+                <h3 class="text-2xl font-bold">Search Results <span id="totalResults" class="text-slate-500 text-sm ml-2"></span></h3>
+                <button onclick="closeSearch()" class="text-slate-500 hover:text-white flex items-center gap-2 text-sm font-bold uppercase tracking-widest transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                    Close Results
+                </button>
+            </div>
+            <div id="searchResults" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
+                <!-- Results will be injected here -->
+            </div>
+            <!-- Pagination -->
+            <div id="pagination" class="flex justify-center items-center gap-4">
+                <!-- Pagination buttons will be injected here -->
             </div>
         </div>
 
@@ -151,11 +174,6 @@
                 </div>
             </div>
         </div>
-
-        <!-- Search Results (Hidden by default) -->
-        <div id="searchResults" class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
-            <!-- Results will be injected here -->
-        </div>
     </div>
 
     <!-- Modal for Detailed View -->
@@ -175,6 +193,9 @@
     <script>
         const API_KEY = 'dev_key_2026';
         const headers = { 'X-API-Key': API_KEY };
+        let currentSearchQuery = '';
+        let currentOffset = 0;
+        const LIMIT = 12;
 
         async function fetchData() {
             try {
@@ -184,11 +205,14 @@
                 document.getElementById('total-codes').textContent = stats.total_unique_codes.toLocaleString();
                 document.getElementById('total-causes').textContent = stats.enriched_causes.toLocaleString();
                 document.getElementById('pt-coverage').textContent = stats.portuguese_coverage.toLocaleString();
+                document.getElementById('total-searches').textContent = stats.total_searches.toLocaleString();
+                document.getElementById('searches-24h').textContent = `+${stats.searches_24h.toLocaleString()} 24H`;
 
                 const labels = stats.system_distribution.map(d => d.name);
                 const values = stats.system_distribution.map(d => d.count);
 
-                new Chart(document.getElementById('systemChart'), {
+                if (window.systemChartInstance) window.systemChartInstance.destroy();
+                window.systemChartInstance = new Chart(document.getElementById('systemChart'), {
                     type: 'doughnut',
                     data: {
                         labels: labels,
@@ -242,13 +266,23 @@
             });
         }
 
-        async function doSearch(query) {
+        function closeSearch() {
+            document.getElementById('resultsWrapper').classList.add('hidden');
+            document.getElementById('mainContent').classList.remove('hidden');
+            document.getElementById('searchInput').value = '';
+            document.getElementById('suggestionBox').classList.add('hidden');
+        }
+
+        async function doSearch(query, offset = 0) {
             if (!query) return;
-            const searchRes = await fetch(`/search?q=${query}`, { headers });
+            currentSearchQuery = query;
+            currentOffset = offset;
+
+            const searchRes = await fetch(`/search?q=${query}&limit=${LIMIT}&offset=${offset}`, { headers });
             const data = await searchRes.json();
 
             const suggestionBox = document.getElementById('suggestionBox');
-            if (data.suggestion) {
+            if (data.suggestion && offset === 0) {
                 suggestionBox.classList.remove('hidden');
                 document.getElementById('suggestionLink').textContent = data.suggestion;
                 document.getElementById('suggestionLink').onclick = () => {
@@ -260,11 +294,14 @@
             }
 
             const resultsDiv = document.getElementById('searchResults');
+            const resultsWrapper = document.getElementById('resultsWrapper');
             const mainContent = document.getElementById('mainContent');
+            const totalResultsSpan = document.getElementById('totalResults');
             
             mainContent.classList.add('hidden');
-            resultsDiv.classList.remove('hidden');
+            resultsWrapper.classList.remove('hidden');
             resultsDiv.innerHTML = '';
+            totalResultsSpan.textContent = `(${data.total} found)`;
 
             data.results.forEach(res => {
                 const card = document.createElement('div');
@@ -283,6 +320,40 @@
                 `;
                 resultsDiv.appendChild(card);
             });
+
+            renderPagination(data.total);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderPagination(total) {
+            const paginationDiv = document.getElementById('pagination');
+            paginationDiv.innerHTML = '';
+            
+            if (total <= LIMIT) return;
+
+            const totalPages = Math.ceil(total / LIMIT);
+            const currentPage = Math.floor(currentOffset / LIMIT) + 1;
+
+            const createBtn = (page, text, disabled = false) => {
+                const btn = document.createElement('button');
+                btn.textContent = text;
+                btn.disabled = disabled;
+                btn.className = `px-4 py-2 rounded-xl font-bold transition-all ${disabled ? 'text-slate-700 cursor-not-allowed' : (page === currentPage ? 'bg-sky-500 text-slate-900' : 'bg-white/5 text-slate-400 hover:bg-white/10')}`;
+                if (!disabled) btn.onclick = () => doSearch(currentSearchQuery, (page - 1) * LIMIT);
+                return btn;
+            };
+
+            paginationDiv.appendChild(createBtn(currentPage - 1, '←', currentPage === 1));
+            
+            let start = Math.max(1, currentPage - 2);
+            let end = Math.min(totalPages, start + 4);
+            if (end - start < 4) start = Math.max(1, end - 4);
+
+            for (let i = start; i <= end; i++) {
+                paginationDiv.appendChild(createBtn(i, i));
+            }
+
+            paginationDiv.appendChild(createBtn(currentPage + 1, '→', currentPage === totalPages));
         }
 
         async function showDetail(code) {

@@ -1,0 +1,30 @@
+[
+  {
+    "code": "WAITTOSTARTLAMP_D_FALT (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "NotUsed\" 2 \"Wait_to_start_lamp_failed\" 1 \"Diagnosis_not_ready\" 0 \"Wait_to_start_lamp_OK",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "WAITTOSTARTLAMP_D_FALT (VAL 3)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

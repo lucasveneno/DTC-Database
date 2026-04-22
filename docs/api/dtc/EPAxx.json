@@ -1,0 +1,338 @@
+[
+  {
+    "code": "EPAS_FAILURE (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "SERVICE_POWER_STEERING_NOW\" 2 \"SERVICE_POWER_STEERING\" 1 \"POWER_STRG_ASSIST_FAULT\" 0 \"EPAS_OK_NO_MESSAGE",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "EPAS_FAILURE (VAL 3)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "EPAS_EACERRORCODE",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "EPAS external angle control error code.",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "EPAS_EACERRORCODE"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "EPAS_ECU1EACSTS (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "EPAS_Ecu1EacSts_Eac_Inhibited\" 1 \"EPAS_Ecu1EacSts_Eac_Available\" 2 \"EPAS_Ecu1EacSts_Eac_Active\" 3 \"EPAS_Ecu1EacSts_Eac_Fault\" 7 \"EPAS_Ecu1EacSts_Sna",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "EPAS_ECU1EACSTS (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "EPAS_ECU1STATE (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "EPAS_Ecu1State_Initialisation_Arbitration\" 1 \"EPAS_Ecu1State_Reserved\" 2 \"EPAS_Ecu1State_Reserved1\" 3 \"EPAS_Ecu1State_Initialisation_Complete\" 4 \"EPAS_Ecu1State_Passive\" 5 \"EPAS_Ecu1State_Passive_Faulted\" 6 \"EPAS_Ecu1State_Assist_Active\" 7 \"EPAS_Ecu1State_Assist_Standby\" 8 \"EPAS_Ecu1State_Eac_Active\" 9 \"EPAS_Ecu1State_Eac_Standby\" 15 \"EPAS_Ecu1State_Invalid",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "EPAS_ECU1STATE (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "EPAS_ECU2EACSTS (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "EPAS_Ecu2EacSts_Eac_Inhibited\" 1 \"EPAS_Ecu2EacSts_Eac_Available\" 2 \"EPAS_Ecu2EacSts_Eac_Active\" 3 \"EPAS_Ecu2EacSts_Eac_Fault\" 7 \"EPAS_Ecu2EacSts_Sna",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "EPAS_ECU2EACSTS (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "EPASS_ECU2STATE (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "EPASS_Ecu2State_Initialisation_Arbitration\" 1 \"EPASS_Ecu2State_Reserved\" 2 \"EPASS_Ecu2State_Reserved1\" 3 \"EPASS_Ecu2State_Initialisation_Complete\" 4 \"EPASS_Ecu2State_Passive\" 5 \"EPASS_Ecu2State_Passive_Faulted\" 6 \"EPASS_Ecu2State_Assist_Active\" 7 \"EPASS_Ecu2State_Assist_Standby\" 8 \"EPASS_Ecu2State_Eac_Active\" 9 \"EPASS_Ecu2State_Eac_Standby\" 15 \"EPASS_Ecu2State_Invalid",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "EPASS_ECU2STATE (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "EPAS_STEERINGFAULT (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "EPAS_SteeringFault_No_Fault\" 1 \"EPAS_SteeringFault_Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "EPAS_STEERINGFAULT (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "EPAS_STEERINGMODE (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "EPASP_SteeringMode_Default\" 1 \"EPASP_SteeringMode_Normal\" 2 \"EPASP_SteeringMode_Sport\" 3 \"EPASP_SteeringMode_Comfort",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "EPAS_STEERINGMODE (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "EPAS_STCFAULT (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Stc_NoFault\" 1 \"Stc_Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "EPAS_STCFAULT (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "EPAS_EACSTATUS (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "EPAS_EacStatus_Eac_Inhibited\" 1 \"EPAS_EacStatus_Eac_Available\" 2 \"EPAS_EacStatus_Eac_Active\" 3 \"EPAS_EacStatus_Eac_Standby\" 4 \"EPAS_EacStatus_Eac_Fault\" 5 \"EPAS_EacStatus_Sna",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "EPAS_EACSTATUS (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "EPAS_EACERRORCODE (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "EPAS_No_Err\" 1 \"EPAS_High_Angle_Cmd_Err\" 2 \"EPAS_High_Actual_Angle_Err\" 3 \"EPAS_High_Actual_Angle_Rate_Err\" 4 \"EPAS_Feature_Fault_Err\" 5 \"EPAS_Feature_Status_Invalid_Err\" 6 \"EPAS_Feature_Angle_Thd_Err\" 7 \"EPAS_Angle_Control_Cntr_Err\" 8 \"EPAS_Angle_Control_Mia_Err\" 9 \"EPAS_Angle_Control_Crc_Err\" 10 \"EPAS_Vehspd_Corrln_Failr_Err\" 11 \"EPAS_Vehspd_Max_Thd_Err\" 12 \"EPAS_Hands_On_Detn_Err\" 13 \"EPAS_Ext_Angle_Plausibility_Err\" 14 \"EPAS_High_Delta_Angle_Err\" 15 \"EPAS_Max_Steady_State_Err",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "EPAS_EACERRORCODE (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "EPAS_INTERNALSASQ (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "EPAS_INTERNALSASQF_VALID\" 1 \"EPAS_INTERNALSASQF_INVALID",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "EPAS_INTERNALSASQ (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

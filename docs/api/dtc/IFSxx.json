@@ -1,0 +1,926 @@
+[
+  {
+    "code": "IFSREF_FR_CMR_STA (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "None Option (Default)\" 1 \"Normal\" 2 \"Blockage Status\" 3 \"Error Indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_FR_CMR_STA (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHNUMVAL (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "No vehicle\" 1 \"Number of vehicles\" 2 \"Number of vehicles\" 3 \"Number of vehicles\" 4 \"Number of vehicles\" 5 \"Number of vehicles\" 6 \"Number of vehicles\" 7 \"Number of vehicles\" 8 \"Number of vehicles\" 9 \"Number of vehicles\" 10 \"Number of vehicles\" 11 \"Over than 10 vehicles\" 12 \"Reserved\" 13 \"Reserved\" 14 \"Default\" 15 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHNUMVAL (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_ILLAMBTSTA (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Bright\" 1 \"Dark\" 2 \"Not used\" 3 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_ILLAMBTSTA (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHLFTANGL1VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_VEHLFTANGL1VAL (VAL 501)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHRTANGL1VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHRTANGL1VAL (VAL 501)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHLFTANGL2VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_VEHLFTANGL2VAL (VAL 501)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHDST1VAL (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "No Value\" 1 \"1~10m\" 2 \"11~20m\" 3 \"21~30m\" 4 \"31~40m\" 5 \"41~50m\" 6 \"51~60m\" 7 \"61~70m\" 8 \"71~80m\" 9 \"81~90m\" 10 \"91~100m\" 11 \"101~200m\" 12 \"201~300m\" 13 \"301~400m\" 14 \"401m~\" 15 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHDST1VAL (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHRTANGL2VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHRTANGL2VAL (VAL 501)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHLFTANGL3VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_VEHLFTANGL3VAL (VAL 501)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHRTANGL3VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHRTANGL3VAL (VAL 501)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHLFTANGL4VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHLFTANGL4VAL (VAL 501)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHRTANGL4VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_VEHRTANGL4VAL (VAL 501)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHLFTANGL5VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_VEHLFTANGL5VAL (VAL 501)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHRTANGL5VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_VEHRTANGL5VAL (VAL 501)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHLFTANGL6VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_VEHLFTANGL6VAL (VAL 501)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHRTANGL6VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHRTANGL6VAL (VAL 501)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHLFTANGL7VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_VEHLFTANGL7VAL (VAL 501)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHRTANGL7VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHRTANGL7VAL (VAL 501)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHLFTANGL8VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHLFTANGL8VAL (VAL 501)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHRTANGL8VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_VEHRTANGL8VAL (VAL 501)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHLFTANGL9VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_VEHLFTANGL9VAL (VAL 501)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHRTANGL9VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHRTANGL9VAL (VAL 501)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHLFTANGL10VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHLFTANGL10VAL (VAL 501)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHRTANGL10VAL (VAL 501)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Not used\" 502 \"Not used\" 503 \"Not used\" 504 \"Not used\" 505 \"Not used\" 506 \"Not used\" 507 \"Not used\" 508 \"Not used\" 509 \"Not used\" 510 \"Default\" 511 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_VEHRTANGL10VAL (VAL 501)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHDST2VAL (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "No Value\" 1 \"1~10m\" 2 \"11~20m\" 3 \"21~30m\" 4 \"31~40m\" 5 \"41~50m\" 6 \"51~60m\" 7 \"61~70m\" 8 \"71~80m\" 9 \"81~90m\" 10 \"91~100m\" 11 \"101~200m\" 12 \"201~300m\" 13 \"301~400m\" 14 \"401m~\" 15 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHDST2VAL (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHDST3VAL (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "No Value\" 1 \"1~10m\" 2 \"11~20m\" 3 \"21~30m\" 4 \"31~40m\" 5 \"41~50m\" 6 \"51~60m\" 7 \"61~70m\" 8 \"71~80m\" 9 \"81~90m\" 10 \"91~100m\" 11 \"101~200m\" 12 \"201~300m\" 13 \"301~400m\" 14 \"401m~\" 15 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_VEHDST3VAL (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHDST4VAL (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "No Value\" 1 \"1~10m\" 2 \"11~20m\" 3 \"21~30m\" 4 \"31~40m\" 5 \"41~50m\" 6 \"51~60m\" 7 \"61~70m\" 8 \"71~80m\" 9 \"81~90m\" 10 \"91~100m\" 11 \"101~200m\" 12 \"201~300m\" 13 \"301~400m\" 14 \"401m~\" 15 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHDST4VAL (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHDST5VAL (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "No Value\" 1 \"1~10m\" 2 \"11~20m\" 3 \"21~30m\" 4 \"31~40m\" 5 \"41~50m\" 6 \"51~60m\" 7 \"61~70m\" 8 \"71~80m\" 9 \"81~90m\" 10 \"91~100m\" 11 \"101~200m\" 12 \"201~300m\" 13 \"301~400m\" 14 \"401m~\" 15 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHDST5VAL (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHDST6VAL (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "No Value\" 1 \"1~10m\" 2 \"11~20m\" 3 \"21~30m\" 4 \"31~40m\" 5 \"41~50m\" 6 \"51~60m\" 7 \"61~70m\" 8 \"71~80m\" 9 \"81~90m\" 10 \"91~100m\" 11 \"101~200m\" 12 \"201~300m\" 13 \"301~400m\" 14 \"401m~\" 15 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHDST6VAL (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHDST7VAL (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "No Value\" 1 \"1~10m\" 2 \"11~20m\" 3 \"21~30m\" 4 \"31~40m\" 5 \"41~50m\" 6 \"51~60m\" 7 \"61~70m\" 8 \"71~80m\" 9 \"81~90m\" 10 \"91~100m\" 11 \"101~200m\" 12 \"201~300m\" 13 \"301~400m\" 14 \"401m~\" 15 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHDST7VAL (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHDST8VAL (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "No Value\" 1 \"1~10m\" 2 \"11~20m\" 3 \"21~30m\" 4 \"31~40m\" 5 \"41~50m\" 6 \"51~60m\" 7 \"61~70m\" 8 \"71~80m\" 9 \"81~90m\" 10 \"91~100m\" 11 \"101~200m\" 12 \"201~300m\" 13 \"301~400m\" 14 \"401m~\" 15 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_VEHDST8VAL (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHDST9VAL (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "No Value\" 1 \"1~10m\" 2 \"11~20m\" 3 \"21~30m\" 4 \"31~40m\" 5 \"41~50m\" 6 \"51~60m\" 7 \"61~70m\" 8 \"71~80m\" 9 \"81~90m\" 10 \"91~100m\" 11 \"101~200m\" 12 \"201~300m\" 13 \"301~400m\" 14 \"401m~\" 15 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "IFSREF_VEHDST9VAL (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "IFSREF_VEHDST10VAL (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "No Value\" 1 \"1~10m\" 2 \"11~20m\" 3 \"21~30m\" 4 \"31~40m\" 5 \"41~50m\" 6 \"51~60m\" 7 \"61~70m\" 8 \"71~80m\" 9 \"81~90m\" 10 \"91~100m\" 11 \"101~200m\" 12 \"201~300m\" 13 \"301~400m\" 14 \"401m~\" 15 \"Error indicator",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "IFSREF_VEHDST10VAL (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

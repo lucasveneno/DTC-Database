@@ -1,0 +1,142 @@
+[
+  {
+    "code": "CHRGTOPCEDIT_PC_RQCLD (VAL 127)",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 126 \"NoDataExists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "CHRGTOPCEDIT_PC_RQCLD (VAL 127)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "CHRGSTAT_D2_DSPLY (VAL 15)",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "NotUsed_2\" 14 \"NotUsed_1\" 13 \"ChargeTargetReached\" 12 \"DriveConditioning\" 11 \"CabinPreconditioning\" 10 \"ChargingSystemMaintain\" 9 \"ChargingInductive\" 8 \"ChargingDCFastChange\" 7 \"ChargingAC\" 6 \"ChargeScheduled\" 5 \"EvsePaused\" 4 \"EvseNotDetected\" 3 \"EvseNotCompatible\" 2 \"FaultOutsideCar\" 1 \"FaultInsideCar\" 0 \"NotReady",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "CHRGSTAT_D2_DSPLY (VAL 15)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "CHRGGOTHR_T_STAT (VAL 31)",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"NoDataExists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "CHRGGOTHR_T_STAT (VAL 31)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "CHRGSTAT_D_DSPLY (VAL 7)",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "NotUsed\" 6 \"Complete\" 5 \"Scheduled\" 4 \"In_Progress\" 3 \"Fault_Outside_Car\" 2 \"Fault_Inside_Car\" 1 \"Fault_Unknown_Location\" 0 \"Not_Ready",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "CHRGSTAT_D_DSPLY (VAL 7)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "CHRGSTAT_D_ACTLMNTR (VAL 7)",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 6 \"NoDataExists\" 5 \"NotUsed\" 4 \"ChargingCompleted\" 3 \"NotCharging\" 2 \"ChargingInDrivingState\" 1 \"ChargingInParkingState\" 0 \"Null",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "CHRGSTAT_D_ACTLMNTR (VAL 7)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

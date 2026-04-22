@@ -34,6 +34,9 @@ python3 src/pipeline/extract_aptta.py
 # Merge raw data
 python3 src/pipeline/mega_merge.py
 
+# Export Static API for GitHub Pages
+python3 src/pipeline/export_static_api.py
+
 # Ingest into DB
 python3 src/service/ingest.py
 

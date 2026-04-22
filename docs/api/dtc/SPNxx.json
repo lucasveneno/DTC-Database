@@ -1,0 +1,7086 @@
+[
+  {
+    "code": "SPN 84 FMI 0",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Data Valid But Above Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 84 FMI 0"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 1",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Data Valid But Below Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 84 FMI 1"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 2",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Data Erratic, Intermittent Or Incorrect",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 84 FMI 2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 3",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Voltage Above Normal, Or Shorted To High Source",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 84 FMI 3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 4",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Voltage Below Normal, Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 84 FMI 4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 5",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Current Below Normal Or Open Circuit",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 84 FMI 5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 6",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Current Above Normal Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 84 FMI 6"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 7",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Mechanical System Not Responding Or Out Of Adjustment",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 84 FMI 7"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 8",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Abnormal Frequency Or Pulse Width Or Period",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 84 FMI 8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 9",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Abnormal Update Rate",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 84 FMI 9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 10",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Abnormal Rate Of Change",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 84 FMI 10",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 11",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Root Cause Not Known",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 84 FMI 11"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 12",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Bad Intelligent Device Or Component",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 84 FMI 12",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 13",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Out Of Calibration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 84 FMI 13",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 14",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Special Instructions",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 84 FMI 14",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 15",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Data Valid But Above Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 84 FMI 15",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 16",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Data Valid But Above Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 84 FMI 16"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 17",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Data Valid But Below Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 84 FMI 17",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 18",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Data Valid But Below Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 84 FMI 18",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 19",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Received Network Data In Error",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 84 FMI 19"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 20",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Data Drifted High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 84 FMI 20",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 21",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Data Drifted Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 84 FMI 21"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 84 FMI 31",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Wheel-Based Vehicle Speed: Condition Exists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 84 FMI 31"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 0",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Data Valid But Above Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 1",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Data Valid But Below Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 2",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Data Erratic, Intermittent Or Incorrect",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 100 FMI 2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 3",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Voltage Above Normal, Or Shorted To High Source",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 100 FMI 3"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 4",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Voltage Below Normal, Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 5",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Current Below Normal Or Open Circuit",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 6",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Current Above Normal Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 7",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Mechanical System Not Responding Or Out Of Adjustment",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 8",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Abnormal Frequency Or Pulse Width Or Period",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 9",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Abnormal Update Rate",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 10",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Abnormal Rate Of Change",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 100 FMI 10"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 11",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Root Cause Not Known",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 11",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 12",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Bad Intelligent Device Or Component",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 12",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 13",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Out Of Calibration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 13",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 14",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Special Instructions",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 14",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 15",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Data Valid But Above Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 15",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 16",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Data Valid But Above Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 100 FMI 16"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 17",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Data Valid But Below Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 17",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 18",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Data Valid But Below Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 18",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 19",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Received Network Data In Error",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 19",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 20",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Data Drifted High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 100 FMI 20"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 21",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Data Drifted Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 21",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 100 FMI 31",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Pressure: Condition Exists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 100 FMI 31",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 0",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Data Valid But Above Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 110 FMI 0"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 1",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Data Valid But Below Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 110 FMI 1"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 2",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Data Erratic, Intermittent Or Incorrect",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 110 FMI 2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 3",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Voltage Above Normal, Or Shorted To High Source",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 110 FMI 3"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 4",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Voltage Below Normal, Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 110 FMI 4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 5",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Current Below Normal Or Open Circuit",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 110 FMI 5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 6",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Current Above Normal Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 110 FMI 6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 7",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Mechanical System Not Responding Or Out Of Adjustment",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 110 FMI 7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 8",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Abnormal Frequency Or Pulse Width Or Period",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 110 FMI 8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 9",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Abnormal Update Rate",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 110 FMI 9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 10",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Abnormal Rate Of Change",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 110 FMI 10",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 11",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Root Cause Not Known",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 110 FMI 11",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 12",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Bad Intelligent Device Or Component",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 110 FMI 12",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 13",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Out Of Calibration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 110 FMI 13",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 14",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Special Instructions",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 110 FMI 14"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 15",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Data Valid But Above Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 110 FMI 15"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 16",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Data Valid But Above Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 110 FMI 16",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 17",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Data Valid But Below Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 110 FMI 17",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 18",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Data Valid But Below Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 110 FMI 18"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 19",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Received Network Data In Error",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 110 FMI 19"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 20",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Data Drifted High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 110 FMI 20"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 21",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Data Drifted Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 110 FMI 21"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 110 FMI 31",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Coolant Temperature: Condition Exists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 110 FMI 31",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 0",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Data Valid But Above Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 168 FMI 0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 1",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Data Valid But Below Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 168 FMI 1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 2",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Data Erratic, Intermittent Or Incorrect",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 168 FMI 2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 3",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Voltage Above Normal, Or Shorted To High Source",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 168 FMI 3"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 4",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Voltage Below Normal, Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 168 FMI 4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 5",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Current Below Normal Or Open Circuit",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 168 FMI 5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 6",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Current Above Normal Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 168 FMI 6"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 7",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Mechanical System Not Responding Or Out Of Adjustment",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 168 FMI 7"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 8",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Abnormal Frequency Or Pulse Width Or Period",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 168 FMI 8"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 9",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Abnormal Update Rate",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 168 FMI 9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 10",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Abnormal Rate Of Change",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 168 FMI 10",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 11",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Root Cause Not Known",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 168 FMI 11"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 12",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Bad Intelligent Device Or Component",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 168 FMI 12",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 13",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Out Of Calibration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 168 FMI 13"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 14",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Special Instructions",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 168 FMI 14",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 15",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Data Valid But Above Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 168 FMI 15",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 16",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Data Valid But Above Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 168 FMI 16",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 17",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Data Valid But Below Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 168 FMI 17",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 18",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Data Valid But Below Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 168 FMI 18"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 19",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Received Network Data In Error",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 168 FMI 19",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 20",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Data Drifted High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 168 FMI 20",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 21",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Data Drifted Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 168 FMI 21"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 168 FMI 31",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Battery Potential / Power Input 1: Condition Exists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 168 FMI 31"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 0",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Data Valid But Above Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 174 FMI 0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 1",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Data Valid But Below Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 174 FMI 1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 2",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Data Erratic, Intermittent Or Incorrect",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 174 FMI 2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 3",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Voltage Above Normal, Or Shorted To High Source",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 174 FMI 3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 4",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Voltage Below Normal, Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 174 FMI 4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 5",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Current Below Normal Or Open Circuit",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 174 FMI 5"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 6",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Current Above Normal Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 174 FMI 6"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 7",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Mechanical System Not Responding Or Out Of Adjustment",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 174 FMI 7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 8",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Abnormal Frequency Or Pulse Width Or Period",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 174 FMI 8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 9",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Abnormal Update Rate",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 174 FMI 9"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 10",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Abnormal Rate Of Change",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 174 FMI 10",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 11",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Root Cause Not Known",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 174 FMI 11"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 12",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Bad Intelligent Device Or Component",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 174 FMI 12"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 13",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Out Of Calibration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 174 FMI 13",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 14",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Special Instructions",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 174 FMI 14"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 15",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Data Valid But Above Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 174 FMI 15",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 16",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Data Valid But Above Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 174 FMI 16",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 17",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Data Valid But Below Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 174 FMI 17"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 18",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Data Valid But Below Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 174 FMI 18",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 19",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Received Network Data In Error",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 174 FMI 19",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 20",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Data Drifted High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 174 FMI 20",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 21",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Data Drifted Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 174 FMI 21"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 174 FMI 31",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fuel Temperature: Condition Exists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 174 FMI 31",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 0",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Data Valid But Above Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 175 FMI 0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 1",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Data Valid But Below Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 175 FMI 1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 2",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Data Erratic, Intermittent Or Incorrect",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 175 FMI 2",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 3",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Voltage Above Normal, Or Shorted To High Source",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 175 FMI 3"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 4",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Voltage Below Normal, Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 175 FMI 4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 5",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Current Below Normal Or Open Circuit",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 175 FMI 5"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 6",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Current Above Normal Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 175 FMI 6"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 7",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Mechanical System Not Responding Or Out Of Adjustment",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 175 FMI 7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 8",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Abnormal Frequency Or Pulse Width Or Period",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 175 FMI 8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 9",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Abnormal Update Rate",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 175 FMI 9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 10",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Abnormal Rate Of Change",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 175 FMI 10"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 11",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Root Cause Not Known",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 175 FMI 11"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 12",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Bad Intelligent Device Or Component",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 175 FMI 12"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 13",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Out Of Calibration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 175 FMI 13",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 14",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Special Instructions",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 175 FMI 14",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 15",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Data Valid But Above Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 175 FMI 15"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 16",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Data Valid But Above Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 175 FMI 16",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 17",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Data Valid But Below Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 175 FMI 17"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 18",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Data Valid But Below Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 175 FMI 18",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 19",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Received Network Data In Error",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 175 FMI 19",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 20",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Data Drifted High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 175 FMI 20"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 21",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Data Drifted Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 175 FMI 21",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 175 FMI 31",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Oil Temperature 1: Condition Exists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 175 FMI 31",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 0",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Data Valid But Above Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 190 FMI 0"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 1",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Data Valid But Below Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 2",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Data Erratic, Intermittent Or Incorrect",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 2",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 3",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Voltage Above Normal, Or Shorted To High Source",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 4",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Voltage Below Normal, Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 5",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Current Below Normal Or Open Circuit",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 6",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Current Above Normal Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 7",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Mechanical System Not Responding Or Out Of Adjustment",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 8",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Abnormal Frequency Or Pulse Width Or Period",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 190 FMI 8"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 9",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Abnormal Update Rate",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 190 FMI 9"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 10",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Abnormal Rate Of Change",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 10",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 11",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Root Cause Not Known",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 11",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 12",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Bad Intelligent Device Or Component",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 12",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 13",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Out Of Calibration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 13",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 14",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Special Instructions",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 190 FMI 14"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 15",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Data Valid But Above Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 15",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 16",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Data Valid But Above Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 16",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 17",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Data Valid But Below Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 190 FMI 17"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 18",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Data Valid But Below Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 18",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 19",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Received Network Data In Error",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 19",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 20",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Data Drifted High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 190 FMI 20",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 21",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Data Drifted Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 190 FMI 21"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 190 FMI 31",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Engine Speed: Condition Exists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 190 FMI 31"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 0",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Data Valid But Above Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 245 FMI 0"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 1",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Data Valid But Below Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 2",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Data Erratic, Intermittent Or Incorrect",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 2",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 3",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Voltage Above Normal, Or Shorted To High Source",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 245 FMI 3"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 4",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Voltage Below Normal, Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 5",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Current Below Normal Or Open Circuit",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 6",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Current Above Normal Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 7",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Mechanical System Not Responding Or Out Of Adjustment",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 8",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Abnormal Frequency Or Pulse Width Or Period",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 245 FMI 8"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 9",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Abnormal Update Rate",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 10",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Abnormal Rate Of Change",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 245 FMI 10"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 11",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Root Cause Not Known",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 11",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 12",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Bad Intelligent Device Or Component",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 12",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 13",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Out Of Calibration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 245 FMI 13"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 14",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Special Instructions",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 245 FMI 14"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 15",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Data Valid But Above Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 15",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 16",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Data Valid But Above Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 16",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 17",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Data Valid But Below Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 245 FMI 17"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 18",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Data Valid But Below Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 18",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 19",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Received Network Data In Error",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 19",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 20",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Data Drifted High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 20",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 21",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Data Drifted Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 21",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 245 FMI 31",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Total Vehicle Distance: Condition Exists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 245 FMI 31",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 0",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Data Valid But Above Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 1",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Data Valid But Below Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 2",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Data Erratic, Intermittent Or Incorrect",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 2",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 3",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Voltage Above Normal, Or Shorted To High Source",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 4",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Voltage Below Normal, Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 5",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Current Below Normal Or Open Circuit",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 6",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Current Above Normal Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 7",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Mechanical System Not Responding Or Out Of Adjustment",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 7",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 8",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Abnormal Frequency Or Pulse Width Or Period",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 9",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Abnormal Update Rate",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 513 FMI 9"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 10",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Abnormal Rate Of Change",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 10",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 11",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Root Cause Not Known",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 11",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 12",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Bad Intelligent Device Or Component",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 513 FMI 12"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 13",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Out Of Calibration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 513 FMI 13"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 14",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Special Instructions",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 513 FMI 14"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 15",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Data Valid But Above Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 15",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 16",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Data Valid But Above Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 513 FMI 16"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 17",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Data Valid But Below Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 513 FMI 17"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 18",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Data Valid But Below Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 18",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 19",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Received Network Data In Error",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 19",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 20",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Data Drifted High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 20",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 21",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Data Drifted Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 21",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 513 FMI 31",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Actual Engine - Percent Torque: Condition Exists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 513 FMI 31",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 0",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Data Valid But Above Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 1214 FMI 0"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 1",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Data Valid But Below Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 1214 FMI 1",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 2",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Data Erratic, Intermittent Or Incorrect",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 1214 FMI 2"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 3",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Voltage Above Normal, Or Shorted To High Source",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 1214 FMI 3",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 4",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Voltage Below Normal, Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 1214 FMI 4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 5",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Current Below Normal Or Open Circuit",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 1214 FMI 5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 6",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Current Above Normal Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 1214 FMI 6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 7",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Mechanical System Not Responding Or Out Of Adjustment",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 1214 FMI 7"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 8",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Abnormal Frequency Or Pulse Width Or Period",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 1214 FMI 8"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 9",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Abnormal Update Rate",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 1214 FMI 9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 10",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Abnormal Rate Of Change",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 1214 FMI 10",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 11",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Root Cause Not Known",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 1214 FMI 11"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 12",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Bad Intelligent Device Or Component",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 1214 FMI 12",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 13",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Out Of Calibration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 1214 FMI 13"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 14",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Special Instructions",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 1214 FMI 14",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 15",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Data Valid But Above Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 1214 FMI 15",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 16",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Data Valid But Above Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 1214 FMI 16"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 17",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Data Valid But Below Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 1214 FMI 17",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 18",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Data Valid But Below Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 1214 FMI 18"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 19",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Received Network Data In Error",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 1214 FMI 19"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 20",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Data Drifted High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 1214 FMI 20",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 21",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Data Drifted Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 1214 FMI 21",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 1214 FMI 31",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Suspect Parameter Number: Condition Exists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 1214 FMI 31",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 0",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Data Valid But Above Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 2848 FMI 0",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 1",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Data Valid But Below Normal Operating Range - Most Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 2848 FMI 1"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 2",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Data Erratic, Intermittent Or Incorrect",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 2848 FMI 2",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 3",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Voltage Above Normal, Or Shorted To High Source",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 2848 FMI 3"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 4",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Voltage Below Normal, Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 2848 FMI 4",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 5",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Current Below Normal Or Open Circuit",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 2848 FMI 5",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 6",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Current Above Normal Or Shorted To Low Source",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 2848 FMI 6",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 7",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Mechanical System Not Responding Or Out Of Adjustment",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 2848 FMI 7"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 8",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Abnormal Frequency Or Pulse Width Or Period",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 2848 FMI 8",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 9",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Abnormal Update Rate",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 2848 FMI 9",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 10",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Abnormal Rate Of Change",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 2848 FMI 10",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 11",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Root Cause Not Known",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 2848 FMI 11"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 12",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Bad Intelligent Device Or Component",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 2848 FMI 12",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 13",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Out Of Calibration",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 2848 FMI 13"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 14",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Special Instructions",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 2848 FMI 14",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 15",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Data Valid But Above Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 2848 FMI 15",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 16",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Data Valid But Above Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 2848 FMI 16"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 17",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Data Valid But Below Normal Operating Range - Least Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 2848 FMI 17"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 18",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Data Valid But Below Normal Operating Range - Moderately Severe Level",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 2848 FMI 18"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 19",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Received Network Data In Error",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 2848 FMI 19",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 20",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Data Drifted High",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 2848 FMI 20"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 21",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Data Drifted Low",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SPN 2848 FMI 21",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SPN 2848 FMI 31",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Controller Application NAME: Condition Exists",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "SAE J1939",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SPN 2848 FMI 31"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

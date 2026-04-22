@@ -1,0 +1,28 @@
+{
+  "code": "DI_SYSTEMSTATE (VAL 5)",
+  "system": "uds",
+  "category_letter": "UDS",
+  "generic": false,
+  "manufacturer_specific": true,
+  "manufacturer": null,
+  "title": "No Title",
+  "description": "DI_SYS_ENABLE\" 1 \"DI_SYS_IDLE\" 2 \"DI_SYS_STANDBY\" 0 \"DI_SYS_UNAVAILABLE\" 3 \"DI_SYS_FAULT\" 4 \"DI_SYS_ABORT",
+  "severity": "unknown",
+  "domain": "unknown",
+  "subsystem": null,
+  "standard": "Unknown",
+  "aliases": [],
+  "related_codes": [],
+  "search_terms": [
+    "DI_SYSTEMSTATE (VAL 5)",
+    "No Title"
+  ],
+  "symptoms": [],
+  "possible_causes": [],
+  "possible_fixes": [],
+  "metadata": {
+    "confidence": 0.5,
+    "reviewed": false,
+    "sources": []
+  }
+}

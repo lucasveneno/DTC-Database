@@ -1,0 +1,170 @@
+[
+  {
+    "code": "PRKBRKSTATUS (VAL 7)",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "GeneralFault_MaintenceMode\" 6 \"ECD_by_Brake_ECU_Active\" 5 \"EPB_Limphome_Active\" 4 \"Rear_Caliper_Open\" 3 \"RWU_By_EPB_Active\" 2 \"Rear_Caliper_Transition\" 1 \"Rear_Caliper_Closed\" 0 \"Not_Supported",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "PRKBRKSTATUS (VAL 7)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "PRKAIDMSGTXT_D_RQ (VAL 15)",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "All_Sns_Blk\" 14 \"R_Sns_ON_F_Sns_Blk\" 13 \"R_Sns_Blk_F_Sns_ON\" 12 \"R_Sns_Inactive_Trlr_atch\" 11 \"Not_Avail_Trlr_attchd\" 10 \"Fail_Mode_no_Chime\" 9 \"Fail_Mode_with_Chime\" 8 \"R_Sns_Trlr_F_Sns_Blk\" 7 \"NotUsed3\" 6 \"Park_Sys_Alternate_Mode\" 5 \"R_Snsrs_On_F_Snsrs_On\" 4 \"NotUsed2\" 3 \"Reset_Message_Warn\" 2 \"R_Snsrs_Off_F_Snsrs_On\" 1 \"R_Snsrs_On_F_Snsrs_Off\" 0 \"All_Park_Sensors_Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "PRKAIDMSGTXT_D_RQ (VAL 15)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "PRKAIDCHIME_D_STAT (VAL 3)",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault\" 2 \"No_Data_Exists\" 1 \"On\" 0 \"Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "PRKAIDCHIME_D_STAT (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "PRKAIDREAR_D_STAT (VAL 3)",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulted\" 2 \"Unused\" 1 \"Enabled\" 0 \"Disabled",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "PRKAIDREAR_D_STAT (VAL 3)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "PRKAIDFRONT_D_STAT (VAL 3)",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulted\" 2 \"Unused\" 1 \"Enabled\" 0 \"Disabled",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "PRKAIDFRONT_D_STAT (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "PRKAID_D_FALT (VAL 7)",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "NotUsed2\" 6 \"NotUsed1\" 5 \"Failure_Front_PSM_Sensors\" 4 \"No_Data_Exists\" 3 \"Failure_Rear_Sensors\" 2 \"Speaker_Fault\" 1 \"ECU_Fault\" 0 \"No_Fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "PRKAID_D_FALT (VAL 7)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

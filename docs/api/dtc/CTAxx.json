@@ -1,0 +1,114 @@
+[
+  {
+    "code": "CTASNSRIGHT_D_STAT (VAL 3)",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Invalid\" 2 \"System_Failure\" 1 \"Blocked\" 0 \"Clear",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "CTASNSRIGHT_D_STAT (VAL 3)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "CTARIGHT_D_STAT (VAL 7)",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "NotUsed_3\" 6 \"NotUsed_2\" 5 \"NotUsed_1\" 4 \"Invalid\" 3 \"Disabled\" 2 \"On\" 1 \"Trailer_Tow_Off\" 0 \"Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "CTARIGHT_D_STAT (VAL 7)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "CTASNSLEFT_D_STAT (VAL 3)",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Invalid\" 2 \"System_Failure\" 1 \"Blocked\" 0 \"Clear",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "CTASNSLEFT_D_STAT (VAL 3)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "CTALEFT_D_STAT (VAL 7)",
+    "system": "chassis",
+    "category_letter": "C",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "NotUsed_3\" 6 \"NotUsed_2\" 5 \"NotUsed_1\" 4 \"Invalid\" 3 \"Disabled\" 2 \"On\" 1 \"Trailer_Tow_Off\" 0 \"Off",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "CTALEFT_D_STAT (VAL 7)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

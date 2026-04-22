@@ -1,0 +1,702 @@
+[
+  {
+    "code": "SELDRVMDESUSP_D_STAT (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 2 \"TemporarilyNotAvailable\" 1 \"Available\" 0 \"NotAvailable",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SELDRVMDESUSP_D_STAT (VAL 3)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEAWD2_D_STAT (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"NotUsed_17\" 29 \"NotUsed_16\" 28 \"NotUsed_15\" 27 \"NotUsed_14\" 26 \"NotUsed_13\" 25 \"NotUsed_12\" 24 \"NotUsed_11\" 23 \"NotUsed_10\" 22 \"NotUsed_9\" 21 \"NotUsed_8\" 20 \"NotUsed_7\" 19 \"NotUsed_6\" 18 \"NotUsed_5\" 17 \"EvLaterChargeMode\" 16 \"EvNowMode\" 15 \"TrackMode\" 14 \"RoughRoadMode\" 13 \"NotAvailable\" 12 \"HighSpeedDesertMode_Baja\" 11 \"SportAdaptiveMode\" 10 \"RockCrawlMode\" 9 \"MudRutsMode\" 8 \"SandMode\" 7 \"EconomyMode\" 6 \"GrassGravelSnow\" 5 \"TowHaulMode\" 4 \"SportMode\" 3 \"Normal_4L\" 2 \"Normal_4A\" 1 \"Normal_2H\" 0 \"NormalMode",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SELDRVMDEAWD2_D_STAT (VAL 31)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDESTE_D_STAT (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "NotAvailable\" 1 \"Available\" 2 \"TemporarilyNotAvailable\" 3 \"Faulty",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDESTE_D_STAT (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEPOS12_D_STAT (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"SelDrvMde31\" 29 \"SelDrvMde30\" 28 \"SelDrvMde29\" 27 \"SelDrvMde28\" 26 \"SelDrvMde27\" 25 \"SelDrvMde26\" 24 \"SelDrvMde25\" 23 \"SelDrvMde24\" 22 \"SelDrvMde23\" 21 \"SelDrvMde22\" 20 \"SelDrvMde21\" 19 \"SelDrvMde20\" 18 \"SelDrvMde19\" 17 \"SelDrvMde18\" 16 \"SelDrvMde17\" 15 \"SelDrvMde16\" 14 \"SelDrvMde15\" 13 \"SelDrvMde14\" 12 \"SelDrvMde13\" 11 \"SelDrvMde12\" 10 \"SelDrvMde11\" 9 \"SelDrvMde10\" 8 \"SelDrvMde09\" 7 \"SelDrvMde08\" 6 \"SelDrvMde07\" 5 \"SelDrvMde06\" 4 \"SelDrvMde05\" 3 \"SelDrvMde04\" 2 \"SelDrvMde03\" 1 \"SelDrvMde02\" 0 \"SelDrvMde01",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDEPOS12_D_STAT (VAL 31)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEPOS11_D_STAT (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"SelDrvMde31\" 29 \"SelDrvMde30\" 28 \"SelDrvMde29\" 27 \"SelDrvMde28\" 26 \"SelDrvMde27\" 25 \"SelDrvMde26\" 24 \"SelDrvMde25\" 23 \"SelDrvMde24\" 22 \"SelDrvMde23\" 21 \"SelDrvMde22\" 20 \"SelDrvMde21\" 19 \"SelDrvMde20\" 18 \"SelDrvMde19\" 17 \"SelDrvMde18\" 16 \"SelDrvMde17\" 15 \"SelDrvMde16\" 14 \"SelDrvMde15\" 13 \"SelDrvMde14\" 12 \"SelDrvMde13\" 11 \"SelDrvMde12\" 10 \"SelDrvMde11\" 9 \"SelDrvMde10\" 8 \"SelDrvMde09\" 7 \"SelDrvMde08\" 6 \"SelDrvMde07\" 5 \"SelDrvMde06\" 4 \"SelDrvMde05\" 3 \"SelDrvMde04\" 2 \"SelDrvMde03\" 1 \"SelDrvMde02\" 0 \"SelDrvMde01",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDEPOS11_D_STAT (VAL 31)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEPOS10_D_STAT (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"SelDrvMde31\" 29 \"SelDrvMde30\" 28 \"SelDrvMde29\" 27 \"SelDrvMde28\" 26 \"SelDrvMde27\" 25 \"SelDrvMde26\" 24 \"SelDrvMde25\" 23 \"SelDrvMde24\" 22 \"SelDrvMde23\" 21 \"SelDrvMde22\" 20 \"SelDrvMde21\" 19 \"SelDrvMde20\" 18 \"SelDrvMde19\" 17 \"SelDrvMde18\" 16 \"SelDrvMde17\" 15 \"SelDrvMde16\" 14 \"SelDrvMde15\" 13 \"SelDrvMde14\" 12 \"SelDrvMde13\" 11 \"SelDrvMde12\" 10 \"SelDrvMde11\" 9 \"SelDrvMde10\" 8 \"SelDrvMde09\" 7 \"SelDrvMde08\" 6 \"SelDrvMde07\" 5 \"SelDrvMde06\" 4 \"SelDrvMde05\" 3 \"SelDrvMde04\" 2 \"SelDrvMde03\" 1 \"SelDrvMde02\" 0 \"SelDrvMde01",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDEPOS10_D_STAT (VAL 31)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEPOS09_D_STAT (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"SelDrvMde31\" 29 \"SelDrvMde30\" 28 \"SelDrvMde29\" 27 \"SelDrvMde28\" 26 \"SelDrvMde27\" 25 \"SelDrvMde26\" 24 \"SelDrvMde25\" 23 \"SelDrvMde24\" 22 \"SelDrvMde23\" 21 \"SelDrvMde22\" 20 \"SelDrvMde21\" 19 \"SelDrvMde20\" 18 \"SelDrvMde19\" 17 \"SelDrvMde18\" 16 \"SelDrvMde17\" 15 \"SelDrvMde16\" 14 \"SelDrvMde15\" 13 \"SelDrvMde14\" 12 \"SelDrvMde13\" 11 \"SelDrvMde12\" 10 \"SelDrvMde11\" 9 \"SelDrvMde10\" 8 \"SelDrvMde09\" 7 \"SelDrvMde08\" 6 \"SelDrvMde07\" 5 \"SelDrvMde06\" 4 \"SelDrvMde05\" 3 \"SelDrvMde04\" 2 \"SelDrvMde03\" 1 \"SelDrvMde02\" 0 \"SelDrvMde01",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDEPOS09_D_STAT (VAL 31)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEPOS08_D_STAT (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"SelDrvMde31\" 29 \"SelDrvMde30\" 28 \"SelDrvMde29\" 27 \"SelDrvMde28\" 26 \"SelDrvMde27\" 25 \"SelDrvMde26\" 24 \"SelDrvMde25\" 23 \"SelDrvMde24\" 22 \"SelDrvMde23\" 21 \"SelDrvMde22\" 20 \"SelDrvMde21\" 19 \"SelDrvMde20\" 18 \"SelDrvMde19\" 17 \"SelDrvMde18\" 16 \"SelDrvMde17\" 15 \"SelDrvMde16\" 14 \"SelDrvMde15\" 13 \"SelDrvMde14\" 12 \"SelDrvMde13\" 11 \"SelDrvMde12\" 10 \"SelDrvMde11\" 9 \"SelDrvMde10\" 8 \"SelDrvMde09\" 7 \"SelDrvMde08\" 6 \"SelDrvMde07\" 5 \"SelDrvMde06\" 4 \"SelDrvMde05\" 3 \"SelDrvMde04\" 2 \"SelDrvMde03\" 1 \"SelDrvMde02\" 0 \"SelDrvMde01",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDEPOS08_D_STAT (VAL 31)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEPOS07_D_STAT (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"SelDrvMde31\" 29 \"SelDrvMde30\" 28 \"SelDrvMde29\" 27 \"SelDrvMde28\" 26 \"SelDrvMde27\" 25 \"SelDrvMde26\" 24 \"SelDrvMde25\" 23 \"SelDrvMde24\" 22 \"SelDrvMde23\" 21 \"SelDrvMde22\" 20 \"SelDrvMde21\" 19 \"SelDrvMde20\" 18 \"SelDrvMde19\" 17 \"SelDrvMde18\" 16 \"SelDrvMde17\" 15 \"SelDrvMde16\" 14 \"SelDrvMde15\" 13 \"SelDrvMde14\" 12 \"SelDrvMde13\" 11 \"SelDrvMde12\" 10 \"SelDrvMde11\" 9 \"SelDrvMde10\" 8 \"SelDrvMde09\" 7 \"SelDrvMde08\" 6 \"SelDrvMde07\" 5 \"SelDrvMde06\" 4 \"SelDrvMde05\" 3 \"SelDrvMde04\" 2 \"SelDrvMde03\" 1 \"SelDrvMde02\" 0 \"SelDrvMde01",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDEPOS07_D_STAT (VAL 31)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEPOS06_D_STAT (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"SelDrvMde31\" 29 \"SelDrvMde30\" 28 \"SelDrvMde29\" 27 \"SelDrvMde28\" 26 \"SelDrvMde27\" 25 \"SelDrvMde26\" 24 \"SelDrvMde25\" 23 \"SelDrvMde24\" 22 \"SelDrvMde23\" 21 \"SelDrvMde22\" 20 \"SelDrvMde21\" 19 \"SelDrvMde20\" 18 \"SelDrvMde19\" 17 \"SelDrvMde18\" 16 \"SelDrvMde17\" 15 \"SelDrvMde16\" 14 \"SelDrvMde15\" 13 \"SelDrvMde14\" 12 \"SelDrvMde13\" 11 \"SelDrvMde12\" 10 \"SelDrvMde11\" 9 \"SelDrvMde10\" 8 \"SelDrvMde09\" 7 \"SelDrvMde08\" 6 \"SelDrvMde07\" 5 \"SelDrvMde06\" 4 \"SelDrvMde05\" 3 \"SelDrvMde04\" 2 \"SelDrvMde03\" 1 \"SelDrvMde02\" 0 \"SelDrvMde01",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SELDRVMDEPOS06_D_STAT (VAL 31)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEPOS05_D_STAT (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"SelDrvMde31\" 29 \"SelDrvMde30\" 28 \"SelDrvMde29\" 27 \"SelDrvMde28\" 26 \"SelDrvMde27\" 25 \"SelDrvMde26\" 24 \"SelDrvMde25\" 23 \"SelDrvMde24\" 22 \"SelDrvMde23\" 21 \"SelDrvMde22\" 20 \"SelDrvMde21\" 19 \"SelDrvMde20\" 18 \"SelDrvMde19\" 17 \"SelDrvMde18\" 16 \"SelDrvMde17\" 15 \"SelDrvMde16\" 14 \"SelDrvMde15\" 13 \"SelDrvMde14\" 12 \"SelDrvMde13\" 11 \"SelDrvMde12\" 10 \"SelDrvMde11\" 9 \"SelDrvMde10\" 8 \"SelDrvMde09\" 7 \"SelDrvMde08\" 6 \"SelDrvMde07\" 5 \"SelDrvMde06\" 4 \"SelDrvMde05\" 3 \"SelDrvMde04\" 2 \"SelDrvMde03\" 1 \"SelDrvMde02\" 0 \"SelDrvMde01",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SELDRVMDEPOS05_D_STAT (VAL 31)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEPOS04_D_STAT (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"SelDrvMde31\" 29 \"SelDrvMde30\" 28 \"SelDrvMde29\" 27 \"SelDrvMde28\" 26 \"SelDrvMde27\" 25 \"SelDrvMde26\" 24 \"SelDrvMde25\" 23 \"SelDrvMde24\" 22 \"SelDrvMde23\" 21 \"SelDrvMde22\" 20 \"SelDrvMde21\" 19 \"SelDrvMde20\" 18 \"SelDrvMde19\" 17 \"SelDrvMde18\" 16 \"SelDrvMde17\" 15 \"SelDrvMde16\" 14 \"SelDrvMde15\" 13 \"SelDrvMde14\" 12 \"SelDrvMde13\" 11 \"SelDrvMde12\" 10 \"SelDrvMde11\" 9 \"SelDrvMde10\" 8 \"SelDrvMde09\" 7 \"SelDrvMde08\" 6 \"SelDrvMde07\" 5 \"SelDrvMde06\" 4 \"SelDrvMde05\" 3 \"SelDrvMde04\" 2 \"SelDrvMde03\" 1 \"SelDrvMde02\" 0 \"SelDrvMde01",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDEPOS04_D_STAT (VAL 31)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEPOS03_D_STAT (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"SelDrvMde31\" 29 \"SelDrvMde30\" 28 \"SelDrvMde29\" 27 \"SelDrvMde28\" 26 \"SelDrvMde27\" 25 \"SelDrvMde26\" 24 \"SelDrvMde25\" 23 \"SelDrvMde24\" 22 \"SelDrvMde23\" 21 \"SelDrvMde22\" 20 \"SelDrvMde21\" 19 \"SelDrvMde20\" 18 \"SelDrvMde19\" 17 \"SelDrvMde18\" 16 \"SelDrvMde17\" 15 \"SelDrvMde16\" 14 \"SelDrvMde15\" 13 \"SelDrvMde14\" 12 \"SelDrvMde13\" 11 \"SelDrvMde12\" 10 \"SelDrvMde11\" 9 \"SelDrvMde10\" 8 \"SelDrvMde09\" 7 \"SelDrvMde08\" 6 \"SelDrvMde07\" 5 \"SelDrvMde06\" 4 \"SelDrvMde05\" 3 \"SelDrvMde04\" 2 \"SelDrvMde03\" 1 \"SelDrvMde02\" 0 \"SelDrvMde01",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SELDRVMDEPOS03_D_STAT (VAL 31)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEPOS02_D_STAT (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"SelDrvMde31\" 29 \"SelDrvMde30\" 28 \"SelDrvMde29\" 27 \"SelDrvMde28\" 26 \"SelDrvMde27\" 25 \"SelDrvMde26\" 24 \"SelDrvMde25\" 23 \"SelDrvMde24\" 22 \"SelDrvMde23\" 21 \"SelDrvMde22\" 20 \"SelDrvMde21\" 19 \"SelDrvMde20\" 18 \"SelDrvMde19\" 17 \"SelDrvMde18\" 16 \"SelDrvMde17\" 15 \"SelDrvMde16\" 14 \"SelDrvMde15\" 13 \"SelDrvMde14\" 12 \"SelDrvMde13\" 11 \"SelDrvMde12\" 10 \"SelDrvMde11\" 9 \"SelDrvMde10\" 8 \"SelDrvMde09\" 7 \"SelDrvMde08\" 6 \"SelDrvMde07\" 5 \"SelDrvMde06\" 4 \"SelDrvMde05\" 3 \"SelDrvMde04\" 2 \"SelDrvMde03\" 1 \"SelDrvMde02\" 0 \"SelDrvMde01",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDEPOS02_D_STAT (VAL 31)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEPOS01_D_STAT (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"SelDrvMde31\" 29 \"SelDrvMde30\" 28 \"SelDrvMde29\" 27 \"SelDrvMde28\" 26 \"SelDrvMde27\" 25 \"SelDrvMde26\" 24 \"SelDrvMde25\" 23 \"SelDrvMde24\" 22 \"SelDrvMde23\" 21 \"SelDrvMde22\" 20 \"SelDrvMde21\" 19 \"SelDrvMde20\" 18 \"SelDrvMde19\" 17 \"SelDrvMde18\" 16 \"SelDrvMde17\" 15 \"SelDrvMde16\" 14 \"SelDrvMde15\" 13 \"SelDrvMde14\" 12 \"SelDrvMde13\" 11 \"SelDrvMde12\" 10 \"SelDrvMde11\" 9 \"SelDrvMde10\" 8 \"SelDrvMde09\" 7 \"SelDrvMde08\" 6 \"SelDrvMde07\" 5 \"SelDrvMde06\" 4 \"SelDrvMde05\" 3 \"SelDrvMde04\" 2 \"SelDrvMde03\" 1 \"SelDrvMde02\" 0 \"SelDrvMde01",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SELDRVMDEPOS01_D_STAT (VAL 31)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDE_D2_RQ (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"SelDrvMde31\" 29 \"SelDrvMde30\" 28 \"SelDrvMde29\" 27 \"SelDrvMde28\" 26 \"SelDrvMde27\" 25 \"SelDrvMde26\" 24 \"SelDrvMde25\" 23 \"SelDrvMde24\" 22 \"SelDrvMde23\" 21 \"SelDrvMde22\" 20 \"SelDrvMde21\" 19 \"SelDrvMde20\" 18 \"SelDrvMde19\" 17 \"SelDrvMde18\" 16 \"SelDrvMde17\" 15 \"SelDrvMde16\" 14 \"SelDrvMde15\" 13 \"SelDrvMde14\" 12 \"SelDrvMde13\" 11 \"SelDrvMde12\" 10 \"SelDrvMde11\" 9 \"SelDrvMde10\" 8 \"SelDrvMde09\" 7 \"SelDrvMde08\" 6 \"SelDrvMde07\" 5 \"SelDrvMde06\" 4 \"SelDrvMde05\" 3 \"SelDrvMde04\" 2 \"SelDrvMde03\" 1 \"SelDrvMde02\" 0 \"SelDrvMde01",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDE_D2_RQ (VAL 31)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEPT_D_RQ (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"NotUsed15\" 29 \"NotUsed14\" 28 \"NotUsed13\" 27 \"NotUsed12\" 26 \"NotUsed11\" 25 \"NotUsed10\" 24 \"NotUsed9\" 23 \"NotUsed8\" 22 \"NotUsed7\" 21 \"NotUsed6\" 20 \"NotUsed5\" 19 \"NotUsed4\" 18 \"EvLaterChargerMode\" 17 \"EvNowMode\" 16 \"DragMode\" 15 \"HighSpeedDesertMode_Baja\" 14 \"SportAdaptiveMode\" 13 \"NotAvailable_13\" 12 \"NotAvailable_12\" 11 \"NotAvailable_11\" 10 \"NotAvailable_10\" 9 \"RockCrawlMode\" 8 \"MudRutsMode\" 7 \"SandMode\" 6 \"EconomyMode\" 5 \"GrassGravelSnow\" 4 \"NotAvailable_04\" 3 \"TowHaulMode\" 2 \"NotAvailable_02\" 1 \"SportMode\" 0 \"NormalMode",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDEPT_D_RQ (VAL 31)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDECHASSIS2_D_RQ (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"NotUsed17\" 29 \"NotUsed16\" 28 \"NotUsed15\" 27 \"NotUsed14\" 26 \"NotUsed13\" 25 \"NotUsed12\" 24 \"NotUsed11\" 23 \"NotUsed10\" 22 \"NotUsed9\" 21 \"NotUsed8\" 20 \"NotUsed7\" 19 \"NotUsed6\" 18 \"NotUsed5\" 17 \"NotUsed4\" 16 \"NotUsed3\" 15 \"NotUsed2\" 14 \"RoughRoadMode\" 13 \"TrackMode\" 12 \"HighSpeedDesertMode\" 11 \"TowHaulMode\" 10 \"RockCrawlMode\" 9 \"SandMode\" 8 \"MudAndRutsMode\" 7 \"LowMuMode\" 6 \"ComfortAdaptiveMode\" 5 \"ComfortMode\" 4 \"SportAdaptiveMode\" 3 \"SportMode\" 2 \"EconomyMode\" 1 \"NormalAdaptiveMode\" 0 \"NormalMode",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SELDRVMDECHASSIS2_D_RQ (VAL 31)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEAWD_D_RQ (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"NotUsed_17\" 29 \"NotUsed_16\" 28 \"NotUsed_15\" 27 \"NotUsed_14\" 26 \"NotUsed_13\" 25 \"NotUsed_12\" 24 \"NotUsed_11\" 23 \"NotUsed_10\" 22 \"NotUsed_9\" 21 \"NotUsed_8\" 20 \"NotUsed_7\" 19 \"NotUsed_6\" 18 \"NotUsed_5\" 17 \"EvLaterChargeMode\" 16 \"EvNowMode\" 15 \"TrackMode\" 14 \"RoughRoadMode\" 13 \"NotAvailable\" 12 \"HighSpeedDesertMode_Baja\" 11 \"SportAdaptiveMode\" 10 \"RockCrawlMode\" 9 \"MudRutsMode\" 8 \"SandMode\" 7 \"EconomyMode\" 6 \"GrassGravelSnow\" 5 \"TowHaulMode\" 4 \"SportMode\" 3 \"Normal_4L\" 2 \"Normal_4A\" 1 \"Normal_2H\" 0 \"NormalMode",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDEAWD_D_RQ (VAL 31)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDECHASSIS_D_RQ (VAL 31)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 30 \"NotUsed17\" 29 \"NotUsed16\" 28 \"NotUsed15\" 27 \"NotUsed14\" 26 \"NotUsed13\" 25 \"NotUsed12\" 24 \"NotUsed11\" 23 \"NotUsed10\" 22 \"NotUsed9\" 21 \"NotUsed8\" 20 \"NotUsed7\" 19 \"NotUsed6\" 18 \"NotUsed5\" 17 \"NotUsed4\" 16 \"NotUsed3\" 15 \"NotUsed2\" 14 \"NotUsed1\" 13 \"TrackMode\" 12 \"HighSpeedDesertMode\" 11 \"TowHaulMode\" 10 \"RockCrawlMode\" 9 \"SandMode\" 8 \"MudAndRutsMode\" 7 \"LowMuMode\" 6 \"ComfortAdaptiveMode\" 5 \"ComfortMode\" 4 \"SportAdaptiveMode\" 3 \"SportMode\" 2 \"EconomyMode\" 1 \"NormalAdaptiveMode\" 0 \"NormalMode",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SELDRVMDECHASSIS_D_RQ (VAL 31)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDESWTCH_D_STAT3 (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 2 \"SwitchState2\" 1 \"SwitchState1\" 0 \"NotPressed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDESWTCH_D_STAT3 (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEPT_D_STAT (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "NotAvailable\" 1 \"Available\" 2 \"TemporarilyNotAvailable\" 3 \"Faulty",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SELDRVMDEPT_D_STAT (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDESWTCH_D_STAT4 (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 2 \"SwitchState2\" 1 \"SwitchState1\" 0 \"NotPressed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "SELDRVMDESWTCH_D_STAT4 (VAL 3)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDEADPTSTE_D_STAT (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 2 \"TemporarilyNotAvailable\" 1 \"Available\" 0 \"NotAvailable",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDEADPTSTE_D_STAT (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "SELDRVMDESWTCH_D_STAT (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 2 \"SwitchState2\" 1 \"SwitchState1\" 0 \"NotPressed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "SELDRVMDESWTCH_D_STAT (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

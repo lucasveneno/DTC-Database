@@ -1,0 +1,28 @@
+{
+  "code": "CHRGSTAT_D2_DSPLY (VAL 15)",
+  "system": "chassis",
+  "category_letter": "C",
+  "generic": false,
+  "manufacturer_specific": true,
+  "manufacturer": null,
+  "title": "No Title",
+  "description": "NotUsed_2\" 14 \"NotUsed_1\" 13 \"ChargeTargetReached\" 12 \"DriveConditioning\" 11 \"CabinPreconditioning\" 10 \"ChargingSystemMaintain\" 9 \"ChargingInductive\" 8 \"ChargingDCFastChange\" 7 \"ChargingAC\" 6 \"ChargeScheduled\" 5 \"EvsePaused\" 4 \"EvseNotDetected\" 3 \"EvseNotCompatible\" 2 \"FaultOutsideCar\" 1 \"FaultInsideCar\" 0 \"NotReady",
+  "severity": "unknown",
+  "domain": "unknown",
+  "subsystem": null,
+  "standard": "Unknown",
+  "aliases": [],
+  "related_codes": [],
+  "search_terms": [
+    "CHRGSTAT_D2_DSPLY (VAL 15)",
+    "No Title"
+  ],
+  "symptoms": [],
+  "possible_causes": [],
+  "possible_fixes": [],
+  "metadata": {
+    "confidence": 0.5,
+    "reviewed": false,
+    "sources": []
+  }
+}

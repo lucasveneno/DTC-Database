@@ -1,0 +1,114 @@
+[
+  {
+    "code": "DI_GEAR (VAL 1)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "DI_GEAR_P\" 0 \"DI_GEAR_INVALID\" 7 \"DI_GEAR_SNA\" 2 \"DI_GEAR_R\" 3 \"DI_GEAR_N\" 4 \"DI_GEAR_D",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "DI_GEAR (VAL 1)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "DI_SYSTEMSTATE (VAL 5)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "DI_SYS_ENABLE\" 1 \"DI_SYS_IDLE\" 2 \"DI_SYS_STANDBY\" 0 \"DI_SYS_UNAVAILABLE\" 3 \"DI_SYS_FAULT\" 4 \"DI_SYS_ABORT",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "DI_SYSTEMSTATE (VAL 5)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "DI_IMMOBILIZERSTATE (VAL 2)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "DI_IMM_STATE_AUTHENTICATING\" 0 \"DI_IMM_STATE_INIT_SNA\" 3 \"DI_IMM_STATE_DISARMED\" 4 \"DI_IMM_STATE_IDLE\" 6 \"DI_IMM_STATE_FAULT\" 1 \"DI_IMM_STATE_REQUEST\" 5 \"DI_IMM_STATE_RESET",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "DI_IMMOBILIZERSTATE (VAL 2)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "DI_BRAKEPEDALSTATE (VAL 2)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "INVALID\" 0 \"OFF\" 1 \"ON",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "DI_BRAKEPEDALSTATE (VAL 2)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

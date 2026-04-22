@@ -1,0 +1,58 @@
+[
+  {
+    "code": "DAS_HEADLIGHTREQUEST (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "DAS_HEADLIGHT_REQUEST_INVALID\" 1 \"DAS_HEADLIGHT_REQUEST_ON\" 0 \"DAS_HEADLIGHT_REQUEST_OFF",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "DAS_HEADLIGHTREQUEST (VAL 3)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "DAS_WIPERSPEED (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "DAS_WIPER_SPEED_3\" 12 \"DAS_WIPER_SPEED_12\" 8 \"DAS_WIPER_SPEED_8\" 14 \"DAS_WIPER_SPEED_14\" 5 \"DAS_WIPER_SPEED_5\" 13 \"DAS_WIPER_SPEED_13\" 2 \"DAS_WIPER_SPEED_2\" 0 \"DAS_WIPER_SPEED_OFF\" 4 \"DAS_WIPER_SPEED_4\" 1 \"DAS_WIPER_SPEED_1\" 15 \"DAS_WIPER_SPEED_INVALID\" 10 \"DAS_WIPER_SPEED_10\" 11 \"DAS_WIPER_SPEED_11\" 7 \"DAS_WIPER_SPEED_7\" 9 \"DAS_WIPER_SPEED_9\" 6 \"DAS_WIPER_SPEED_6",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "DAS_WIPERSPEED (VAL 3)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

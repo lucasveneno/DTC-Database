@@ -1,0 +1,28 @@
+{
+  "code": "BEEP_339",
+  "system": "body",
+  "category_letter": "B",
+  "generic": false,
+  "manufacturer_specific": true,
+  "manufacturer": null,
+  "title": "No Title",
+  "description": "sent every 0.5s. 0050 is no beep. To beep send 4355 or 4155. Used by ParkSense warning.",
+  "severity": "medium",
+  "domain": "unknown",
+  "subsystem": null,
+  "standard": "Unknown",
+  "aliases": [],
+  "related_codes": [],
+  "search_terms": [
+    "No Title",
+    "BEEP_339"
+  ],
+  "symptoms": [],
+  "possible_causes": [],
+  "possible_fixes": [],
+  "metadata": {
+    "confidence": 0.5,
+    "reviewed": false,
+    "sources": []
+  }
+}

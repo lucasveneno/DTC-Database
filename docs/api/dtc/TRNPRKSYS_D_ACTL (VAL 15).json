@@ -1,0 +1,28 @@
+{
+  "code": "TRNPRKSYS_D_ACTL (VAL 15)",
+  "system": "uds",
+  "category_letter": "UDS",
+  "generic": false,
+  "manufacturer_specific": true,
+  "manufacturer": null,
+  "title": "No Title",
+  "description": "Faulty\" 14 \"NotUsed_5\" 13 \"NotUsed_4\" 12 \"NotUsed_3\" 11 \"NotUsed_2\" 10 \"NotUsed_1\" 9 \"FrequencyError\" 8 \"OutOfRangeHigh\" 7 \"OutOfRangeLow\" 6 \"Override\" 5 \"OutOfPark\" 4 \"TransitionCloseToOutOfPark\" 3 \"AtNoSpring\" 2 \"TransitionCloseToPark\" 1 \"Park\" 0 \"NotKnown",
+  "severity": "high",
+  "domain": "unknown",
+  "subsystem": null,
+  "standard": "Unknown",
+  "aliases": [],
+  "related_codes": [],
+  "search_terms": [
+    "No Title",
+    "TRNPRKSYS_D_ACTL (VAL 15)"
+  ],
+  "symptoms": [],
+  "possible_causes": [],
+  "possible_fixes": [],
+  "metadata": {
+    "confidence": 0.5,
+    "reviewed": false,
+    "sources": []
+  }
+}

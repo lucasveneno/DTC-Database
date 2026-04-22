@@ -1,4 +1,4 @@
-# Automotive DTC Platform
+# Automotive DTC Codes Platform
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Python: 3.10+](https://img.shields.io/badge/Python-3.10+-blue.svg)
@@ -11,13 +11,14 @@ This project provides a professional database and service architecture for manag
 
 The platform is designed for automotive service providers, diagnostic tool developers, and fleet management systems requiring a reliable source for fault code interpretations.
 
-## Core Features
-
-- **Relational Data Store**: Normalizes data from over 20 global sources into a unified PostgreSQL database.
-- **Intelligent Search**: Native support for trigram similarity and full-text search, providing accurate results even with partial or misspelled queries.
-- **Diagnostic Metadata**: Structured mapping for symptoms, probable causes, and recommended fixes across multiple locales.
-- **Portable Export**: Utility to generate a lightweight SQLite version of the database for mobile or offline environments.
-- **Developer Interface**: REST API with Redis caching and a command-line interface for rapid diagnostic lookups.
+- **Canonical Data Model**: Strict JSON schema enforcement for diagnostic accuracy across diverse datasets.
+- **Intelligent Search**: Native hybrid search (FTS + Trigram) with "Did you mean?" suggestions and fuzzy matching.
+- **Real-time Analytics**: Built-in tracking for search trends, throughput, and system health.
+- **High-Performance API**: Redis-backed caching and server-side pagination for low-latency responses.
+- **Diagnostic Metadata**: Structured mapping for symptoms, probable causes, and fixes across multiple locales (EN-US, PT-BR).
+- **Flexible Pipeline**: Support for JSON, CSV, and PDF extraction with integrated OCR fallback for legacy manuals.
+- **Static API & GitHub Pages**: Automated generation of a zero-cost, high-availability JSON API served directly via GitHub Pages.
+- **Portable Export**: Utility to generate lightweight SQLite versions for offline or mobile diagnostic tools.
 
 ## Project Structure
 
@@ -72,14 +73,24 @@ Interactive documentation is available at:
 curl -H "X-API-Key: dev_key_2026" "http://localhost:8000/search?q=P010"
 ```
 
+## Static API (GitHub Pages)
+
+For zero-cost, serverless integration, the platform exports a static version of the database. This is ideal for lightweight frontends or public-facing documentation.
+
+- **Landing Page & Search**: Accessible via `https://lucasveneno.github.io/dtc/`
+- **Lookup Endpoint**: `https://lucasveneno.github.io/dtc/api/dtc/{CODE}.json`
+- **Batch Grouping**: `https://lucasveneno.github.io/dtc/api/dtc/{PREFIX}xx.json`
+
+Files are automatically generated into the `docs/` directory during the pipeline execution.
+
 ## Data Pipeline
 
 The platform follows a four-stage data lifecycle:
 
-1. **Extraction**: Automated parsing of manufacturer manuals (PDF) and legacy datasets.
-2. **Normalization**: Standardizing data against the project's JSON schema (standardized enums, UUIDs).
-3. **Ingestion**: Transactional loading into PostgreSQL with optimized search indexing.
-4. **Export**: Generation of portable SQLite databases for edge-computing use cases.
+1. **Extraction**: Automated parsing of manufacturer manuals (PDF) with optional OCR fallback for scanned legacy documents.
+2. **Normalization**: Standardizing data against the project's canonical JSON schema (standardized enums, UUIDs).
+3. **Ingestion**: Transactional loading into PostgreSQL with optimized search indexing and analytics logging.
+4. **Export**: Generation of portable SQLite databases for edge-computing and mobile scanner applications.
 
 ## License
 

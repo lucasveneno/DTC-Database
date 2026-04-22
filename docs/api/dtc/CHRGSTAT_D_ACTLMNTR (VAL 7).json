@@ -1,0 +1,28 @@
+{
+  "code": "CHRGSTAT_D_ACTLMNTR (VAL 7)",
+  "system": "chassis",
+  "category_letter": "C",
+  "generic": false,
+  "manufacturer_specific": true,
+  "manufacturer": null,
+  "title": "No Title",
+  "description": "Faulty\" 6 \"NoDataExists\" 5 \"NotUsed\" 4 \"ChargingCompleted\" 3 \"NotCharging\" 2 \"ChargingInDrivingState\" 1 \"ChargingInParkingState\" 0 \"Null",
+  "severity": "unknown",
+  "domain": "unknown",
+  "subsystem": null,
+  "standard": "Unknown",
+  "aliases": [],
+  "related_codes": [],
+  "search_terms": [
+    "CHRGSTAT_D_ACTLMNTR (VAL 7)",
+    "No Title"
+  ],
+  "symptoms": [],
+  "possible_causes": [],
+  "possible_fixes": [],
+  "metadata": {
+    "confidence": 0.5,
+    "reviewed": false,
+    "sources": []
+  }
+}

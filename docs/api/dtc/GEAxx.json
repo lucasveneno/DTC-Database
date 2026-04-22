@@ -1,0 +1,114 @@
+[
+  {
+    "code": "GEARLVR_D_ACTLDRV (VAL 15)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault\" 14 \"Unknown_Position\" 13 \"NotUsed_2\" 12 \"NotUsed_1\" 11 \"Range6\" 10 \"Range5\" 9 \"Range4\" 8 \"Range3_M3_L3\" 7 \"Range2_M2_L2\" 6 \"Range1_M1_L1\" 5 \"Low\" 4 \"Sport_DriveSport_Mposition\" 3 \"Drive\" 2 \"Neutral\" 1 \"Reverse\" 0 \"Park",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "GEARLVR_D_ACTLDRV (VAL 15)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "GEARLVRPOS_D_ACTL (VAL 15)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault\" 14 \"Unknown_Position\" 13 \"Undefined_Treat_as__Fault\" 12 \"Undefined_Treat_as_Fault\" 11 \"sixth\" 10 \"fifth\" 9 \"fourth\" 8 \"third\" 7 \"second\" 6 \"first\" 5 \"Low\" 4 \"Sport_DriveSport\" 3 \"Drive\" 2 \"Neutral\" 1 \"Reverse\" 0 \"Park",
+    "severity": "low",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "GEARLVRPOS_D_ACTL (VAL 15)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "GEARNTRL_D_STAT (VAL 3)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Faulty\" 2 \"NoDataExists\" 1 \"Yes\" 0 \"No",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "GEARNTRL_D_STAT (VAL 3)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "GEARRVRSE_D_ACTL (VAL 7)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Fault\" 6 \"NotUsed_3\" 5 \"NotUsed_2\" 4 \"NotUsed_1\" 3 \"Active_confirmed\" 2 \"Active_not_confirmed\" 1 \"Inactive_confirmed\" 0 \"Inactive_not_confirmed",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "GEARRVRSE_D_ACTL (VAL 7)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "code": "ELCMPR_D_STAT (VAL 7)",
+  "system": "uds",
+  "category_letter": "UDS",
+  "generic": false,
+  "manufacturer_specific": true,
+  "manufacturer": null,
+  "title": "No Title",
+  "description": "Signal_Invalid\" 6 \"Comp_Off_ActlSpd_Abnormal\" 5 \"Comp_Off_TrgtSpd_OutRange\" 4 \"Comp_Shutdown\" 3 \"Comp_Stopped_Self_Protect\" 2 \"Comp_Degraded\" 1 \"Comp_On\" 0 \"Comp_Off",
+  "severity": "critical",
+  "domain": "unknown",
+  "subsystem": null,
+  "standard": "Unknown",
+  "aliases": [],
+  "related_codes": [],
+  "search_terms": [
+    "ELCMPR_D_STAT (VAL 7)",
+    "No Title"
+  ],
+  "symptoms": [],
+  "possible_causes": [],
+  "possible_fixes": [],
+  "metadata": {
+    "confidence": 0.5,
+    "reviewed": false,
+    "sources": []
+  }
+}

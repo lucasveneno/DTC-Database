@@ -1,0 +1,28 @@
+{
+  "code": "PRKBRKSTATUS (VAL 7)",
+  "system": "powertrain",
+  "category_letter": "P",
+  "generic": false,
+  "manufacturer_specific": true,
+  "manufacturer": null,
+  "title": "No Title",
+  "description": "GeneralFault_MaintenceMode\" 6 \"ECD_by_Brake_ECU_Active\" 5 \"EPB_Limphome_Active\" 4 \"Rear_Caliper_Open\" 3 \"RWU_By_EPB_Active\" 2 \"Rear_Caliper_Transition\" 1 \"Rear_Caliper_Closed\" 0 \"Not_Supported",
+  "severity": "unknown",
+  "domain": "unknown",
+  "subsystem": null,
+  "standard": "Unknown",
+  "aliases": [],
+  "related_codes": [],
+  "search_terms": [
+    "PRKBRKSTATUS (VAL 7)",
+    "No Title"
+  ],
+  "symptoms": [],
+  "possible_causes": [],
+  "possible_fixes": [],
+  "metadata": {
+    "confidence": 0.5,
+    "reviewed": false,
+    "sources": []
+  }
+}

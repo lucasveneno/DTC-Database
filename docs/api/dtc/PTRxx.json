@@ -1,0 +1,58 @@
+[
+  {
+    "code": "PTRMTRPRT_D_STAT (VAL 15)",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "NotUsed_4\" 14 \"NotUsed_3\" 13 \"NotUsed_2\" 12 \"NotUsed_1\" 11 \"SettingUpdated\" 10 \"FastChargeComplete\" 9 \"ChargeNotOccurring\" 8 \"OneTimeSocReached\" 7 \"BatteryTemperatureRemind\" 6 \"ReducedPerformance\" 5 \"LimitedPerformance\" 4 \"ChargeFault\" 3 \"ChargeComplete\" 2 \"VehiclePreconditioned\" 1 \"TripDistanceAchieved\" 0 \"NoReportRequest",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "PTRMTRPRT_D_STAT (VAL 15)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "PTRMTRPRT_D_RQ (VAL 15)",
+    "system": "powertrain",
+    "category_letter": "P",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "NotUsed_4\" 14 \"NotUsed_3\" 13 \"NotUsed_2\" 12 \"PlugInToMaintain12vBattery\" 11 \"SettingUpdated\" 10 \"FastChargeComplete\" 9 \"ChargeNotOccurring\" 8 \"OneTimeSocReached\" 7 \"BatteryTemperatureReminder\" 6 \"ReducedPerformance\" 5 \"LimitedPerformance\" 4 \"ChargeFault\" 3 \"ChargeComplete\" 2 \"VehiclePreconditioned\" 1 \"TripDistanceAchieved\" 0 \"NoReportRequest",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "PTRMTRPRT_D_RQ (VAL 15)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

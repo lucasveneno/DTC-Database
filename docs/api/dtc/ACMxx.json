@@ -1,0 +1,534 @@
+[
+  {
+    "code": "ACM_FAULTSTATUS",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "Reason for ACM fault",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "ACM_FAULTSTATUS",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_FAILINFO",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "AEB System Failure flags",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "ACM_FAILINFO",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_WARNLEVEL",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "AEB Warning Level",
+    "severity": "medium",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "ACM_WARNLEVEL"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_FEATURESTATUS (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_FeatureStatus_Standby\" 1 \"ACM_FeatureStatus_Acc\" 2 \"ACM_FeatureStatus_Hwp\" 3 \"ACM_FeatureStatus_Uf\" 4 \"ACM_FeatureStatus_Faulted",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "ACM_FEATURESTATUS (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_FAULTSTATUS (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_FaultStatus_NoFault\" 1 \"ACM_FaultStatus_Faulted\" 7 \"ACM_FaultStatus_Sna",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "ACM_FAULTSTATUS (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_FAILINFO (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_FailInfo_Normal\" 1 \"ACM_FailInfo_Temp_Unav_By_Camera\" 2 \"ACM_FailInfo_Temp_Unav_By_Radar\" 3 \"ACM_FailInfo_Service_Required",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "ACM_FAILINFO (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_ONOFFSTATUS (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_OnOffStatus_Off\" 1 \"ACM_OnOffStatus_On_Fcw\" 2 \"ACM_OnOffStatus_On_Aeb\" 3 \"ACM_OnOffStatus_Invalid",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "ACM_ONOFFSTATUS (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_LKASYMBOLSTATE (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_LKASYMBOLSTATE_OFF\" 1 \"ACM_LKASYMBOLSTATE_WHITE_ON_LDW_STANDBY\" 2 \"ACM_LKASYMBOLSTATE_GREEN_ON_LDW_LKA_STANDBY\" 3 \"ACM_LKASYMBOLSTATE_GREEN_BLNK_LDW_WARN_OR_LKA_CNTRL\" 4 \"ACM_LKASYMBOLSTATE_ORANGE_ON_FAIL\" 5 \"ACM_LKASYMBOLSTATE_ORANGE_BLINK_NOT_CALIBRATED\" 6 \"ACM_LKASYMBOLSTATE_ORANGE_ON_REGULATION\" 7 \"ACM_LKASYMBOLSTATE_WHITE_BLINK",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "ACM_LKASYMBOLSTATE (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_LKATOIFLT (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_LKATOIFLT_NO_FAULT\" 1 \"ACM_LKATOIFLT_FAULT_PRESENT",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "ACM_LKATOIFLT (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_HBASYSSTATE (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_HBASYSSTATE_DEFAULT_DISABLE\" 1 \"ACM_HBASYSSTATE_HBA_ENABLE_HIGH_BEAM_OFF\" 2 \"ACM_HBASYSSTATE_HBA_ENABLE_HIGH_BEAM_ON\" 7 \"ACM_HBASYSSTATE_SYSTEM_FAIL",
+    "severity": "high",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "ACM_HBASYSSTATE (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_TSRCONINFOSTACON2 (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_TSRCONINFOSTACON2_NONE_DEFAULT\" 1 \"ACM_TSRCONINFOSTACON2_RAIN\" 2 \"ACM_TSRCONINFOSTACON2_SNOW\" 3 \"ACM_TSRCONINFOSTACON2_SNOW_RAIN\" 4 \"ACM_TSRCONINFOSTACON2_TARILER\" 5 \"ACM_TSRCONINFOSTACON2_DISTANCE\" 6 \"ACM_TSRCONINFOSTACON2_TIME\" 7 \"ACM_TSRCONINFOSTACON2_FOG\" 8 \"ACM_TSRCONINFOSTACON2_RESERVED_8\" 9 \"ACM_TSRCONINFOSTACON2_RESERVED_9\" 10 \"ACM_TSRCONINFOSTACON2_RESERVED_10\" 11 \"ACM_TSRCONINFOSTACON2_RESERVED_11\" 12 \"ACM_TSRCONINFOSTACON2_RESERVED_12\" 14 \"ACM_TSRCONINFOSTACON2_GENERIC\" 15 \"ACM_TSRCONINFOSTACON2_RESERVED_15",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "ACM_TSRCONINFOSTACON2 (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_TSRCONINFOSTACON1 (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_TSRCONINFOSTACON1_NONE_DEFAULT\" 1 \"ACM_TSRCONINFOSTACON1_RAIN\" 2 \"ACM_TSRCONINFOSTACON1_SNOW\" 3 \"ACM_TSRCONINFOSTACON1_SNOW_RAIN\" 4 \"ACM_TSRCONINFOSTACON1_TARILER\" 5 \"ACM_TSRCONINFOSTACON1_DISTANCE\" 6 \"ACM_TSRCONINFOSTACON1_TIME\" 7 \"ACM_TSRCONINFOSTACON1_FOG\" 8 \"ACM_TSRCONINFOSTACON1_RESERVED_8\" 9 \"ACM_TSRCONINFOSTACON1_RESERVED_9\" 10 \"ACM_TSRCONINFOSTACON1_RESERVED_10\" 11 \"ACM_TSRCONINFOSTACON1_RESERVED_11\" 12 \"ACM_TSRCONINFOSTACON1_RESERVED_12\" 14 \"ACM_TSRCONINFOSTACON1_GENERIC\" 15 \"ACM_TSRCONINFOSTACON1_RESERVED_15",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "ACM_TSRCONINFOSTACON1 (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_TSRSPDDISCLSMAIN (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "TSR_Speed_No_Recognition_Default\" 253 \"TSR_Speed_Unlimited_Speed\" 254 \"TSR_Speed_Reserved\" 255 \"TSR_Speed_Invalid",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "ACM_TSRSPDDISCLSMAIN (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_TSRSPDDISCLUCON1 (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_TSRSPDDISCLUCON1_NO_RECOGNITION_DEFAULT\" 1 \"ACM_TSRSPDDISCLUCON1_A1_252_PH_1XHEX_KPHORMPH\" 253 \"ACM_TSRSPDDISCLUCON1_LHD_CONDITIONAL_NO_PASSING_ZONE\" 254 \"ACM_TSRSPDDISCLUCON1_RHD_CONDITIONAL_NO_PASSING_ZONE\" 255 \"ACM_TSRSPDDISCLUCON1_INVALID",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "ACM_TSRSPDDISCLUCON1 (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_TSRSPDDISCLUCON2 (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_TSRSPDDISCLUCON2_NO_RECOGNITION_DEFAULT\" 1 \"ACM_TSRSPDDISCLUCON2_A1_252_PH_1XHEX_KPHORMPH\" 253 \"ACM_TSRSPDDISCLUCON2_LHD_CONDITIONAL_NO_PASSING_ZONE\" 254 \"ACM_TSRSPDDISCLUCON2_RHD_CONDITIONAL_NO_PASSING_ZONE\" 255 \"ACM_TSRSPDDISCLUCON2_INVALID",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "ACM_TSRSPDDISCLUCON2 (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_TSRSPDDISCLUCONM (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_TSRSPDDISCLUCONM_NO_RECOGNITION_DEFAULT\" 253 \"ACM_TSRSPDDISCLUCONM_UNLIMITED_SPEED\" 254 \"ACM_TSRSPDDISCLUCONM_RESERVED\" 255 \"ACM_TSRSPDDISCLUCONM_INVALID",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "ACM_TSRSPDDISCLUCONM (VAL 0)",
+      "No Title"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_TSRADDINFODISPLAY (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_TSRADDINFODISPLAY_NONE_DISPLAY_DEFAULT\" 1 \"ACM_TSRADDINFODISPLAY_LHD_NO_PASSING_ZONE_DISPLAY\" 2 \"ACM_TSRADDINFODISPLAY_RHD_NO_PASSING_ZONE_DISPLAY\" 3 \"ACM_TSRADDINFODISPLAY_INVALID",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "ACM_TSRADDINFODISPLAY (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_TSROVRLAPSIGNDIS (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_TSROVRLAPSIGNDIS_NONE_DEFAULT\" 1 \"ACM_TSROVRLAPSIGNDIS_OVERLAP_SIGN\" 2 \"ACM_TSROVRLAPSIGNDIS_RESERVED",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "ACM_TSROVRLAPSIGNDIS (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  },
+  {
+    "code": "ACM_TSRSTATUS (VAL 0)",
+    "system": "uds",
+    "category_letter": "UDS",
+    "generic": false,
+    "manufacturer_specific": true,
+    "manufacturer": null,
+    "title": "No Title",
+    "description": "ACM_TSRSTATUS_TSR_INFORMATION_VALID_DEFAULT\" 1 \"ACM_TSRSTATUS_TSR_INFORMATION_INVALID_FAILURE\" 2 \"ACM_TSRSTATUS_TSR_INFORMATION_TEMPORARY_UNAVAILABLE",
+    "severity": "unknown",
+    "domain": "unknown",
+    "subsystem": null,
+    "standard": "Unknown",
+    "aliases": [],
+    "related_codes": [],
+    "search_terms": [
+      "No Title",
+      "ACM_TSRSTATUS (VAL 0)"
+    ],
+    "symptoms": [],
+    "possible_causes": [],
+    "possible_fixes": [],
+    "metadata": {
+      "confidence": 0.5,
+      "reviewed": false,
+      "sources": []
+    }
+  }
+]

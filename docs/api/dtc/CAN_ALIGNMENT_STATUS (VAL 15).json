@@ -1,0 +1,28 @@
+{
+  "code": "CAN_ALIGNMENT_STATUS (VAL 15)",
+  "system": "chassis",
+  "category_letter": "C",
+  "generic": false,
+  "manufacturer_specific": true,
+  "manufacturer": null,
+  "title": "No Title",
+  "description": "Undefined_2\" 14 \"Undefined_1\" 13 \"Low Amplitude (Flat-plate only)\" 12 \"No Peak (Flat-plate only)\" 11 \"Fail Ver and Hor OutOfRange\" 10 \"Fail Vertical Align OutOfRange\" 9 \"Fail Horizontal Align OutOfRange\" 8 \"Fail Time Out\" 7 \"Fail Only Right Target Found\" 6 \"Fail Only Left Target Found\" 5 \"Fail Variance Too Large\" 4 \"Fail Deviation Too Large\" 3 \"Fail No Target\" 2 \"Success\" 1 \"Busy\" 0 \"Off",
+  "severity": "low",
+  "domain": "unknown",
+  "subsystem": null,
+  "standard": "Unknown",
+  "aliases": [],
+  "related_codes": [],
+  "search_terms": [
+    "No Title",
+    "CAN_ALIGNMENT_STATUS (VAL 15)"
+  ],
+  "symptoms": [],
+  "possible_causes": [],
+  "possible_fixes": [],
+  "metadata": {
+    "confidence": 0.5,
+    "reviewed": false,
+    "sources": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "code": "EPAS_ECU1STATE (VAL 0)",
+  "system": "uds",
+  "category_letter": "UDS",
+  "generic": false,
+  "manufacturer_specific": true,
+  "manufacturer": null,
+  "title": "No Title",
+  "description": "EPAS_Ecu1State_Initialisation_Arbitration\" 1 \"EPAS_Ecu1State_Reserved\" 2 \"EPAS_Ecu1State_Reserved1\" 3 \"EPAS_Ecu1State_Initialisation_Complete\" 4 \"EPAS_Ecu1State_Passive\" 5 \"EPAS_Ecu1State_Passive_Faulted\" 6 \"EPAS_Ecu1State_Assist_Active\" 7 \"EPAS_Ecu1State_Assist_Standby\" 8 \"EPAS_Ecu1State_Eac_Active\" 9 \"EPAS_Ecu1State_Eac_Standby\" 15 \"EPAS_Ecu1State_Invalid",
+  "severity": "unknown",
+  "domain": "unknown",
+  "subsystem": null,
+  "standard": "Unknown",
+  "aliases": [],
+  "related_codes": [],
+  "search_terms": [
+    "EPAS_ECU1STATE (VAL 0)",
+    "No Title"
+  ],
+  "symptoms": [],
+  "possible_causes": [],
+  "possible_fixes": [],
+  "metadata": {
+    "confidence": 0.5,
+    "reviewed": false,
+    "sources": []
+  }
+}
